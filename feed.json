@@ -1,0 +1,169 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "RMIT-Future-Construction-Lab",
+    "description": "",
+    "home_page_url": "https://rmit-future-construction-lab.github.io",
+    "feed_url": "https://rmit-future-construction-lab.github.io/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Sang"
+    },
+    "items": [
+        {
+            "id": "https://rmit-future-construction-lab.github.io/join-visiting-and-honours-projects/",
+            "url": "https://rmit-future-construction-lab.github.io/join-visiting-and-honours-projects/",
+            "title": "Visiting Researchers &amp; Honours / Masters Projects",
+            "summary": "Student & Visiting Projects We offer hands-on Honours, Masters, and visiting research projects involving mobile robotics, collaborative robotic arms, LiDAR scanning, and AI-driven construction analytics. Interested students and visiting researchers are encouraged to reach out via email with their background and preferred research topic.",
+            "content_html": "\n    <h2 id=\"student-and-visiting-projects\">\n      Student & Visiting Projects\n    </h2>\n\n  <p>\n    We offer hands-on Honours, Masters, and visiting research projects involving mobile robotics, collaborative robotic arms, LiDAR scanning, and AI-driven construction analytics.\n  </p>\n\n    <h2 id=\"get-in-touch\">\n      Get in Touch\n    </h2>\n\n  <p>\n    Interested students and visiting researchers are encouraged to reach out via email with their background and preferred research topic.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "join-us"
+            ],
+            "date_published": "2026-12-08T20:30:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/join-phd-opportunities/",
+            "url": "https://rmit-future-construction-lab.github.io/join-phd-opportunities/",
+            "title": "PhD Opportunities",
+            "summary": "About the Opportunities We welcome applications from highly motivated candidates interested in pursuing a PhD at RMIT University in civil engineering robotics, autonomous systems, computer vision, 3D sensing, and digital twins. Please email A/Prof Lei Hou (lei.hou@rmit.edu.au) with your CV, academic transcripts, a brief statement&hellip;",
+            "content_html": "\n    <h2 id=\"about-the-opportunities\">\n      About the Opportunities\n    </h2>\n\n  <p>\n    We welcome applications from highly motivated candidates interested in pursuing a PhD at RMIT University in civil engineering robotics, autonomous systems, computer vision, 3D sensing, and digital twins.\n  </p>\n\n    <h2 id=\"how-to-apply\">\n      How to Apply\n    </h2>\n\n  <p>\n    Please email A/Prof Lei Hou (lei.hou@rmit.edu.au) with your CV, academic transcripts, a brief statement of research interests, and any relevant publications or project portfolios.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "join-us"
+            ],
+            "date_published": "2026-12-08T20:29:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/news-cfc-collaborative-initiative/",
+            "url": "https://rmit-future-construction-lab.github.io/news-cfc-collaborative-initiative/",
+            "title": "New Collaborative Research Initiative Launched within the Centre for Future Construction",
+            "summary": "Operating within RMIT University's Centre for Future Construction (CFC), the Future Construction Lab has initiated a new wave of collaborative projects linking robotics, AI perception, and resilient infrastructure engineering. Working alongside CFC's network of industry and government partners, the lab continues to translate validated laboratory&hellip;",
+            "content_html": "\n  <p>\n    Operating within RMIT University's Centre for Future Construction (CFC), the Future Construction Lab has initiated a new wave of collaborative projects linking robotics, AI perception, and resilient infrastructure engineering.\n  </p>\n\n    <h2 id=\"looking-ahead\">\n      Looking Ahead\n    </h2>\n\n  <p>\n    Working alongside CFC's network of industry and government partners, the lab continues to translate validated laboratory innovations into scalable field solutions.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "news"
+            ],
+            "date_published": "2026-12-08T20:28:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/news-quadruped-inspection-industry-demo/",
+            "url": "https://rmit-future-construction-lab.github.io/news-quadruped-inspection-industry-demo/",
+            "title": "Future Construction Lab Demonstrates Autonomous Quadruped Inspection with Industry Partners",
+            "summary": "The RMIT Future Construction Lab recently welcomed industry and government partners for a live technical demonstration showcasing autonomous quadruped inspection, 3D mapping, and real-time digital twin synchronization. Participants observed end-to-end robotic navigation workflows and discussed practical pathways for deploying intelligent automation safely on active civil&hellip;",
+            "content_html": "\n  <p>\n    The RMIT Future Construction Lab recently welcomed industry and government partners for a live technical demonstration showcasing autonomous quadruped inspection, 3D mapping, and real-time digital twin synchronization.\n  </p>\n\n    <h2 id=\"highlights\">\n      Highlights\n    </h2>\n\n  <p>\n    Participants observed end-to-end robotic navigation workflows and discussed practical pathways for deploying intelligent automation safely on active civil infrastructure projects.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "news"
+            ],
+            "date_published": "2026-12-08T20:27:07+11:00",
+            "date_modified": "2026-12-08T21:07:35+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation/",
+            "url": "https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation/",
+            "title": "Digital Twin Visualization &amp; Simulation Workstation",
+            "summary": "Capabilities Runs real-time physics simulation (ROS 2 / Isaac / Unity) alongside BIM and GIS pipelines for full-scale virtual construction testing. Allows safe algorithm validation, multi-robot fleet testing, and interactive stakeholder demonstrations prior to physical site deployment.",
+            "content_html": "\n    <h2 id=\"capabilities\">\n      Capabilities\n    </h2>\n\n  <p>\n    Runs real-time physics simulation (ROS 2 / Isaac / Unity) alongside BIM and GIS pipelines for full-scale virtual construction testing.\n  </p>\n\n    <h2 id=\"research-applications\">\n      Research Applications\n    </h2>\n\n  <p>\n    Allows safe algorithm validation, multi-robot fleet testing, and interactive stakeholder demonstrations prior to physical site deployment.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "facilities",
+                   "2. Sensing &amp; Testing"
+            ],
+            "date_published": "2026-12-08T20:26:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/facility-3d-lidar-perception-suite/",
+            "url": "https://rmit-future-construction-lab.github.io/facility-3d-lidar-perception-suite/",
+            "title": "3D Terrestrial LiDAR &amp; Multi-Modal Perception Suite",
+            "summary": "Capabilities Provides high-density 3D point cloud acquisition, synchronized RGB-D sensing, and onboard edge inference for real-time spatial perception. Enables scan-to-BIM benchmarking, structural deformation monitoring, and dataset collection for construction AI models.",
+            "content_html": "\n    <h2 id=\"capabilities\">\n      Capabilities\n    </h2>\n\n  <p>\n    Provides high-density 3D point cloud acquisition, synchronized RGB-D sensing, and onboard edge inference for real-time spatial perception.\n  </p>\n\n    <h2 id=\"research-applications\">\n      Research Applications\n    </h2>\n\n  <p>\n    Enables scan-to-BIM benchmarking, structural deformation monitoring, and dataset collection for construction AI models.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "facilities",
+                   "2. Sensing &amp; Testing"
+            ],
+            "date_published": "2026-12-08T20:25:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/facility-collaborative-robotic-assembly-cell/",
+            "url": "https://rmit-future-construction-lab.github.io/facility-collaborative-robotic-assembly-cell/",
+            "title": "Collaborative Multi-Arm Robotic Assembly Cell",
+            "summary": "Capabilities Equipped with collaborative robotic arms, custom end-effectors, and synchronized motion tracking for high-precision assembly and material handling research. Supports structural assembly accuracy testing, human-robot collaborative workflows, and automated modular construction prototyping.",
+            "content_html": "\n    <h2 id=\"capabilities\">\n      Capabilities\n    </h2>\n\n  <p>\n    Equipped with collaborative robotic arms, custom end-effectors, and synchronized motion tracking for high-precision assembly and material handling research.\n  </p>\n\n    <h2 id=\"research-applications\">\n      Research Applications\n    </h2>\n\n  <p>\n    Supports structural assembly accuracy testing, human-robot collaborative workflows, and automated modular construction prototyping.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "facilities",
+                   "1. Robotics Platforms"
+            ],
+            "date_published": "2026-12-08T20:24:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/facility-spot-quadruped-platform/",
+            "url": "https://rmit-future-construction-lab.github.io/facility-spot-quadruped-platform/",
+            "title": "Boston Dynamics Spot Autonomous Quadruped Platform",
+            "summary": "Capabilities Our Boston Dynamics Spot platform supports autonomous waypoint navigation, stair climbing, and rapid sensor integration for unstructured construction environments. Used across autonomous site mapping, progress capture, safety monitoring, and human-robot interaction field trials with industry partners.",
+            "content_html": "\n    <h2 id=\"capabilities\">\n      Capabilities\n    </h2>\n\n  <p>\n    Our Boston Dynamics Spot platform supports autonomous waypoint navigation, stair climbing, and rapid sensor integration for unstructured construction environments.\n  </p>\n\n    <h2 id=\"research-applications\">\n      Research Applications\n    </h2>\n\n  <p>\n    Used across autonomous site mapping, progress capture, safety monitoring, and human-robot interaction field trials with industry partners.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "facilities",
+                   "1. Robotics Platforms"
+            ],
+            "date_published": "2026-12-08T20:23:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/human-centric-ai-safety-perception-work-zones/",
+            "url": "https://rmit-future-construction-lab.github.io/human-centric-ai-safety-perception-work-zones/",
+            "title": "Human-centric AI safety perception in dynamic infrastructure work zones",
+            "summary": "Project Overview Using multi-camera AI perception and spatio-temporal trajectory prediction, this research anticipates high-risk interactions between workers, equipment, and autonomous robots. The resulting safety analytics framework supports proactive hazard alerts and evidence-based work zone safety design.",
+            "content_html": "\n    <h2 id=\"project-overview\">\n      Project Overview\n    </h2>\n\n  <p>\n    Using multi-camera AI perception and spatio-temporal trajectory prediction, this research anticipates high-risk interactions between workers, equipment, and autonomous robots.\n  </p>\n\n    <h2 id=\"expected-outcomes\">\n      Expected Outcomes\n    </h2>\n\n  <p>\n    The resulting safety analytics framework supports proactive hazard alerts and evidence-based work zone safety design.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "research",
+                   "2. AI &amp; Digital Twins"
+            ],
+            "date_published": "2026-12-08T20:22:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/vision-lidar-digital-twins-site-monitoring/",
+            "url": "https://rmit-future-construction-lab.github.io/vision-lidar-digital-twins-site-monitoring/",
+            "title": "Computer vision and LiDAR digital twins for real-time site monitoring",
+            "summary": "Project Overview This project fuses 3D point clouds and computer vision streams into living digital twins that continuously track structural progress, dimensional tolerances, and material logistics. Real-time discrepancy detection helps project teams identify defects early, minimize rework, and support low-carbon infrastructure delivery.",
+            "content_html": "\n    <h2 id=\"project-overview\">\n      Project Overview\n    </h2>\n\n  <p>\n    This project fuses 3D point clouds and computer vision streams into living digital twins that continuously track structural progress, dimensional tolerances, and material logistics.\n  </p>\n\n    <h2 id=\"industry-relevance\">\n      Industry Relevance\n    </h2>\n\n  <p>\n    Real-time discrepancy detection helps project teams identify defects early, minimize rework, and support low-carbon infrastructure delivery.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "research",
+                   "2. AI &amp; Digital Twins"
+            ],
+            "date_published": "2026-12-08T20:21:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        }
+    ]
+}
