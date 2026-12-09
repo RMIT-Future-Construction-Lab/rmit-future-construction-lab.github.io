@@ -40,26 +40,11 @@
             "date_modified": "2026-12-08T20:31:07+11:00"
         },
         {
-            "id": "https://rmit-future-construction-lab.github.io/news-cfc-collaborative-initiative/",
-            "url": "https://rmit-future-construction-lab.github.io/news-cfc-collaborative-initiative/",
-            "title": "New Collaborative Research Initiative Launched within the Centre for Future Construction",
-            "summary": "Operating within RMIT University's Centre for Future Construction (CFC), the Future Construction Lab has initiated a new wave of collaborative projects linking robotics, AI perception, and resilient infrastructure engineering. Working alongside CFC's network of industry and government partners, the lab continues to translate validated laboratory&hellip;",
-            "content_html": "\n  <p>\n    Operating within RMIT University's Centre for Future Construction (CFC), the Future Construction Lab has initiated a new wave of collaborative projects linking robotics, AI perception, and resilient infrastructure engineering.\n  </p>\n\n    <h2 id=\"looking-ahead\">\n      Looking Ahead\n    </h2>\n\n  <p>\n    Working alongside CFC's network of industry and government partners, the lab continues to translate validated laboratory innovations into scalable field solutions.\n  </p>",
-            "author": {
-                "name": "Sang"
-            },
-            "tags": [
-                   "news"
-            ],
-            "date_published": "2026-12-08T20:28:07+11:00",
-            "date_modified": "2026-12-08T20:31:07+11:00"
-        },
-        {
-            "id": "https://rmit-future-construction-lab.github.io/news-quadruped-inspection-industry-demo/",
-            "url": "https://rmit-future-construction-lab.github.io/news-quadruped-inspection-industry-demo/",
-            "title": "Future Construction Lab Demonstrates Autonomous Quadruped Inspection with Industry Partners",
-            "summary": "The RMIT Future Construction Lab recently welcomed industry and government partners for a live technical demonstration showcasing autonomous quadruped inspection, 3D mapping, and real-time digital twin synchronization. Participants observed end-to-end robotic navigation workflows and discussed practical pathways for deploying intelligent automation safely on active civil&hellip;",
-            "content_html": "\n  <p>\n    The RMIT Future Construction Lab recently welcomed industry and government partners for a live technical demonstration showcasing autonomous quadruped inspection, 3D mapping, and real-time digital twin synchronization.\n  </p>\n\n    <h2 id=\"highlights\">\n      Highlights\n    </h2>\n\n  <p>\n    Participants observed end-to-end robotic navigation workflows and discussed practical pathways for deploying intelligent automation safely on active civil infrastructure projects.\n  </p>",
+            "id": "https://rmit-future-construction-lab.github.io/news-skills-solutions-partnerships-showcase/",
+            "url": "https://rmit-future-construction-lab.github.io/news-skills-solutions-partnerships-showcase/",
+            "title": "Future Construction Lab Showcases Research During Ministerial Visit for Skills Solutions Partnerships Announcement",
+            "summary": "The Future Construction Lab participated in the live research showcase as RMIT University welcomed the Hon. Colin Brooks MP, Victorian Minister for Industry and Advanced Manufacturing, to RMIT’s Advanced Manufacturing Precinct for the announcement of Round 2 recipients of the Victorian Government’s Skills Solutions Partnerships&hellip;",
+            "content_html": "\n  <p>\n    The Future Construction Lab participated in the live research showcase as RMIT University welcomed the Hon. Colin Brooks MP, Victorian Minister for Industry and Advanced Manufacturing, to RMIT’s Advanced Manufacturing Precinct for the announcement of Round 2 recipients of the Victorian Government’s Skills Solutions Partnerships (SSPs) program.\n  </p>\n\n  <p>\n    Read the full announcement on RMIT News: <a href=\"https://www.rmit.edu.au/news/all-news/2026/mar/minister-attends-skills-solutions-partnerships-announcement\" target=\"_blank\" rel=\"noopener noreferrer\">RMIT welcomes Minister of Industry and Advanced Manufacturing to announce Skills Solutions Partnerships</a>.\n  </p>",
             "author": {
                 "name": "Sang"
             },
@@ -67,7 +52,7 @@
                    "news"
             ],
             "date_published": "2026-12-08T20:27:07+11:00",
-            "date_modified": "2026-12-08T21:07:35+11:00"
+            "date_modified": "2026-12-09T11:43:13+11:00"
         },
         {
             "id": "https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation/",
@@ -163,6 +148,22 @@
                    "2. AI &amp; Digital Twins"
             ],
             "date_published": "2026-12-08T20:21:07+11:00",
+            "date_modified": "2026-12-08T20:31:07+11:00"
+        },
+        {
+            "id": "https://rmit-future-construction-lab.github.io/autonomous-mobile-manipulation-site-inspection/",
+            "url": "https://rmit-future-construction-lab.github.io/autonomous-mobile-manipulation-site-inspection/",
+            "title": "Autonomous mobile manipulation for on-site inspection and maintenance",
+            "summary": "Project Overview Focusing on uneven terrain and cluttered job sites, this research develops autonomous navigation and manipulation algorithms for quadruped and wheeled field robots. The system enables repeatable, high-frequency inspection of bridges, tunnels, and active construction zones without exposing human inspectors to hazardous areas.",
+            "content_html": "\n    <h2 id=\"project-overview\">\n      Project Overview\n    </h2>\n\n  <p>\n    Focusing on uneven terrain and cluttered job sites, this research develops autonomous navigation and manipulation algorithms for quadruped and wheeled field robots.\n  </p>\n\n    <h2 id=\"expected-outcomes\">\n      Expected Outcomes\n    </h2>\n\n  <p>\n    The system enables repeatable, high-frequency inspection of bridges, tunnels, and active construction zones without exposing human inspectors to hazardous areas.\n  </p>",
+            "author": {
+                "name": "Sang"
+            },
+            "tags": [
+                   "research",
+                   "1. Robotics"
+            ],
+            "date_published": "2026-12-08T20:20:07+11:00",
             "date_modified": "2026-12-08T20:31:07+11:00"
         }
     ]
