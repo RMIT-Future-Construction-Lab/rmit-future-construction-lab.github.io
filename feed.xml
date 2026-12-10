@@ -3,52 +3,121 @@
     <title>RMIT-Future-Construction-Lab</title>
     <link href="https://rmit-future-construction-lab.github.io/feed.xml" rel="self" />
     <link href="https://rmit-future-construction-lab.github.io" />
-    <updated>2026-12-09T13:06:20+11:00</updated>
+    <updated>2026-12-10T17:43:33+11:00</updated>
     <author>
         <name>Sang</name>
     </author>
     <id>https://rmit-future-construction-lab.github.io</id>
 
     <entry>
-        <title>Future Construction Lab Showcases Research at RMIT Ministerial Visit for Skills Solutions Partnerships Announcement 2</title>
+        <title>Dr Wenkai Luo</title>
         <author>
             <name>Sang</name>
         </author>
-        <link href="https://rmit-future-construction-lab.github.io/news-skills-solutions-partnerships-showcase-2/"/>
-        <id>https://rmit-future-construction-lab.github.io/news-skills-solutions-partnerships-showcase-2/</id>
-            <category term="news"/>
+        <link href="https://rmit-future-construction-lab.github.io/dr-shaoze-wu-2/"/>
+        <id>https://rmit-future-construction-lab.github.io/dr-shaoze-wu-2/</id>
+            <category term="team"/>
 
-        <updated>2026-12-09T13:06:01+11:00</updated>
+        <updated>2026-12-10T17:00:27+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                    In March 2026, RMIT University welcomed the Hon. Colin Brooks MP, Victorian Minister for Industry and Advanced Manufacturing, to the Advanced Manufacturing Precinct to announce the recipients of Round 2 of the Victorian Government’s Skills Solutions Partnerships (SSPs) program. Alongside the official announcement, the Future&hellip;
+                    Biography Dr Shaoze Wu is a Research Fellow in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University. His research focuses on augmented and mixed reality (AR/MR), cognitive ergonomics, eye-tracking, and digital twins for construction workforce&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                 
-  <p>
-    In March 2026, RMIT University welcomed the Hon. Colin Brooks MP, Victorian Minister for Industry and Advanced Manufacturing, to the Advanced Manufacturing Precinct to announce the recipients of Round 2 of the Victorian Government’s Skills Solutions Partnerships (SSPs) program. Alongside the official announcement, the Future Construction Lab participated in the on-site research showcase.
-  </p>
-
-    <h2 id="lab-showcase">
-      Future Construction Lab Showcase
+    <h2 id="biography">
+      Biography
     </h2>
 
   <p>
-    Representing the Centre for Future Construction (CFC) at RMIT’s School of Engineering, members of the Future Construction Lab showcased the lab’s applied research at the intersection of intelligent robotics, 3D sensing, artificial intelligence, and digital twins for civil infrastructure and construction automation. The exhibition provided an opportunity to share hands-on demonstrations with visiting government representatives, university leaders, and industry partners, highlighting how next-generation digital construction technologies align with Victoria’s priorities in advanced manufacturing and workforce capability building.
+    Dr Shaoze Wu is a Research Fellow in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University.
   </p>
 
-    <h2 id="full-announcement">
-      Full Announcement on RMIT News
+  <p>
+    His research focuses on augmented and mixed reality (AR/MR), cognitive ergonomics, eye-tracking, and digital twins for construction workforce safety and on-site performance enhancement. Combining human-factors evaluation with deep learning object detection, BIM–XR integration, and sustainability communication, his work develops human-centric visual warning and decision-support systems for complex construction environments.
+  </p>
+
+  <p>
+    <strong>ORCID:</strong> <a href="https://orcid.org/0000-0001-7907-7999" target="_blank" rel="noopener noreferrer">0000-0001-7907-7999</a>
+  </p>
+
+    <h2 id="research-focus">
+      Research Focus
     </h2>
 
   <p>
-    For full details on the ministerial visit, the $1.7 million Round 2 Skills Solutions Partnerships funding, and RMIT’s industry-partnered micro-credentials in high-demand technology fields, read the official RMIT University news article:
+    Augmented and mixed reality (AR/MR) visual warning systems for construction workforce safety; cognitive ergonomics and eye-tracking measurement of worker situation awareness; digital twins and BIM–XR integration for on-site performance; AR-enabled life cycle assessment (LCA) and sustainable construction communication.
   </p>
 
+    <h2 id="publications">
+      Publications
+    </h2>
+
+    <h3 id="journal-articles">
+      Journal Articles
+    </h3>
+
+  <p class="pub-item">
+    <strong><a href="https://doi.org/10.1016/j.autcon.2024.105582" target="_blank" rel="noopener noreferrer">Using Eye-Tracking to Measure Worker Situation Awareness in Augmented Reality</a></strong><br><strong>Shaoze Wu</strong>, Haosen Chen, Lei Hou, Guomin (Kevin) Zhang, and Chun Qing Li (2024). <em>Automation in Construction</em>, 165, 105582. DOI: <a href="https://doi.org/10.1016/j.autcon.2024.105582" target="_blank" rel="noopener noreferrer">10.1016/j.autcon.2024.105582</a>
+  </p>
+
+  <p class="pub-item">
+    <strong><a href="https://doi.org/10.1016/j.autcon.2023.105158" target="_blank" rel="noopener noreferrer">Augmented reality, deep learning and vision-language query system for construction worker safety</a></strong><br>Haosen Chen, Lei Hou, <strong>Shaoze Wu</strong>, Guomin Zhang, Yang Zou, Sungkon Moon, and Muhammed Bhuiyan (2024). <em>Automation in Construction</em>, 157, 105158. DOI: <a href="https://doi.org/10.1016/j.autcon.2023.105158" target="_blank" rel="noopener noreferrer">10.1016/j.autcon.2023.105158</a>
+  </p>
+
+  <p class="pub-item">
+    <strong><a href="https://doi.org/10.1016/j.autcon.2023.104802" target="_blank" rel="noopener noreferrer">Cognitive ergonomics-based Augmented Reality application for construction performance</a></strong><br><strong>Shaoze Wu</strong>, Lei Hou, Haosen Chen, Guomin (Kevin) Zhang, Yang Zou, and Quddus Tushar (2023). <em>Automation in Construction</em>, 149, 104802. DOI: <a href="https://doi.org/10.1016/j.autcon.2023.104802" target="_blank" rel="noopener noreferrer">10.1016/j.autcon.2023.104802</a>
+  </p>
+
+  <p class="pub-item">
+    <strong><a href="https://doi.org/10.1016/j.ssci.2022.105958" target="_blank" rel="noopener noreferrer">Using Context-Guided data Augmentation, lightweight CNN, and proximity detection techniques to improve site safety monitoring under occlusion conditions</a></strong><br>Haosen Chen, Lei Hou, Guomin (Kevin) Zhang, and <strong>Shaoze Wu</strong> (2023). <em>Safety Science</em>, 158, 105958. DOI: <a href="https://doi.org/10.1016/j.ssci.2022.105958" target="_blank" rel="noopener noreferrer">10.1016/j.ssci.2022.105958</a>
+  </p>
+
+  <p class="pub-item">
+    <strong><a href="https://doi.org/10.1016/j.autcon.2022.104252" target="_blank" rel="noopener noreferrer">Real-time mixed reality-based visual warning for construction workforce safety</a></strong><br><strong>Shaoze Wu</strong>, Lei Hou, Guomin (Kevin) Zhang, and Haosen Chen (2022). <em>Automation in Construction</em>, 139, 104252. DOI: <a href="https://doi.org/10.1016/j.autcon.2022.104252" target="_blank" rel="noopener noreferrer">10.1016/j.autcon.2022.104252</a>
+  </p>
+
+  <p class="pub-item">
+    <strong><a href="https://doi.org/10.3390/app11010339" target="_blank" rel="noopener noreferrer">Literature review of digital twins applications in construction workforce safety</a></strong><br>Lei Hou, <strong>Shaoze Wu</strong>, Guomin Kevin Zhang, Yongtao Tan, and Xiangyu Wang (2021). <em>Applied Sciences</em>, 11(1), 339. DOI: <a href="https://doi.org/10.3390/app11010339" target="_blank" rel="noopener noreferrer">10.3390/app11010339</a>
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>IoT Research Platform</title>
+        <author>
+            <name>Sang</name>
+        </author>
+        <link href="https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation-2/"/>
+        <id>https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation-2/</id>
+            <category term="facilities"/>
+            <category term="2. Sensing &amp; Testing"/>
+
+        <updated>2026-12-09T18:05:04+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Capabilities TO DO TO DO
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <h2 id="capabilities">
+      Capabilities
+    </h2>
+
   <p>
-    <strong><a href="https://www.rmit.edu.au/news/all-news/2026/mar/minister-attends-skills-solutions-partnerships-announcement" target="_blank" rel="noopener noreferrer">RMIT welcomes Minister of Industry and Advanced Manufacturing to announce Skills Solutions Partnerships →</a></strong>
+    TO DO
+  </p>
+
+    <h2 id="research-applications">
+      Research Applications
+    </h2>
+
+  <p>
+    TO DO
   </p>
             ]]>
         </content>
@@ -213,70 +282,92 @@
         </author>
         <link href="https://rmit-future-construction-lab.github.io/facility-3d-lidar-perception-suite/"/>
         <id>https://rmit-future-construction-lab.github.io/facility-3d-lidar-perception-suite/</id>
+        <media:content url="https://rmit-future-construction-lab.github.io/media/posts/23/image.jpg" medium="image" />
             <category term="facilities"/>
             <category term="2. Sensing &amp; Testing"/>
 
         <updated>2026-12-08T20:25:07+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Capabilities Provides high-density 3D point cloud acquisition, synchronized RGB-D sensing, and onboard edge inference for real-time spatial perception. Enables scan-to-BIM benchmarking, structural deformation monitoring, and dataset collection for construction AI models.
+                        <img src="https://rmit-future-construction-lab.github.io/media/posts/23/image.jpg" alt="" />
+                    Capabilities The FARO Terrestrial LiDAR System provides high-speed, non-contact 3D laser scanning for capturing millimeter-accurate point clouds of complex indoor and outdoor environments. Built for rapid field and laboratory deployment, it combines long-range distance measurement with onboard panoramic imaging to produce dense, photorealistic spatial datasets.
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://rmit-future-construction-lab.github.io/media/posts/23/image.jpg" class="type:primaryImage" alt="" /></p>
                 
     <h2 id="capabilities">
       Capabilities
     </h2>
 
   <p>
-    Provides high-density 3D point cloud acquisition, synchronized RGB-D sensing, and onboard edge inference for real-time spatial perception.
+    The FARO Terrestrial LiDAR System provides high-speed, non-contact 3D laser scanning for capturing millimeter-accurate point clouds of complex indoor and outdoor environments. Built for rapid field and laboratory deployment, it combines long-range distance measurement with onboard panoramic imaging to produce dense, photorealistic spatial datasets.
   </p>
+
+  <ul>
+    <li><strong>High-Density 3D Point Cloud Acquisition:</strong> Captures up to 2 million points per second with millimeter-level ranging accuracy, resolving fine surface geometry, structural edges, and spatial relationships across large scenes.</li><li><strong>Integrated HDR Colorization and Field Registration:</strong> Pairs laser measurements with high-dynamic-range panoramic imagery and onboard automated registration to generate true-color, multi-station point clouds directly on site.</li><li><strong>Flexible Indoor and Outdoor Deployment:</strong> Operates reliably across laboratory test rigs, building interiors, and open construction sites, typically covering ranges from 0.5 m up to 70–350 m depending on target reflectivity and scanner configuration.</li><li><strong>Portable and Autonomous Operation:</strong> Features a compact, weather-sealed form factor with battery power and wireless control, allowing rapid setup across multi-level structures and constrained spaces without external cabling.</li><li><strong>Standardized Data Export for Digital Workflows:</strong> Exports point clouds into open and industry-standard formats (such as E57, LAS/LAZ, XYZ, and RCP) for seamless integration into BIM platforms, CAD software, and custom Python or C++ processing pipelines.</li>
+  </ul>
 
     <h2 id="research-applications">
       Research Applications
     </h2>
 
   <p>
-    Enables scan-to-BIM benchmarking, structural deformation monitoring, and dataset collection for construction AI models.
+    Terrestrial laser scanning serves as a foundational sensing modality for digitizing built assets, validating structural geometry, and connecting physical infrastructure with BIM and digital twins.
   </p>
+
+  <ul>
+    <li><strong>Scan-to-BIM and Automated As-Built Modelling:</strong> Captures existing buildings, structural frames, and MEP layouts to develop and benchmark automated point-cloud-to-BIM reconstruction, semantic segmentation, and IFC generation algorithms.</li><li><strong>Structural Deformation and Geometry Monitoring:</strong> Conducts multi-epoch scans of full-scale structural tests, bridges, and retaining systems to quantify deflections, surface displacements, and geometric deviations over time.</li><li><strong>Construction Progress Tracking and Code Compliance:</strong> Compares dense as-built point clouds against design BIM models to verify dimensional tolerances, detect spatial clashes, and support automated compliance checking on active sites.</li><li><strong>Surface Defect and Infrastructure Condition Assessment:</strong> Detects and maps spalling, cracking, surface roughness, and geometric deterioration on concrete and masonry structures for non-destructive structural health monitoring.</li><li>3D Benchmark Datasets and Robotic Localization: Provides ground-truth geometric maps for validating mobile robotics perception, LiDAR-inertial odometry, and multi-sensor fusion pipelines in construction environments.</li>
+  </ul>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Collaborative Multi-Arm Robotic Assembly Cell</title>
+        <title>Omron TM12S Robotic Sorting System</title>
         <author>
             <name>Sang</name>
         </author>
         <link href="https://rmit-future-construction-lab.github.io/facility-collaborative-robotic-assembly-cell/"/>
         <id>https://rmit-future-construction-lab.github.io/facility-collaborative-robotic-assembly-cell/</id>
+        <media:content url="https://rmit-future-construction-lab.github.io/media/posts/22/20261209_135750.jpg" medium="image" />
             <category term="facilities"/>
             <category term="1. Robotics Platforms"/>
 
         <updated>2026-12-08T20:24:07+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Capabilities Equipped with collaborative robotic arms, custom end-effectors, and synchronized motion tracking for high-precision assembly and material handling research. Supports structural assembly accuracy testing, human-robot collaborative workflows, and automated modular construction prototyping.
+                        <img src="https://rmit-future-construction-lab.github.io/media/posts/22/20261209_135750.jpg" alt="" />
+                    Capabilities The Omron TM12S Robotic Sorting System pairs continuous material transport on a conveyor belt with a six-axis collaborative robot arm engineered for 12 kg maximum payload, 1,300 mm reach, and ±0.03 mm repeatability. Designed for flexible laboratory and pilot-scale automation, the cell integrates sensing,&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://rmit-future-construction-lab.github.io/media/posts/22/20261209_135750.jpg" class="type:primaryImage" alt="" /></p>
                 
     <h2 id="capabilities">
       Capabilities
     </h2>
 
   <p>
-    Equipped with collaborative robotic arms, custom end-effectors, and synchronized motion tracking for high-precision assembly and material handling research.
+    The Omron TM12S Robotic Sorting System pairs continuous material transport on a conveyor belt with a six-axis collaborative robot arm engineered for 12 kg maximum payload, 1,300 mm reach, and ±0.03 mm repeatability. Designed for flexible laboratory and pilot-scale automation, the cell integrates sensing, motion control, and safe human-robot interaction in a compact footprint.
   </p>
+
+  <ul>
+    <li><strong>Dynamic Conveyor Tracking and Pick-and-Place:</strong> Synchronizes robot trajectories with moving items along the conveyor line for continuous sorting, routing, and bin allocation without stopping material flow.</li><li><strong>Vision-Guided Identification and Inspection:</strong> Combines integrated and external imaging with computer vision and machine learning to detect item geometry, surface condition, labels, or defect classes prior to picking.</li><li><strong>Medium-Payload Material Handling:</strong> Handles heavy and irregular laboratory samples, cast specimens, modular components, and packaged goods up to 12 kg across a 1,300 mm workspace.</li><li><strong>Collaborative Operation and IP65 Protection:</strong> Operates safely alongside researchers with certified collaborative safety functions and an IP65-rated arm suited to dusty or semi-industrial testing environments.</li><li><strong>Open Integration for Custom Workflows:</strong> Connects with external sensors, programmable controllers, and custom research software via standard industrial interfaces and scripting environments for rapid experimental reconfiguration.</li>
+  </ul>
 
     <h2 id="research-applications">
       Research Applications
     </h2>
 
   <p>
-    Supports structural assembly accuracy testing, human-robot collaborative workflows, and automated modular construction prototyping.
+    In civil and construction engineering, automated sorting and material characterisation bridge physical testing, digital twins, and circular construction workflows. The conveyor-coupled TM12S cell provides a repeatable testbed for data collection, perception benchmarking, and automated specimen handling.
   </p>
+
+  <ul>
+    <li><strong>Construction and Demolition Waste (CDW) Sorting:</strong> Evaluates vision and AI classification algorithms for separating concrete rubble, masonry, timber, metals, and aggregates moving on a conveyor line to support material recovery and circular economy research.</li><li><strong>Aggregate and Specimen Grading:</strong> Automates sorting, orientation, and routing of raw aggregates, bricks, mortar blocks, or test coupons based on visual features, dimensions, or surface anomalies.</li><li><strong>Automated Quality Control and Defect Screening:</strong> Pairs visual inspection during conveyor transit with selective sorting to isolate cracked, warped, or off-tolerance prefabricated and modular building components.</li><li><strong>Perception Dataset Generation and Sim-to-Real Testing:</strong> Produces repeatable, high-throughput image and motion logs across controlled conveyor speeds and lighting conditions to train and validate computer vision models for downstream field or lab robotics.</li><li><strong>Human-Robot Workflows for Offsite Construction:</strong> Investigates safe cobot-assisted kitting, part sequencing, and sample preparation for industrialized building systems and smart construction laboratories.</li>
+  </ul>
             ]]>
         </content>
     </entry>
@@ -287,69 +378,47 @@
         </author>
         <link href="https://rmit-future-construction-lab.github.io/facility-spot-quadruped-platform/"/>
         <id>https://rmit-future-construction-lab.github.io/facility-spot-quadruped-platform/</id>
+        <media:content url="https://rmit-future-construction-lab.github.io/media/posts/21/Gemini_Generated_Image_8hmogc8hmogc8hmo.jpeg" medium="image" />
             <category term="facilities"/>
             <category term="1. Robotics Platforms"/>
 
         <updated>2026-12-08T20:23:07+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Capabilities Our Boston Dynamics Spot platform supports autonomous waypoint navigation, stair climbing, and rapid sensor integration for unstructured construction environments. Used across autonomous site mapping, progress capture, safety monitoring, and human-robot interaction field trials with industry partners.
+                        <img src="https://rmit-future-construction-lab.github.io/media/posts/21/Gemini_Generated_Image_8hmogc8hmogc8hmo.jpeg" alt="" />
+                    Capabilities The Boston Dynamics Spot Autonomous Quadruped Platform, equipped with the integrated Spot Arm, combines agile legged locomotion with six-degree-of-freedom mobile manipulation. Engineered to traverse stairs, uneven terrain, and cluttered indoor-outdoor spaces, the platform pairs onboard perception, autonomous navigation, and edge computing with dexterous grasping&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://rmit-future-construction-lab.github.io/media/posts/21/Gemini_Generated_Image_8hmogc8hmogc8hmo.jpeg" class="type:primaryImage" alt="" /></p>
                 
     <h2 id="capabilities">
       Capabilities
     </h2>
 
   <p>
-    Our Boston Dynamics Spot platform supports autonomous waypoint navigation, stair climbing, and rapid sensor integration for unstructured construction environments.
+    The Boston Dynamics Spot Autonomous Quadruped Platform, equipped with the integrated Spot Arm, combines agile legged locomotion with six-degree-of-freedom mobile manipulation. Engineered to traverse stairs, uneven terrain, and cluttered indoor-outdoor spaces, the platform pairs onboard perception, autonomous navigation, and edge computing with dexterous grasping and physical interaction.
   </p>
+
+  <ul>
+    <li><strong>All-Terrain Legged Mobility:</strong> Navigates stairs, ramps, gravel, thresholds, and unstructured jobsite surfaces where wheeled platforms cannot operate, maintaining dynamic balance across confined and multi-level environments.</li><li><strong>Mobile Manipulation with the Spot Arm:</strong> Features a 6-DoF manipulator capable of lifting up to 11 kg (and dragging up to 25 kg) with a ~1 m reach, equipped with an integrated 4K RGB-D gripper camera for visual servoing, grasping, door opening, and valve or switch actuation.</li><li><strong>360° Perception and Autonomous Navigation:</strong> Uses five onboard stereo camera pairs for real-time obstacle avoidance, SLAM-based mapping, and repeatable autonomous waypoint missions (Autowalk) with automatic self-charging dock return.</li><li><strong>Modular Payload and Edge Computing Integration:</strong> Supports top-mounted sensor payloads, LiDAR units, and onboard edge compute modules (such as Spot CORE I/O) with regulated power, time synchronization, and high-bandwidth Ethernet connectivity.</li><li><strong>Full SDK and Custom Autonomy Control: </strong>Exposes low-level and high-level Python and C++ APIs, ROS 2 interfaces, and live multi-camera video streams for developing custom perception, localization, and manipulation pipelines.</li>
+  </ul>
 
     <h2 id="research-applications">
       Research Applications
     </h2>
 
   <p>
-    Used across autonomous site mapping, progress capture, safety monitoring, and human-robot interaction field trials with industry partners.
-  </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Human-centric AI safety perception in dynamic infrastructure work zones</title>
-        <author>
-            <name>Sang</name>
-        </author>
-        <link href="https://rmit-future-construction-lab.github.io/human-centric-ai-safety-perception-work-zones/"/>
-        <id>https://rmit-future-construction-lab.github.io/human-centric-ai-safety-perception-work-zones/</id>
-            <category term="research"/>
-            <category term="2. AI &amp; Digital Twins"/>
-
-        <updated>2026-12-08T20:22:07+11:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Project Overview Using multi-camera AI perception and spatio-temporal trajectory prediction, this research anticipates high-risk interactions between workers, equipment, and autonomous robots. The resulting safety analytics framework supports proactive hazard alerts and evidence-based work zone safety design.
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                
-    <h2 id="project-overview">
-      Project Overview
-    </h2>
-
-  <p>
-    Using multi-camera AI perception and spatio-temporal trajectory prediction, this research anticipates high-risk interactions between workers, equipment, and autonomous robots.
+    In civil and construction engineering, mobile legged manipulation enables autonomous inspection, physical interaction, and continuous digital twin synchronization across dynamic, GPS-denied construction and infrastructure sites.
   </p>
 
-    <h2 id="expected-outcomes">
-      Expected Outcomes
-    </h2>
+  <ul>
+    <li><strong>Autonomous Construction Site Inspection and Progress Monitoring:</strong> Executes repeatable patrol routes across active multi-story buildings to capture visual and 3D spatial records for automated progress tracking and BIM-vs-as-built comparison.</li><li><strong>Structural Health Monitoring and Contact-Based Sensing:</strong> Carries optical, thermal, or acoustic payloads—and uses the manipulator to position contact sensors or markers—for non-destructive evaluation of bridges, tunnels, and concrete structures.</li><li><strong>Mobile Manipulation for Site Logistics and Interaction:</strong> Investigates autonomous debris clearing, object retrieval, door traversal, and physical asset interaction in unstructured construction and post-hazard environments.</li><li><strong>GPS-Denied Localization and Multi-Sensor Fusion:</strong> Serves as a mobile testbed for visual-inertial odometry, LiDAR SLAM, geomagnetic or RF-based indoor positioning, and open-vocabulary RGB-D scene understanding.</li><li><strong>Human-Robot Teaming and Safety Compliance:</strong> Evaluates autonomous hazard detection, personal protective equipment (PPE) verification, and collaborative field workflows alongside human workers in industrial and civil infrastructure settings.</li>
+  </ul>
 
   <p>
-    The resulting safety analytics framework supports proactive hazard alerts and evidence-based work zone safety design.
+    
   </p>
             ]]>
         </content>
