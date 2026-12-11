@@ -3,25 +3,305 @@
     <title>RMIT-Future-Construction-Lab</title>
     <link href="https://rmit-future-construction-lab.github.io/feed.xml" rel="self" />
     <link href="https://rmit-future-construction-lab.github.io" />
-    <updated>2026-12-11T12:37:36+11:00</updated>
+    <updated>2026-12-11T15:01:06+11:00</updated>
     <author>
         <name>Sang</name>
     </author>
     <id>https://rmit-future-construction-lab.github.io</id>
 
     <entry>
-        <title>Dr Wenkai Luo</title>
+        <title>IoT Sensor Networks for Structural Health and Infrastructure Monitoring</title>
         <author>
             <name>Sang</name>
         </author>
-        <link href="https://rmit-future-construction-lab.github.io/dr-wenkai-luo/"/>
-        <id>https://rmit-future-construction-lab.github.io/dr-wenkai-luo/</id>
-            <category term="alumni"/>
+        <link href="https://rmit-future-construction-lab.github.io/iot-sensor-networks-structural-health-monitoring/"/>
+        <id>https://rmit-future-construction-lab.github.io/iot-sensor-networks-structural-health-monitoring/</id>
+            <category term="research"/>
+            <category term="3. IoT &amp; Monitoring"/>
 
-        <updated>2026-12-10T17:00:27+11:00</updated>
+        <updated>2026-12-11T14:49:52+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Biography Dr Wenkai Luo is a PhD alumnus of the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University, and is affiliated with the School of Architecture and Civil Engineering at Chengdu University. His research centres on&hellip;
+                    Project Overview This research advances wireless IoT sensor networks, edge analytics, and BIM-linked telemetry for continuous structural health monitoring, early damage detection, and environmental condition tracking in civil infrastructure. Continuous IoT-based monitoring shifts civil infrastructure management from periodic manual inspection toward proactive, data-driven safety assurance&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <h2 id="project-overview">
+      Project Overview
+    </h2>
+
+  <p>
+    This research advances wireless IoT sensor networks, edge analytics, and BIM-linked telemetry for continuous structural health monitoring, early damage detection, and environmental condition tracking in civil infrastructure.
+  </p>
+
+    <h2 id="key-objectives">
+      Key Objectives
+    </h2>
+
+  <ul>
+    <li><strong>Distributed Structural and Material Monitoring:</strong> Deploy synchronized strain, acceleration, vibration, cracking, and environmental sensor nodes across concrete and steel structures from construction through long-term service.</li><li><strong>Edge Intelligence and Anomaly Detection:</strong> Develop lightweight signal processing and data-driven models at the network edge to detect structural anomalies, curing issues, and safety threshold exceedances in real time.</li><li><strong>BIM-IoT Digital Twin Integration:</strong> Connect live telemetry feeds with semantic BIM and infrastructure digital twins to support automated condition visualization and predictive maintenance planning.</li>
+  </ul>
+
+    <h2 id="industry-relevance">
+      Industry Relevance
+    </h2>
+
+  <p>
+    Continuous IoT-based monitoring shifts civil infrastructure management from periodic manual inspection toward proactive, data-driven safety assurance and extended structural service life.
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>AI and BIM for Lifecycle Carbon Assessment and Sustainable Construction</title>
+        <author>
+            <name>Sang</name>
+        </author>
+        <link href="https://rmit-future-construction-lab.github.io/ai-bim-lifecycle-carbon-sustainable-construction/"/>
+        <id>https://rmit-future-construction-lab.github.io/ai-bim-lifecycle-carbon-sustainable-construction/</id>
+            <category term="research"/>
+            <category term="2. AI &amp; BIM"/>
+
+        <updated>2026-12-11T14:49:51+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Project Overview This research integrates artificial intelligence, Building Information Modelling (BIM), and lifecycle assessment to evaluate and reduce embodied and operational carbon across building and civil infrastructure projects. Embedding automated carbon intelligence directly into BIM workflows empowers project teams to meet net-zero targets, optimize material&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <h2 id="project-overview">
+      Project Overview
+    </h2>
+
+  <p>
+    This research integrates artificial intelligence, Building Information Modelling (BIM), and lifecycle assessment to evaluate and reduce embodied and operational carbon across building and civil infrastructure projects.
+  </p>
+
+    <h2 id="key-objectives">
+      Key Objectives
+    </h2>
+
+  <ul>
+    <li><strong>BIM-Integrated Lifecycle Carbon Assessment:</strong> Automate quantity extraction and carbon accounting from digital building models to enable rapid sustainability evaluation during early design and retrofit stages.</li><li><strong>AI-Assisted Low-Carbon Design and Material Selection:</strong> Apply data-driven modelling and optimization to compare structural systems, low-carbon construction materials, and prefabricated alternatives.</li><li><strong>Sustainable Retrofit and Decarbonization Decision Support:</strong> Provide transparent environmental performance insights that help asset owners and engineers prioritize energy-efficient, low-carbon retrofit strategies.</li>
+  </ul>
+
+    <h2 id="industry-relevance">
+      Industry Relevance
+    </h2>
+
+  <p>
+    Embedding automated carbon intelligence directly into BIM workflows empowers project teams to meet net-zero targets, optimize material efficiency, and deliver resilient, sustainable built assets.
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>AI-Driven Building Information Modelling for Automated Design Intelligence</title>
+        <author>
+            <name>Sang</name>
+        </author>
+        <link href="https://rmit-future-construction-lab.github.io/ai-driven-bim-automated-design-intelligence/"/>
+        <id>https://rmit-future-construction-lab.github.io/ai-driven-bim-automated-design-intelligence/</id>
+            <category term="research"/>
+            <category term="2. AI &amp; BIM"/>
+
+        <updated>2026-12-11T14:49:50+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Project Overview This research investigates how artificial intelligence can interpret geometric and semantic knowledge embedded in digital building models (BIM and openBIM standards), establishing reliable pathways from building data to automated engineering reasoning. Automating design quality checks and BIM reasoning reduces manual review overhead, prevents&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <h2 id="project-overview">
+      Project Overview
+    </h2>
+
+  <p>
+    This research investigates how artificial intelligence can interpret geometric and semantic knowledge embedded in digital building models (BIM and openBIM standards), establishing reliable pathways from building data to automated engineering reasoning.
+  </p>
+
+    <h2 id="key-objectives">
+      Key Objectives
+    </h2>
+
+  <ul>
+    <li><strong>Digital Building Data Quality and Representation:</strong> Assess and improve the consistency, completeness, and machine-readability of BIM models to support downstream AI workflows.</li><li><strong>Intelligent Understanding of Building Models:</strong> Develop scalable AI representations that capture building geometry, component semantics, and spatial relationships across complex designs.</li><li><strong>Automated Design Review and Compliance Support:</strong> Enable early-stage design checking, flaw detection, and code compliance workflows to support smarter conventional and modular building delivery.</li>
+  </ul>
+
+    <h2 id="industry-relevance">
+      Industry Relevance
+    </h2>
+
+  <p>
+    Automating design quality checks and BIM reasoning reduces manual review overhead, prevents costly downstream clashes and rework, and improves digital collaboration across architecture, engineering, and construction teams.
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Vision-Guided Robotic Sorting for Circular Construction and Waste Recovery</title>
+        <author>
+            <name>Sang</name>
+        </author>
+        <link href="https://rmit-future-construction-lab.github.io/vision-guided-robotic-sorting-circular-construction/"/>
+        <id>https://rmit-future-construction-lab.github.io/vision-guided-robotic-sorting-circular-construction/</id>
+            <category term="research"/>
+            <category term="1. Robotics"/>
+
+        <updated>2026-12-11T14:49:49+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Project Overview Built around our Omron TM12S collaborative robotic sorting cell, this research combines computer vision, conveyor tracking, and adaptive robotic manipulation to automate construction and demolition waste (CDW) sorting and material handling. Automated robotic sorting addresses critical labor, safety, and contamination bottlenecks in construction&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <h2 id="project-overview">
+      Project Overview
+    </h2>
+
+  <p>
+    Built around our Omron TM12S collaborative robotic sorting cell, this research combines computer vision, conveyor tracking, and adaptive robotic manipulation to automate construction and demolition waste (CDW) sorting and material handling.
+  </p>
+
+    <h2 id="key-objectives">
+      Key Objectives
+    </h2>
+
+  <ul>
+    <li><strong>Vision-Guided Material Recognition:</strong> Develop robust perception and instance segmentation pipelines to identify concrete, masonry, timber, metals, and mixed construction materials under variable lighting and surface conditions.</li><li><strong>Dynamic Conveyor Tracking and Reactive Control:</strong> Synchronize collaborative robot trajectories and gripping strategies with continuously moving conveyor streams for accurate, high-throughput sorting.</li><li><strong>Circular Construction and Pilot-Scale Automation:</strong> Benchmark end-to-end robotic sorting workflows to improve material recovery purity, reduce landfill diversion costs, and support scalable pre-processing in circular construction.</li>
+  </ul>
+
+    <h2 id="industry-relevance">
+      Industry Relevance
+    </h2>
+
+  <p>
+    Automated robotic sorting addresses critical labor, safety, and contamination bottlenecks in construction waste recovery, accelerating the transition toward circular economy practices in the built environment.
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>CoastSafe Drones Completes CSIRO ON Prime 20 Program</title>
+        <author>
+            <name>Sang</name>
+        </author>
+        <link href="https://rmit-future-construction-lab.github.io/news-csiro-on-prime-20-coastsafe-drones/"/>
+        <id>https://rmit-future-construction-lab.github.io/news-csiro-on-prime-20-coastsafe-drones/</id>
+            <category term="news"/>
+
+        <updated>2026-12-11T14:24:00+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    In October 2026, two research teams from the Centre for Future Construction within RMIT’s Department of Civil and Infrastructure Engineering successfully completed CSIRO’s prestigious ON Prime 20 program and showcased their translational journey at the Mega Melbourne Showcase. Spearheading the robotics stream of this milestone,&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    In October 2026, two research teams from the Centre for Future Construction within RMIT’s Department of Civil and Infrastructure Engineering successfully completed CSIRO’s prestigious ON Prime 20 program and showcased their translational journey at the Mega Melbourne Showcase. Spearheading the robotics stream of this milestone, researchers from the Future Construction Lab led the <strong>CoastSafe Drones</strong> project, translating our lab’s autonomous robotics and AI perception research into real-world coastal safety impact.
+  </p>
+
+    <h2 id="coastsafe-drones">
+      CoastSafe Drones: Autonomous Robotics &amp; AI for Coastal Safety
+    </h2>
+
+  <p>
+    Led by Dr Haosen Chen together with A/Prof Lei Hou, Hiro Wang, Avish Singh, and Rochana Ranasinghe, mentored by Warwick Peel and supported by Prof. Kevin Guomin Zhang (Head of RMIT School of Engineering) and Prof. Dilan Robert (Dean of the Department of Civil and Infrastructure Engineering), CoastSafe Drones tackles safety challenges along unpatrolled beaches. By combining autonomous aerial robotics with AI-powered computer vision, the system automatically detects swimmers in distress and tracks environmental hazards, equipping lifesavers and local councils with real-time response intelligence.
+  </p>
+
+  <p>
+    Over the course of the ON Prime 20 program, our researchers stepped outside the lab to validate real-world impact, engage in deep customer discovery, and build strategic networks across industry and government, celebrating the showcase alongside the Centre for Future Construction’s Circular Resource Analytics team and CSIRO’s program facilitators.
+  </p>
+
+    <h2 id="full-post">
+      Full Post on LinkedIn
+    </h2>
+
+  <p>
+    For the full Centre for Future Construction announcement celebrating both ON Prime 20 teams, mentors, and CSIRO facilitators at the Mega Melbourne Showcase, read the official post on LinkedIn:
+  </p>
+
+  <p>
+    <strong><a href="https://lnkd.in/p/g_Kjtk5w" target="_blank" rel="noopener noreferrer">Centre for Future Construction at RMIT: CSIRO ON Prime 20 Mega Melbourne Showcase &rarr;</a></strong>
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Spot Robotics Showcased at TREMS Hub Beyond Technologies</title>
+        <author>
+            <name>Sang</name>
+        </author>
+        <link href="https://rmit-future-construction-lab.github.io/news-trems-hub-spot-robotics-showcase/"/>
+        <id>https://rmit-future-construction-lab.github.io/news-trems-hub-spot-robotics-showcase/</id>
+            <category term="news"/>
+
+        <updated>2026-12-11T14:23:59+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    On 19 October 2026, the Future Construction Lab joined the Centre for Future Construction at the TREMS Hub Beyond Technologies Showcase, held under the guidance of Distinguished Professor Sujeeva Setunge, Director of TREMS Hub and Associate Deputy Vice-Chancellor at RMIT University. Bringing together researchers and&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <p>
+    On 19 October 2026, the Future Construction Lab joined the Centre for Future Construction at the TREMS Hub Beyond Technologies Showcase, held under the guidance of Distinguished Professor Sujeeva Setunge, Director of TREMS Hub and Associate Deputy Vice-Chancellor at RMIT University. Bringing together researchers and industry professionals across circular economy solutions, smart technologies, and sustainable resource management, the event featured live demonstrations of our lab’s flagship <strong>Boston Dynamics Spot</strong> autonomous quadruped platform.
+  </p>
+
+    <h2 id="spot-showcase">
+      Autonomous Quadruped Robotics in Action
+    </h2>
+
+  <p>
+    Led by Prof. Kevin Guomin Zhang (Director of the Centre for Future Construction and Dean of the RMIT School of Engineering) alongside Future Construction Lab researchers A/Prof Lei Hou, Dr Haosen Chen, Shanuka Dodampegama, Sang Du, Avish Singh, and Rochana Ranasinghe, our team demonstrated how legged autonomous robotics can drive safer, smarter, and more sustainable construction workflows across five core capabilities:
+  </p>
+
+  <ul>
+    <li><strong>Remote Operation:</strong> Web-based teleoperation and control through Spot’s onboard Core I/O computer.</li><li><strong>Autonomous Navigation:</strong> GraphNav-based autonomous navigation along predefined site routes.</li><li><strong>Mission Planning:</strong> Graphical interface for configuring and executing repeatable robotic inspection missions.</li><li><strong>Robotic Manipulation:</strong> Interactive pick-and-place operations using Spot’s integrated robotic arm.</li><li><strong>3D Mapping:</strong> Real-time point cloud generation and spatial mapping of surrounding built environments.</li>
+  </ul>
+
+  <p>
+    These capabilities establish a practical foundation for autonomous site inspections, progress monitoring, safety assessments, and Building Information Modelling (BIM) and digital twin integration. Building on this showcase, our next steps include integrating an RGB-LiDAR sensor for richer environmental perception and developing an immersive Virtual Reality (VR) interface using Meta Quest 3 for intuitive remote operation and interactive site visualisation.
+  </p>
+
+    <h2 id="full-post">
+      Full Post on LinkedIn
+    </h2>
+
+  <p>
+    For the full Centre for Future Construction update and highlights from the TREMS Hub Beyond Technologies Showcase, read the official post on LinkedIn:
+  </p>
+
+  <p>
+    <strong><a href="https://lnkd.in/p/gVgVN5DS" target="_blank" rel="noopener noreferrer">Centre for Future Construction at RMIT: Boston Dynamics Spot at TREMS Hub Beyond Technologies Showcase &rarr;</a></strong>
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Baoyu Zhu</title>
+        <author>
+            <name>Sang</name>
+        </author>
+        <link href="https://rmit-future-construction-lab.github.io/baoyu-zhu/"/>
+        <id>https://rmit-future-construction-lab.github.io/baoyu-zhu/</id>
+            <category term="alumni"/>
+
+        <updated>2026-12-11T13:27:07+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Biography Baoyu Zhu is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University. Baoyu Zhu was a doctoral researcher in the School of Engineering at RMIT University, contributing to research on digital construction technologies and resilient infrastructure within the&hellip;
                 ]]>
             </summary>
         <content type="html">
@@ -32,25 +312,21 @@
     </h2>
 
   <p>
-    Dr Wenkai Luo is a PhD alumnus of the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University, and is affiliated with the School of Architecture and Civil Engineering at Chengdu University.
+    Baoyu Zhu is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University.
   </p>
 
   <p>
-    His research centres on green construction, life cycle carbon and environmental impact assessment, off-site prefabrication, and proactive building asset management. Through empirical studies spanning building foundations, structural systems, modular prefabrication, and highway infrastructure, his work quantifies direct and indirect emissions alongside economic costs to guide low-carbon construction delivery.
-  </p>
-
-  <p>
-    <strong>ORCID:</strong> <a href="https://orcid.org/0000-0003-2654-2695" target="_blank" rel="noopener noreferrer">0000-0003-2654-2695</a>
+    Baoyu Zhu was a doctoral researcher in the School of Engineering at RMIT University, contributing to research on digital construction technologies and resilient infrastructure within the Future Construction Lab.
   </p>
 <div><!-- ========== 研究关键词配置：直接增删 <li> 即可，系统按数量自动生成对应三维多面体 ========== -->
 <div class="fcl-kw-poly" data-speed="0.09">
   <ul class="fcl-kw-poly__keywords">
-    <li>Green Construction</li>
-    <li>Carbon Emission Assessment</li>
-    <li>Life Cycle Assessment</li>
-    <li>Off-Site Construction</li>
+    <li>Digital Construction</li>
+    <li>Civil & Infrastructure Engineering</li>
+    <li>Construction Technology</li>
+    <li>Smart Built Environment</li>
     <li>Sustainable Infrastructure</li>
-    <li>Building Asset Management</li>
+    <li>Engineering Systems</li>
   </ul>
 
   <div class="fcl-kw-poly__stage" aria-label="Interactive 3D Research Keywords Polyhedron">
@@ -842,407 +1118,2517 @@
       Publications
     </h2>
 
-    <h3 id="journal-articles">
-      Journal Articles
-    </h3>
-
-  <p class="pub-item">
-    <strong><a href="https://doi.org/10.1016/j.jclepro.2022.132710" target="_blank" rel="noopener noreferrer">A systematic review of green construction research using scientometrics methods</a></strong><br><strong>Wenkai Luo</strong>, Malindu Sandanayake, Lei Hou, Yongtao Tan, and Guomin Zhang (2022). <em>Journal of Cleaner Production</em>, 366, 132710. DOI: <a href="https://doi.org/10.1016/j.jclepro.2022.132710" target="_blank" rel="noopener noreferrer">10.1016/j.jclepro.2022.132710</a>
-  </p>
-
-  <p class="pub-item">
-    <strong><a href="https://doi.org/10.1080/15623599.2020.1768463" target="_blank" rel="noopener noreferrer">Towards a more extensive application of off-site construction: a technological review</a></strong><br>Lei Hou, Yongtao Tan, <strong>Wenkai Luo</strong>, Sheng Xu, Chao Mao, and Sungkon Moon (2022). <em>International Journal of Construction Management</em>, 22(11), 2154–2165. DOI: <a href="https://doi.org/10.1080/15623599.2020.1768463" target="_blank" rel="noopener noreferrer">10.1080/15623599.2020.1768463</a>
-  </p>
-
-  <p class="pub-item">
-    <strong><a href="https://doi.org/10.3390/su13147854" target="_blank" rel="noopener noreferrer">Construction Cost and Carbon Emission Assessment of a Highway Construction—A Case towards Sustainable Transportation</a></strong><br><strong>Wenkai Luo</strong>, Malindu Sandanayake, Guomin Zhang, and Yongtao Tan (2021). <em>Sustainability</em>, 13(14), 7854. DOI: <a href="https://doi.org/10.3390/su13147854" target="_blank" rel="noopener noreferrer">10.3390/su13147854</a>
-  </p>
-
-  <p class="pub-item">
-    <strong><a href="https://doi.org/10.1016/j.scs.2019.101520" target="_blank" rel="noopener noreferrer">Direct and indirect impact assessment in off-site construction—A case study in China</a></strong><br>Malindu Sandanayake, <strong>Wenkai Luo</strong>, and Guomin Zhang (2019). <em>Sustainable Cities and Society</em>, 48, 101520. DOI: <a href="https://doi.org/10.1016/j.scs.2019.101520" target="_blank" rel="noopener noreferrer">10.1016/j.scs.2019.101520</a>
-  </p>
-
-  <p class="pub-item">
-    <strong><a href="https://doi.org/10.1016/j.jclepro.2018.11.244" target="_blank" rel="noopener noreferrer">Direct and indirect carbon emissions in foundation construction – Two case studies of driven precast and cast-in-situ piles</a></strong><br><strong>Wenkai Luo</strong>, Malindu Sandanayake, and Guomin Zhang (2019). <em>Journal of Cleaner Production</em>, 211, 1517–1526. DOI: <a href="https://doi.org/10.1016/j.jclepro.2018.11.244" target="_blank" rel="noopener noreferrer">10.1016/j.jclepro.2018.11.244</a>
-  </p>
-
-  <p class="pub-item">
-    <strong><a href="https://doi.org/10.1016/j.jclepro.2017.03.041" target="_blank" rel="noopener noreferrer">Estimation and comparison of environmental emissions and impacts at foundation and structure construction stages of a building – A case study</a></strong><br>Malindu Sandanayake, Guomin Zhang, Sujeeva Setunge, <strong>Wenkai Luo</strong>, and Chun-Qing Li (2017). <em>Journal of Cleaner Production</em>, 151, 319–329. DOI: <a href="https://doi.org/10.1016/j.jclepro.2017.03.041" target="_blank" rel="noopener noreferrer">10.1016/j.jclepro.2017.03.041</a>
+  <p>
+    <em>Publications coming soon.</em>
   </p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>IoT Research Platform</title>
+        <title>Vibhawara Madampe</title>
         <author>
             <name>Sang</name>
         </author>
-        <link href="https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation-2/"/>
-        <id>https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation-2/</id>
-            <category term="facilities"/>
-            <category term="2. Sensing &amp; Testing"/>
+        <link href="https://rmit-future-construction-lab.github.io/vibhawara-madampe/"/>
+        <id>https://rmit-future-construction-lab.github.io/vibhawara-madampe/</id>
+            <category term="alumni"/>
 
-        <updated>2026-12-09T18:05:04+11:00</updated>
+        <updated>2026-12-11T13:26:07+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Capabilities TO DO TO DO
+                    Biography Vibhawara Madampe is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University. Vibhawara Madampe conducted doctoral research in the School of Engineering at RMIT University, contributing to work on digital construction and smart civil infrastructure within the Future&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                 
-    <h2 id="capabilities">
-      Capabilities
+    <h2 id="biography">
+      Biography
     </h2>
 
   <p>
-    TO DO
-  </p>
-
-    <h2 id="research-applications">
-      Research Applications
-    </h2>
-
-  <p>
-    TO DO
-  </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Visiting Researchers &amp; Honours / Masters Projects</title>
-        <author>
-            <name>Sang</name>
-        </author>
-        <link href="https://rmit-future-construction-lab.github.io/join-visiting-and-honours-projects/"/>
-        <id>https://rmit-future-construction-lab.github.io/join-visiting-and-honours-projects/</id>
-            <category term="join-us"/>
-
-        <updated>2026-12-08T20:30:07+11:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Student & Visiting Projects We offer hands-on Honours, Masters, and visiting research projects involving mobile robotics, collaborative robotic arms, LiDAR scanning, and AI-driven construction analytics. Interested students and visiting researchers are encouraged to reach out via email with their background and preferred research topic.
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                
-    <h2 id="student-and-visiting-projects">
-      Student & Visiting Projects
-    </h2>
-
-  <p>
-    We offer hands-on Honours, Masters, and visiting research projects involving mobile robotics, collaborative robotic arms, LiDAR scanning, and AI-driven construction analytics.
-  </p>
-
-    <h2 id="get-in-touch">
-      Get in Touch
-    </h2>
-
-  <p>
-    Interested students and visiting researchers are encouraged to reach out via email with their background and preferred research topic.
-  </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>PhD Opportunities</title>
-        <author>
-            <name>Sang</name>
-        </author>
-        <link href="https://rmit-future-construction-lab.github.io/join-phd-opportunities/"/>
-        <id>https://rmit-future-construction-lab.github.io/join-phd-opportunities/</id>
-            <category term="join-us"/>
-
-        <updated>2026-12-08T20:29:07+11:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    About the Opportunities We welcome applications from highly motivated candidates interested in pursuing a PhD at RMIT University in civil engineering robotics, autonomous systems, computer vision, 3D sensing, and digital twins. Please email A/Prof Lei Hou (lei.hou@rmit.edu.au) with your CV, academic transcripts, a brief statement&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                
-    <h2 id="about-the-opportunities">
-      About the Opportunities
-    </h2>
-
-  <p>
-    We welcome applications from highly motivated candidates interested in pursuing a PhD at RMIT University in civil engineering robotics, autonomous systems, computer vision, 3D sensing, and digital twins.
-  </p>
-
-    <h2 id="how-to-apply">
-      How to Apply
-    </h2>
-
-  <p>
-    Please email A/Prof Lei Hou (lei.hou@rmit.edu.au) with your CV, academic transcripts, a brief statement of research interests, and any relevant publications or project portfolios.
-  </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Future Construction Lab Showcases Research at RMIT Ministerial Visit for Skills Solutions Partnerships Announcement</title>
-        <author>
-            <name>Sang</name>
-        </author>
-        <link href="https://rmit-future-construction-lab.github.io/news-skills-solutions-partnerships-showcase/"/>
-        <id>https://rmit-future-construction-lab.github.io/news-skills-solutions-partnerships-showcase/</id>
-            <category term="news"/>
-
-        <updated>2026-12-08T20:27:07+11:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    In March 2026, RMIT University welcomed the Hon. Colin Brooks MP, Victorian Minister for Industry and Advanced Manufacturing, to the Advanced Manufacturing Precinct to announce the recipients of Round 2 of the Victorian Government’s Skills Solutions Partnerships (SSPs) program. Alongside the official announcement, the Future&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                
-  <p>
-    In March 2026, RMIT University welcomed the Hon. Colin Brooks MP, Victorian Minister for Industry and Advanced Manufacturing, to the Advanced Manufacturing Precinct to announce the recipients of Round 2 of the Victorian Government’s Skills Solutions Partnerships (SSPs) program. Alongside the official announcement, the Future Construction Lab participated in the on-site research showcase.
-  </p>
-
-    <h2 id="lab-showcase">
-      Future Construction Lab Showcase
-    </h2>
-
-  <p>
-    Representing the Centre for Future Construction (CFC) at RMIT’s School of Engineering, members of the Future Construction Lab showcased the lab’s applied research at the intersection of intelligent robotics, 3D sensing, artificial intelligence, and digital twins for civil infrastructure and construction automation. The exhibition provided an opportunity to share hands-on demonstrations with visiting government representatives, university leaders, and industry partners, highlighting how next-generation digital construction technologies align with Victoria’s priorities in advanced manufacturing and workforce capability building.
-  </p>
-
-    <h2 id="full-announcement">
-      Full Announcement on RMIT News
-    </h2>
-
-  <p>
-    For full details on the ministerial visit, the $1.7 million Round 2 Skills Solutions Partnerships funding, and RMIT’s industry-partnered micro-credentials in high-demand technology fields, read the official RMIT University news article:
+    Vibhawara Madampe is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University.
   </p>
 
   <p>
-    <strong><a href="https://www.rmit.edu.au/news/all-news/2026/mar/minister-attends-skills-solutions-partnerships-announcement" target="_blank" rel="noopener noreferrer">RMIT welcomes Minister of Industry and Advanced Manufacturing to announce Skills Solutions Partnerships &rarr;</a></strong>
+    Vibhawara Madampe conducted doctoral research in the School of Engineering at RMIT University, contributing to work on digital construction and smart civil infrastructure within the Future Construction Lab.
   </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Digital Twin Visualization &amp; Simulation Workstation</title>
-        <author>
-            <name>Sang</name>
-        </author>
-        <link href="https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation/"/>
-        <id>https://rmit-future-construction-lab.github.io/facility-digital-twin-simulation-workstation/</id>
-            <category term="facilities"/>
-            <category term="2. Sensing &amp; Testing"/>
-
-        <updated>2026-12-08T20:26:07+11:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Capabilities Runs real-time physics simulation (ROS 2 / Isaac / Unity) alongside BIM and GIS pipelines for full-scale virtual construction testing. Allows safe algorithm validation, multi-robot fleet testing, and interactive stakeholder demonstrations prior to physical site deployment.
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                
-    <h2 id="capabilities">
-      Capabilities
-    </h2>
 
   <p>
-    Runs real-time physics simulation (ROS 2 / Isaac / Unity) alongside BIM and GIS pipelines for full-scale virtual construction testing.
+    <strong>ORCID:</strong> <a href="https://orcid.org/0009-0001-2943-1061" target="_blank" rel="noopener noreferrer">0009-0001-2943-1061</a>
   </p>
-
-    <h2 id="research-applications">
-      Research Applications
-    </h2>
-
-  <p>
-    Allows safe algorithm validation, multi-robot fleet testing, and interactive stakeholder demonstrations prior to physical site deployment.
-  </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>3D Terrestrial LiDAR &amp; Multi-Modal Perception Suite</title>
-        <author>
-            <name>Sang</name>
-        </author>
-        <link href="https://rmit-future-construction-lab.github.io/facility-3d-lidar-perception-suite/"/>
-        <id>https://rmit-future-construction-lab.github.io/facility-3d-lidar-perception-suite/</id>
-        <media:content url="https://rmit-future-construction-lab.github.io/media/posts/23/image.jpg" medium="image" />
-            <category term="facilities"/>
-            <category term="2. Sensing &amp; Testing"/>
-
-        <updated>2026-12-08T20:25:07+11:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://rmit-future-construction-lab.github.io/media/posts/23/image.jpg" alt="" />
-                    Capabilities The FARO Terrestrial LiDAR System provides high-speed, non-contact 3D laser scanning for capturing millimeter-accurate point clouds of complex indoor and outdoor environments. Built for rapid field and laboratory deployment, it combines long-range distance measurement with onboard panoramic imaging to produce dense, photorealistic spatial datasets.
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://rmit-future-construction-lab.github.io/media/posts/23/image.jpg" class="type:primaryImage" alt="" /></p>
-                
-    <h2 id="capabilities">
-      Capabilities
-    </h2>
-
-  <p>
-    The FARO Terrestrial LiDAR System provides high-speed, non-contact 3D laser scanning for capturing millimeter-accurate point clouds of complex indoor and outdoor environments. Built for rapid field and laboratory deployment, it combines long-range distance measurement with onboard panoramic imaging to produce dense, photorealistic spatial datasets.
-  </p>
-
-  <ul>
-    <li><strong>High-Density 3D Point Cloud Acquisition:</strong> Captures up to 2 million points per second with millimeter-level ranging accuracy, resolving fine surface geometry, structural edges, and spatial relationships across large scenes.</li><li><strong>Integrated HDR Colorization and Field Registration:</strong> Pairs laser measurements with high-dynamic-range panoramic imagery and onboard automated registration to generate true-color, multi-station point clouds directly on site.</li><li><strong>Flexible Indoor and Outdoor Deployment:</strong> Operates reliably across laboratory test rigs, building interiors, and open construction sites, typically covering ranges from 0.5 m up to 70–350 m depending on target reflectivity and scanner configuration.</li><li><strong>Portable and Autonomous Operation:</strong> Features a compact, weather-sealed form factor with battery power and wireless control, allowing rapid setup across multi-level structures and constrained spaces without external cabling.</li><li><strong>Standardized Data Export for Digital Workflows:</strong> Exports point clouds into open and industry-standard formats (such as E57, LAS/LAZ, XYZ, and RCP) for seamless integration into BIM platforms, CAD software, and custom Python or C++ processing pipelines.</li>
+<div><!-- ========== 研究关键词配置：直接增删 <li> 即可，系统按数量自动生成对应三维多面体 ========== -->
+<div class="fcl-kw-poly" data-speed="0.09">
+  <ul class="fcl-kw-poly__keywords">
+    <li>Digital Construction</li>
+    <li>Smart Infrastructure</li>
+    <li>Construction Automation</li>
+    <li>Civil & Infrastructure Engineering</li>
+    <li>Data-Driven Engineering</li>
+    <li>Built Environment</li>
   </ul>
 
-    <h2 id="research-applications">
-      Research Applications
+  <div class="fcl-kw-poly__stage" aria-label="Interactive 3D Research Keywords Polyhedron">
+    <canvas class="fcl-kw-poly__canvas"></canvas>
+    <div class="fcl-kw-poly__labels" aria-hidden="true"></div>
+    <div class="fcl-kw-poly__meta">
+      <span class="fcl-kw-poly__hint">Drag to rotate</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .fcl-kw-poly {
+    --poly-accent: var(--brand-primary, #B84A43);
+    --poly-accent-dark: var(--brand-primary-hover, #9E3B35);
+    --poly-ink: var(--brand-ink, #1E252C);
+    position: relative;
+    width: 100%;
+    margin: 1.25rem 0 1.75rem;
+    box-sizing: border-box;
+  }
+
+  .fcl-kw-poly *,
+  .fcl-kw-poly *::before,
+  .fcl-kw-poly *::after {
+    box-sizing: border-box;
+  }
+
+  /* 语义化关键词列表：对屏幕阅读器与 SEO 可见，视觉上由三维多面体承载 */
+  .fcl-kw-poly__keywords {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    list-style: none !important;
+  }
+
+  .fcl-kw-poly__stage {
+    position: relative;
+    width: 100%;
+    height: clamp(380px, 50vw, 480px);
+    overflow: hidden;
+    border-radius: 10px;
+    background: radial-gradient(
+      70% 74% at 50% 48%,
+      rgba(255, 255, 255, 0.86) 0%,
+      rgba(255, 255, 255, 0.62) 68%,
+      rgba(250, 248, 247, 0.46) 100%
+    );
+    border: 1px solid rgba(30, 37, 44, 0.11);
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .fcl-kw-poly__stage:hover {
+    border-color: rgba(184, 74, 67, 0.28);
+    box-shadow: 0 6px 24px -10px rgba(30, 37, 44, 0.08);
+  }
+
+  .fcl-kw-poly__stage.is-dragging {
+    cursor: grabbing;
+  }
+
+  .fcl-kw-poly__canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  .fcl-kw-poly__labels {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .fcl-kw-poly__label {
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 180px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.48);
+    border: 1px solid transparent;
+    color: var(--poly-ink);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.26;
+    letter-spacing: -0.005em;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.96), 0 0 3px rgba(255, 255, 255, 0.96);
+    white-space: normal;
+    word-break: break-word;
+    pointer-events: auto;
+    cursor: pointer;
+    will-change: transform, opacity;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .fcl-kw-poly__label.is-active {
+    color: var(--poly-accent-dark);
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.94);
+    border-color: rgba(184, 74, 67, 0.42);
+    box-shadow: 0 4px 14px -4px rgba(184, 74, 67, 0.20);
+  }
+
+  .fcl-kw-poly__label.is-neighbor {
+    color: var(--poly-ink);
+    background: rgba(255, 255, 255, 0.72);
+    border-color: rgba(184, 74, 67, 0.16);
+  }
+
+  .fcl-kw-poly__meta {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 10px;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: rgba(30, 37, 44, 0.42);
+  }
+
+  @media (max-width: 640px) {
+    .fcl-kw-poly__stage {
+      height: 360px;
+    }
+
+    .fcl-kw-poly__label {
+      max-width: 122px;
+      font-size: 0.71rem;
+      padding: 2px 7px;
+    }
+  }
+</style>
+
+<script>
+(function () {
+  function norm(v) {
+    var l = Math.hypot(v[0], v[1], v[2]) || 1;
+    return [v[0] / l, v[1] / l, v[2] / l];
+  }
+  function sub(a, b) {
+    return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+  }
+  function cross(a, b) {
+    return [
+      a[1] * b[2] - a[2] * b[1],
+      a[2] * b[0] - a[0] * b[2],
+      a[0] * b[1] - a[1] * b[0]
+    ];
+  }
+  function dot(a, b) {
+    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  }
+
+  // 根据关键词数量自动构建凸三维多面体（经典正多面体/反棱柱 + 通用球面排斥凸包）
+  function buildPolyhedron(n) {
+    var i, j, k, a, kn, edges = [], vertices = [];
+    if (n <= 0) return { vertices: [], edges: [], label: '' };
+    if (n === 1) return { vertices: [[0, 0, 0]], edges: [], label: '1 vertex' };
+    if (n === 2) return { vertices: [[-0.82, 0, 0], [0.82, 0, 0]], edges: [[0, 1]], label: '2 vertices' };
+    if (n === 3) {
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), Math.sin(a), 0]);
+      }
+      return { vertices: vertices, edges: [[0, 1], [1, 2], [2, 0]], label: 'Triangle · 3V' };
+    }
+    if (n === 4) {
+      var s = 1 / Math.sqrt(3);
+      return {
+        vertices: [[s, s, s], [s, -s, -s], [-s, s, -s], [-s, -s, s]],
+        edges: [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]],
+        label: 'Tetrahedron · 4V'
+      };
+    }
+    if (n === 5) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      return {
+        vertices: vertices,
+        edges: [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [3, 4], [4, 2]],
+        label: 'Triangular Bipyramid · 5V'
+      };
+    }
+    if (n === 6) {
+      return {
+        vertices: [[0, 1, 0], [0, -1, 0], [1, 0, 0], [0, 0, 1], [-1, 0, 0], [0, 0, -1]],
+        edges: [[0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [1, 3], [1, 4], [1, 5], [2, 3], [3, 4], [4, 5], [5, 2]],
+        label: 'Octahedron · 6V'
+      };
+    }
+    if (n === 7) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        edges.push([0, 2 + k], [1, 2 + k], [2 + k, 2 + ((k + 1) % 5)]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Bipyramid · 7V' };
+    }
+    if (n === 8) {
+      // 正四棱反棱柱：16 条等长棱，上下顶点错位 45°，旋转时各关键词分布最舒展
+      var hr8 = Math.pow(2, -0.75);
+      var r8 = 1 / Math.sqrt(1 + hr8 * hr8);
+      var h8 = r8 * hr8;
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2;
+        vertices.push([r8 * Math.cos(a), h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2 + Math.PI / 4;
+        vertices.push([r8 * Math.cos(a), -h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        kn = (k + 1) % 4;
+        edges.push([k, kn], [4 + k, 4 + kn], [k, 4 + k], [kn, 4 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Square Antiprism · 8V' };
+    }
+    if (n === 10) {
+      var s1 = Math.sin(Math.PI / 5);
+      var s2 = Math.sin(Math.PI / 10);
+      var hr10 = Math.sqrt(s1 * s1 - s2 * s2);
+      var r10 = 1 / Math.sqrt(1 + hr10 * hr10);
+      var h10 = r10 * hr10;
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([r10 * Math.cos(a), h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5 + Math.PI / 5;
+        vertices.push([r10 * Math.cos(a), -h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        kn = (k + 1) % 5;
+        edges.push([k, kn], [5 + k, 5 + kn], [k, 5 + k], [kn, 5 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Antiprism · 10V' };
+    }
+    if (n === 12) {
+      var phi = (1 + Math.sqrt(5)) / 2;
+      var raw12 = [
+        [0, 1, phi], [0, -1, phi], [0, 1, -phi], [0, -1, -phi],
+        [1, phi, 0], [-1, phi, 0], [1, -phi, 0], [-1, -phi, 0],
+        [phi, 0, 1], [-phi, 0, 1], [phi, 0, -1], [-phi, 0, -1]
+      ];
+      vertices = raw12.map(norm);
+      for (i = 0; i < 12; i++) {
+        for (j = i + 1; j < 12; j++) {
+          var d12 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d12[0], d12[1], d12[2]) < 1.15) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Icosahedron · 12V' };
+    }
+    if (n === 20) {
+      var phi20 = (1 + Math.sqrt(5)) / 2;
+      var inv20 = 1 / phi20;
+      var raw20 = [];
+      [-1, 1].forEach(function (sx) {
+        [-1, 1].forEach(function (sy) {
+          [-1, 1].forEach(function (sz) { raw20.push([sx, sy, sz]); });
+        });
+      });
+      [-1, 1].forEach(function (sa) {
+        [-1, 1].forEach(function (sb) {
+          raw20.push([0, sa * inv20, sb * phi20]);
+          raw20.push([sa * inv20, sb * phi20, 0]);
+          raw20.push([sa * phi20, 0, sb * inv20]);
+        });
+      });
+      vertices = raw20.map(norm);
+      for (i = 0; i < 20; i++) {
+        for (j = i + 1; j < 20; j++) {
+          var d20 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d20[0], d20[1], d20[2]) < 0.85) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Dodecahedron · 20V' };
+    }
+
+    // 任意顶点数量 N：黄金螺旋球面分布 + Thomson 能量松弛 + 精确三维凸包
+    var ga = Math.PI * (3 - Math.sqrt(5));
+    var pts = [];
+    for (i = 0; i < n; i++) {
+      var y = 1 - (2 * (i + 0.5)) / n;
+      var rad = Math.sqrt(Math.max(0, 1 - y * y));
+      var th = ga * i;
+      pts.push([rad * Math.cos(th), y, rad * Math.sin(th)]);
+    }
+
+    for (var iter = 0; iter < 90; iter++) {
+      var step = 0.08 / (1 + iter * 0.06);
+      var forces = [];
+      for (i = 0; i < n; i++) forces.push([0, 0, 0]);
+      for (i = 0; i < n; i++) {
+        for (j = i + 1; j < n; j++) {
+          var dx = pts[i][0] - pts[j][0];
+          var dy = pts[i][1] - pts[j][1];
+          var dz = pts[i][2] - pts[j][2];
+          var d2 = dx * dx + dy * dy + dz * dz + 1e-6;
+          var inv = 1 / (d2 * Math.sqrt(d2));
+          forces[i][0] += dx * inv; forces[i][1] += dy * inv; forces[i][2] += dz * inv;
+          forces[j][0] -= dx * inv; forces[j][1] -= dy * inv; forces[j][2] -= dz * inv;
+        }
+      }
+      for (i = 0; i < n; i++) {
+        var f = forces[i], p = pts[i];
+        var radial = dot(f, p);
+        var tx = f[0] - radial * p[0];
+        var ty = f[1] - radial * p[1];
+        var tz = f[2] - radial * p[2];
+        var tlen = Math.hypot(tx, ty, tz) || 1;
+        var move = Math.min(step, step * tlen);
+        pts[i] = norm([p[0] + (tx / tlen) * move, p[1] + (ty / tlen) * move, p[2] + (tz / tlen) * move]);
+      }
+    }
+
+    var i0 = 0, i1 = 1, i2 = 2, i3 = 3, best = -1;
+    for (i = 1; i < n; i++) {
+      var dv = sub(pts[i], pts[i0]);
+      var lv = dot(dv, dv);
+      if (lv > best) { best = lv; i1 = i; }
+    }
+    best = -1;
+    var e01 = sub(pts[i1], pts[i0]);
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1) continue;
+      var cv = cross(e01, sub(pts[i], pts[i0]));
+      var lc = dot(cv, cv);
+      if (lc > best) { best = lc; i2 = i; }
+    }
+    best = -1;
+    var n012 = norm(cross(e01, sub(pts[i2], pts[i0])));
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1 || i === i2) continue;
+      var lp = Math.abs(dot(n012, sub(pts[i], pts[i0])));
+      if (lp > best) { best = lp; i3 = i; }
+    }
+
+    var tetCenter = [
+      (pts[i0][0] + pts[i1][0] + pts[i2][0] + pts[i3][0]) / 4,
+      (pts[i0][1] + pts[i1][1] + pts[i2][1] + pts[i3][1]) / 4,
+      (pts[i0][2] + pts[i1][2] + pts[i2][2] + pts[i3][2]) / 4
+    ];
+
+    function makeFace(va, vb, vc) {
+      var nm = norm(cross(sub(pts[vb], pts[va]), sub(pts[vc], pts[va])));
+      if (dot(nm, sub(pts[va], tetCenter)) < 0) {
+        var t = vb; vb = vc; vc = t;
+        nm = [-nm[0], -nm[1], -nm[2]];
+      }
+      return { v: [va, vb, vc], n: nm, d: dot(nm, pts[va]) };
+    }
+
+    var faces = [
+      makeFace(i0, i1, i2),
+      makeFace(i0, i1, i3),
+      makeFace(i0, i2, i3),
+      makeFace(i1, i2, i3)
+    ];
+
+    var used = {};
+    used[i0] = used[i1] = used[i2] = used[i3] = true;
+
+    for (var pIdx = 0; pIdx < n; pIdx++) {
+      if (used[pIdx]) continue;
+      var pt = pts[pIdx];
+      var visible = [];
+      var kept = [];
+      for (i = 0; i < faces.length; i++) {
+        if (dot(faces[i].n, pt) - faces[i].d > 1e-7) visible.push(faces[i]);
+        else kept.push(faces[i]);
+      }
+      if (!visible.length) continue;
+      var dirMap = new Map();
+      for (i = 0; i < visible.length; i++) {
+        var fv = visible[i].v;
+        var pairs = [[fv[0], fv[1]], [fv[1], fv[2]], [fv[2], fv[0]]];
+        for (j = 0; j < 3; j++) {
+          var u = pairs[j][0], v = pairs[j][1];
+          var revKey = v + ',' + u;
+          if (dirMap.has(revKey)) dirMap.delete(revKey);
+          else dirMap.set(u + ',' + v, [u, v]);
+        }
+      }
+      dirMap.forEach(function (pair) {
+        var nm = norm(cross(sub(pts[pair[1]], pts[pair[0]]), sub(pt, pts[pair[0]])));
+        kept.push({ v: [pair[0], pair[1], pIdx], n: nm, d: dot(nm, pt) });
+      });
+      faces = kept;
+    }
+
+    var edgeMap = new Map();
+    for (i = 0; i < faces.length; i++) {
+      var fvs = faces[i].v;
+      var ep = [[fvs[0], fvs[1]], [fvs[1], fvs[2]], [fvs[2], fvs[0]]];
+      for (j = 0; j < 3; j++) {
+        var ea = Math.min(ep[j][0], ep[j][1]);
+        var eb = Math.max(ep[j][0], ep[j][1]);
+        var key = ea + ',' + eb;
+        if (!edgeMap.has(key)) edgeMap.set(key, { pair: [ea, eb], normals: [faces[i].n] });
+        else edgeMap.get(key).normals.push(faces[i].n);
+      }
+    }
+    edgeMap.forEach(function (entry) {
+      if (entry.normals.length === 2 && dot(entry.normals[0], entry.normals[1]) > 0.999) return;
+      edges.push(entry.pair);
+    });
+
+    return { vertices: pts, edges: edges, label: 'Polyhedron · ' + n + 'V' };
+  }
+
+  // 3x3 旋转矩阵辅助（无万向节死锁，支持丝滑自由拖拽 + 极缓慢自转）
+  function matMul(A, B) {
+    var C = new Float64Array(9);
+    for (var r = 0; r < 3; r++) {
+      for (var c = 0; c < 3; c++) {
+        C[r * 3 + c] =
+          A[r * 3 + 0] * B[0 * 3 + c] +
+          A[r * 3 + 1] * B[1 * 3 + c] +
+          A[r * 3 + 2] * B[2 * 3 + c];
+      }
+    }
+    return C;
+  }
+
+  function rotAxis(ax, ay, az, angle) {
+    var l = Math.hypot(ax, ay, az) || 1;
+    var x = ax / l, y = ay / l, z = az / l;
+    var c = Math.cos(angle), s = Math.sin(angle), t = 1 - c;
+    return new Float64Array([
+      t * x * x + c,     t * x * y - s * z, t * x * z + s * y,
+      t * x * y + s * z, t * y * y + c,     t * y * z - s * x,
+      t * x * z - s * y, t * y * z + s * x, t * z * z + c
+    ]);
+  }
+
+  function orthoMat(M) {
+    var r0 = norm([M[0], M[1], M[2]]);
+    var r1raw = [M[3], M[4], M[5]];
+    var d01 = dot(r0, r1raw);
+    var r1 = norm([r1raw[0] - d01 * r0[0], r1raw[1] - d01 * r0[1], r1raw[2] - d01 * r0[2]]);
+    var r2 = cross(r0, r1);
+    return new Float64Array([r0[0], r0[1], r0[2], r1[0], r1[1], r1[2], r2[0], r2[1], r2[2]]);
+  }
+
+  function initWidget(root) {
+    if (root.dataset.polyInit) return;
+    root.dataset.polyInit = '1';
+
+    var keywords = Array.prototype.slice
+      .call(root.querySelectorAll('.fcl-kw-poly__keywords li'))
+      .map(function (li) { return (li.textContent || '').trim(); })
+      .filter(Boolean);
+
+    if (!keywords.length) return;
+
+    var stage = root.querySelector('.fcl-kw-poly__stage');
+    var canvas = root.querySelector('.fcl-kw-poly__canvas');
+    var labelsLayer = root.querySelector('.fcl-kw-poly__labels');
+    if (!stage || !canvas || !canvas.getContext || !labelsLayer) return;
+
+    var ctx = canvas.getContext('2d');
+    var poly = buildPolyhedron(keywords.length);
+
+    var adj = keywords.map(function () { return new Set(); });
+    poly.edges.forEach(function (e) {
+      adj[e[0]].add(e[1]);
+      adj[e[1]].add(e[0]);
+    });
+
+    // 生成每个顶点对应的关键词标签
+    var labelEls = keywords.map(function (kw, idx) {
+      var el = document.createElement('span');
+      el.className = 'fcl-kw-poly__label';
+      el.textContent = kw;
+      el.setAttribute('role', 'button');
+      el.setAttribute('tabindex', '0');
+      el.addEventListener('mouseenter', function () { setHovered(idx); });
+      el.addEventListener('mouseleave', function () { if (hoveredIdx === idx) setHovered(-1); });
+      el.addEventListener('focus', function () { setHovered(idx); });
+      el.addEventListener('blur', function () { if (hoveredIdx === idx) setHovered(-1); });
+      labelsLayer.appendChild(el);
+      return el;
+    });
+
+    var hoveredIdx = -1;
+    function setHovered(idx) {
+      hoveredIdx = idx;
+      for (var i = 0; i < labelEls.length; i++) {
+        labelEls[i].classList.toggle('is-active', i === idx);
+        labelEls[i].classList.toggle('is-neighbor', idx !== -1 && i !== idx && adj[idx].has(i));
+      }
+      if (reduceMotion) renderFrame();
+    }
+
+    var baseSpeed = parseFloat(root.getAttribute('data-speed'));
+    if (!(baseSpeed >= 0)) baseSpeed = 0.09; // 极缓慢转动（约 70 秒/圈）
+
+    // 初始倾角：让多面体从打开页面第一帧就呈现出清晰舒展的三维透视感
+    var rotM = matMul(rotAxis(1, 0, 0, 0.34), rotAxis(0, 1, 0, 0.42));
+    rotM = matMul(rotAxis(0, 0, 1, 0.08), rotM);
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var w = 0, h = 0, dpr = 1;
+    var inView = true;
+    var rafId = null;
+    var lastTime = 0;
+
+    // 拖拽交互状态（含松手后的平滑惯性衰减）
+    var isDragging = false;
+    var lastPtrX = 0, lastPtrY = 0;
+    var velY = 0, velX = 0;
+    var speedFactor = 1;
+
+    function resize() {
+      var rect = stage.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = rect.width;
+      h = rect.height;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      renderFrame();
+    }
+
+    var projected = poly.vertices.map(function () {
+      return { x: 0, y: 0, z: 0, scale: 1 };
+    });
+
+    function renderFrame() {
+      if (!w || !h) return;
+      ctx.clearRect(0, 0, w, h);
+
+      var cx = w * 0.5;
+      var cy = h * 0.49;
+      var isNarrow = w < 520;
+      var radius = Math.min(w * (isNarrow ? 0.265 : 0.27), h * 0.365);
+      var focal = 4.2;
+
+      var i;
+      for (i = 0; i < poly.vertices.length; i++) {
+        var v = poly.vertices[i];
+        var rx = rotM[0] * v[0] + rotM[1] * v[1] + rotM[2] * v[2];
+        var ry = rotM[3] * v[0] + rotM[4] * v[1] + rotM[5] * v[2];
+        var rz = rotM[6] * v[0] + rotM[7] * v[1] + rotM[8] * v[2];
+        var pScale = focal / (focal - rz);
+        projected[i].x = cx + rx * radius * pScale;
+        projected[i].y = cy - ry * radius * pScale;
+        projected[i].z = rz;
+        projected[i].scale = pScale;
+      }
+
+      // 1. 仅绘制镂空多面体的淡显棱边（由远及近排序，随深度平滑淡出）
+      var sortedEdges = poly.edges.map(function (e) {
+        return {
+          a: e[0],
+          b: e[1],
+          z: (projected[e[0]].z + projected[e[1]].z) * 0.5
+        };
+      });
+      sortedEdges.sort(function (u, v) { return u.z - v.z; });
+
+      ctx.lineCap = 'round';
+      for (i = 0; i < sortedEdges.length; i++) {
+        var ed = sortedEdges[i];
+        var pa = projected[ed.a];
+        var pb = projected[ed.b];
+        var depthT = Math.max(0, Math.min(1, (ed.z + 1) * 0.5));
+        var isIncident = hoveredIdx !== -1 && (ed.a === hoveredIdx || ed.b === hoveredIdx);
+
+        ctx.beginPath();
+        ctx.moveTo(pa.x, pa.y);
+        ctx.lineTo(pb.x, pb.y);
+
+        if (isIncident) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.30 + depthT * 0.38).toFixed(3) + ')';
+          ctx.lineWidth = 1.1 + depthT * 0.55;
+        } else {
+          var dim = hoveredIdx !== -1 ? 0.58 : 1;
+          var alpha = (0.085 + depthT * 0.215) * dim;
+          ctx.strokeStyle = 'rgba(30, 37, 44, ' + alpha.toFixed(3) + ')';
+          ctx.lineWidth = 0.82 + depthT * 0.45;
+        }
+        ctx.stroke();
+      }
+
+      // 2. 绘制顶点几何节点（由远及近排序）
+      var order = [];
+      for (i = 0; i < projected.length; i++) order.push(i);
+      order.sort(function (aIdx, bIdx) { return projected[aIdx].z - projected[bIdx].z; });
+
+      for (i = 0; i < order.length; i++) {
+        var idx = order[i];
+        var pt = projected[idx];
+        var t = Math.max(0, Math.min(1, (pt.z + 1) * 0.5));
+        var isAct = idx === hoveredIdx;
+        var isNbr = hoveredIdx !== -1 && !isAct && adj[hoveredIdx].has(idx);
+        var dimV = hoveredIdx !== -1 && !isAct && !isNbr ? 0.45 : 1;
+
+        var ringR = isAct ? 8.2 : (4.4 + t * 2.2);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, ringR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, 0.48)';
+          ctx.lineWidth = 1.25;
+        } else if (isNbr) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.18 + t * 0.24).toFixed(3) + ')';
+          ctx.lineWidth = 1.0;
+        } else {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + ((0.09 + t * 0.19) * dimV).toFixed(3) + ')';
+          ctx.lineWidth = 0.9;
+        }
+        ctx.stroke();
+
+        var dotR = isAct ? 3.8 : (1.9 + t * 1.45);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, dotR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.fillStyle = 'rgba(184, 74, 67, 0.96)';
+        } else if (isNbr) {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + (0.45 + t * 0.42).toFixed(3) + ')';
+        } else {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + ((0.28 + t * 0.54) * dimV).toFixed(3) + ')';
+        }
+        ctx.fill();
+
+        // 3. 更新对应关键词标签的位置、景深透明度与层级（平滑径向外移，完整露出镂空骨架与顶点）
+        var el = labelEls[idx];
+        var dx = pt.x - cx;
+        var dy = pt.y - cy;
+        var dist = Math.hypot(dx, dy, 52);
+        var ox = (dx / dist) * (isNarrow ? 18 : 28);
+        var oy = (dy / dist) * (isNarrow ? 16 : 22);
+
+        var padX = isNarrow ? 64 : 96;
+        var padY = 24;
+        var lx = Math.max(padX, Math.min(w - padX, pt.x + ox));
+        var ly = Math.max(padY, Math.min(h - padY - 14, pt.y + oy));
+
+        var lScale = isAct ? 1.04 : (0.87 + t * 0.15);
+        var lOpacity = isAct ? 1 : (isNbr ? (0.68 + t * 0.30) : ((0.40 + t * 0.60) * dimV));
+
+        el.style.transform =
+          'translate3d(' + lx.toFixed(1) + 'px,' + ly.toFixed(1) + 'px,0) translate(-50%,-50%) scale(' + lScale.toFixed(3) + ')';
+        el.style.opacity = lOpacity.toFixed(3);
+        el.style.zIndex = String(isAct ? 999 : Math.round((pt.z + 2) * 100));
+      }
+    }
+
+    function tick(now) {
+      rafId = null;
+      if (document.hidden || !inView) return;
+
+      var dt = lastTime ? Math.min(0.05, Math.max(0.001, (now - lastTime) * 0.001)) : 0.016;
+      lastTime = now;
+
+      if (!isDragging) {
+        // 悬停关键词时平滑减速，便于阅读
+        var targetFactor = hoveredIdx !== -1 ? 0.12 : 1;
+        speedFactor += (targetFactor - speedFactor) * Math.min(1, dt * 4.5);
+
+        // 惯性阻尼
+        if (Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+          var dragStep = matMul(rotAxis(0, 1, 0, velY * dt), rotAxis(1, 0, 0, velX * dt));
+          rotM = orthoMat(matMul(dragStep, rotM));
+          var damp = Math.exp(-dt * 4.2);
+          velY *= damp;
+          velX *= damp;
+        }
+
+        // 极缓慢的平滑三维自转（略带倾角轴线，自然展示全部顶点与镂空空间感）
+        if (!reduceMotion && baseSpeed > 0) {
+          var stepRot = rotAxis(0.24, 1.0, 0.08, baseSpeed * speedFactor * dt);
+          rotM = orthoMat(matMul(stepRot, rotM));
+        }
+      }
+
+      renderFrame();
+      if (!reduceMotion || isDragging || Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    function startLoop() {
+      if (!rafId && !document.hidden && inView) {
+        lastTime = 0;
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    // 指针拖拽旋转
+    stage.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isDragging = true;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      velX = 0;
+      velY = 0;
+      stage.classList.add('is-dragging');
+      if (stage.setPointerCapture) {
+        try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    });
+
+    stage.addEventListener('pointermove', function (e) {
+      if (!isDragging) return;
+      var dx = e.clientX - lastPtrX;
+      var dy = e.clientY - lastPtrY;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      var angY = dx * 0.0065;
+      var angX = dy * 0.0065;
+      rotM = orthoMat(matMul(matMul(rotAxis(0, 1, 0, angY), rotAxis(1, 0, 0, angX)), rotM));
+      velY = angY * 45;
+      velX = angX * 45;
+      renderFrame();
+    });
+
+    function endDrag(e) {
+      if (!isDragging) return;
+      isDragging = false;
+      stage.classList.remove('is-dragging');
+      if (e && stage.releasePointerCapture) {
+        try { stage.releasePointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    }
+
+    stage.addEventListener('pointerup', endDrag);
+    stage.addEventListener('pointercancel', endDrag);
+
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(resize).observe(stage);
+    }
+    window.addEventListener('resize', resize, { passive: true });
+
+    if (typeof IntersectionObserver !== 'undefined') {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0] && entries[0].isIntersecting;
+        if (inView) startLoop();
+        else if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      }, { threshold: 0.05 }).observe(stage);
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) {
+        if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      } else if (inView) {
+        startLoop();
+      }
+    });
+
+    resize();
+    if (!reduceMotion) startLoop();
+  }
+
+  document.querySelectorAll('.fcl-kw-poly').forEach(initWidget);
+})();
+</script></div>
+
+    <h2 id="publications">
+      Publications
     </h2>
 
   <p>
-    Terrestrial laser scanning serves as a foundational sensing modality for digitizing built assets, validating structural geometry, and connecting physical infrastructure with BIM and digital twins.
+    <em>Publications coming soon.</em>
   </p>
-
-  <ul>
-    <li><strong>Scan-to-BIM and Automated As-Built Modelling:</strong> Captures existing buildings, structural frames, and MEP layouts to develop and benchmark automated point-cloud-to-BIM reconstruction, semantic segmentation, and IFC generation algorithms.</li><li><strong>Structural Deformation and Geometry Monitoring:</strong> Conducts multi-epoch scans of full-scale structural tests, bridges, and retaining systems to quantify deflections, surface displacements, and geometric deviations over time.</li><li><strong>Construction Progress Tracking and Code Compliance:</strong> Compares dense as-built point clouds against design BIM models to verify dimensional tolerances, detect spatial clashes, and support automated compliance checking on active sites.</li><li><strong>Surface Defect and Infrastructure Condition Assessment:</strong> Detects and maps spalling, cracking, surface roughness, and geometric deterioration on concrete and masonry structures for non-destructive structural health monitoring.</li><li>3D Benchmark Datasets and Robotic Localization: Provides ground-truth geometric maps for validating mobile robotics perception, LiDAR-inertial odometry, and multi-sensor fusion pipelines in construction environments.</li>
-  </ul>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Omron TM12S Robotic Sorting System</title>
+        <title>Weibin Gu</title>
         <author>
             <name>Sang</name>
         </author>
-        <link href="https://rmit-future-construction-lab.github.io/facility-collaborative-robotic-assembly-cell/"/>
-        <id>https://rmit-future-construction-lab.github.io/facility-collaborative-robotic-assembly-cell/</id>
-        <media:content url="https://rmit-future-construction-lab.github.io/media/posts/22/20261209_135750.jpg" medium="image" />
-            <category term="facilities"/>
-            <category term="1. Robotics Platforms"/>
+        <link href="https://rmit-future-construction-lab.github.io/weibin-gu/"/>
+        <id>https://rmit-future-construction-lab.github.io/weibin-gu/</id>
+            <category term="alumni"/>
 
-        <updated>2026-12-08T20:24:07+11:00</updated>
+        <updated>2026-12-11T13:25:07+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://rmit-future-construction-lab.github.io/media/posts/22/20261209_135750.jpg" alt="" />
-                    Capabilities The Omron TM12S Robotic Sorting System pairs continuous material transport on a conveyor belt with a six-axis collaborative robot arm engineered for 12 kg maximum payload, 1,300 mm reach, and ±0.03 mm repeatability. Designed for flexible laboratory and pilot-scale automation, the cell integrates sensing,&hellip;
+                    Biography Weibin Gu is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University. Weibin Gu was a doctoral researcher in the School of Engineering at RMIT University, contributing to research on digital construction, civil infrastructure, and engineering management within&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://rmit-future-construction-lab.github.io/media/posts/22/20261209_135750.jpg" class="type:primaryImage" alt="" /></p>
                 
-    <h2 id="capabilities">
-      Capabilities
+    <h2 id="biography">
+      Biography
     </h2>
 
   <p>
-    The Omron TM12S Robotic Sorting System pairs continuous material transport on a conveyor belt with a six-axis collaborative robot arm engineered for 12 kg maximum payload, 1,300 mm reach, and ±0.03 mm repeatability. Designed for flexible laboratory and pilot-scale automation, the cell integrates sensing, motion control, and safe human-robot interaction in a compact footprint.
+    Weibin Gu is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University.
   </p>
 
-  <ul>
-    <li><strong>Dynamic Conveyor Tracking and Pick-and-Place:</strong> Synchronizes robot trajectories with moving items along the conveyor line for continuous sorting, routing, and bin allocation without stopping material flow.</li><li><strong>Vision-Guided Identification and Inspection:</strong> Combines integrated and external imaging with computer vision and machine learning to detect item geometry, surface condition, labels, or defect classes prior to picking.</li><li><strong>Medium-Payload Material Handling:</strong> Handles heavy and irregular laboratory samples, cast specimens, modular components, and packaged goods up to 12 kg across a 1,300 mm workspace.</li><li><strong>Collaborative Operation and IP65 Protection:</strong> Operates safely alongside researchers with certified collaborative safety functions and an IP65-rated arm suited to dusty or semi-industrial testing environments.</li><li><strong>Open Integration for Custom Workflows:</strong> Connects with external sensors, programmable controllers, and custom research software via standard industrial interfaces and scripting environments for rapid experimental reconfiguration.</li>
+  <p>
+    Weibin Gu was a doctoral researcher in the School of Engineering at RMIT University, contributing to research on digital construction, civil infrastructure, and engineering management within the Future Construction Lab.
+  </p>
+<div><!-- ========== 研究关键词配置：直接增删 <li> 即可，系统按数量自动生成对应三维多面体 ========== -->
+<div class="fcl-kw-poly" data-speed="0.09">
+  <ul class="fcl-kw-poly__keywords">
+    <li>Digital Construction</li>
+    <li>Smart Infrastructure</li>
+    <li>Civil Engineering</li>
+    <li>Construction Management</li>
+    <li>Sustainable Built Environment</li>
+    <li>Engineering Systems</li>
   </ul>
 
-    <h2 id="research-applications">
-      Research Applications
+  <div class="fcl-kw-poly__stage" aria-label="Interactive 3D Research Keywords Polyhedron">
+    <canvas class="fcl-kw-poly__canvas"></canvas>
+    <div class="fcl-kw-poly__labels" aria-hidden="true"></div>
+    <div class="fcl-kw-poly__meta">
+      <span class="fcl-kw-poly__hint">Drag to rotate</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .fcl-kw-poly {
+    --poly-accent: var(--brand-primary, #B84A43);
+    --poly-accent-dark: var(--brand-primary-hover, #9E3B35);
+    --poly-ink: var(--brand-ink, #1E252C);
+    position: relative;
+    width: 100%;
+    margin: 1.25rem 0 1.75rem;
+    box-sizing: border-box;
+  }
+
+  .fcl-kw-poly *,
+  .fcl-kw-poly *::before,
+  .fcl-kw-poly *::after {
+    box-sizing: border-box;
+  }
+
+  /* 语义化关键词列表：对屏幕阅读器与 SEO 可见，视觉上由三维多面体承载 */
+  .fcl-kw-poly__keywords {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    list-style: none !important;
+  }
+
+  .fcl-kw-poly__stage {
+    position: relative;
+    width: 100%;
+    height: clamp(380px, 50vw, 480px);
+    overflow: hidden;
+    border-radius: 10px;
+    background: radial-gradient(
+      70% 74% at 50% 48%,
+      rgba(255, 255, 255, 0.86) 0%,
+      rgba(255, 255, 255, 0.62) 68%,
+      rgba(250, 248, 247, 0.46) 100%
+    );
+    border: 1px solid rgba(30, 37, 44, 0.11);
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .fcl-kw-poly__stage:hover {
+    border-color: rgba(184, 74, 67, 0.28);
+    box-shadow: 0 6px 24px -10px rgba(30, 37, 44, 0.08);
+  }
+
+  .fcl-kw-poly__stage.is-dragging {
+    cursor: grabbing;
+  }
+
+  .fcl-kw-poly__canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  .fcl-kw-poly__labels {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .fcl-kw-poly__label {
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 180px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.48);
+    border: 1px solid transparent;
+    color: var(--poly-ink);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.26;
+    letter-spacing: -0.005em;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.96), 0 0 3px rgba(255, 255, 255, 0.96);
+    white-space: normal;
+    word-break: break-word;
+    pointer-events: auto;
+    cursor: pointer;
+    will-change: transform, opacity;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .fcl-kw-poly__label.is-active {
+    color: var(--poly-accent-dark);
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.94);
+    border-color: rgba(184, 74, 67, 0.42);
+    box-shadow: 0 4px 14px -4px rgba(184, 74, 67, 0.20);
+  }
+
+  .fcl-kw-poly__label.is-neighbor {
+    color: var(--poly-ink);
+    background: rgba(255, 255, 255, 0.72);
+    border-color: rgba(184, 74, 67, 0.16);
+  }
+
+  .fcl-kw-poly__meta {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 10px;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: rgba(30, 37, 44, 0.42);
+  }
+
+  @media (max-width: 640px) {
+    .fcl-kw-poly__stage {
+      height: 360px;
+    }
+
+    .fcl-kw-poly__label {
+      max-width: 122px;
+      font-size: 0.71rem;
+      padding: 2px 7px;
+    }
+  }
+</style>
+
+<script>
+(function () {
+  function norm(v) {
+    var l = Math.hypot(v[0], v[1], v[2]) || 1;
+    return [v[0] / l, v[1] / l, v[2] / l];
+  }
+  function sub(a, b) {
+    return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+  }
+  function cross(a, b) {
+    return [
+      a[1] * b[2] - a[2] * b[1],
+      a[2] * b[0] - a[0] * b[2],
+      a[0] * b[1] - a[1] * b[0]
+    ];
+  }
+  function dot(a, b) {
+    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  }
+
+  // 根据关键词数量自动构建凸三维多面体（经典正多面体/反棱柱 + 通用球面排斥凸包）
+  function buildPolyhedron(n) {
+    var i, j, k, a, kn, edges = [], vertices = [];
+    if (n <= 0) return { vertices: [], edges: [], label: '' };
+    if (n === 1) return { vertices: [[0, 0, 0]], edges: [], label: '1 vertex' };
+    if (n === 2) return { vertices: [[-0.82, 0, 0], [0.82, 0, 0]], edges: [[0, 1]], label: '2 vertices' };
+    if (n === 3) {
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), Math.sin(a), 0]);
+      }
+      return { vertices: vertices, edges: [[0, 1], [1, 2], [2, 0]], label: 'Triangle · 3V' };
+    }
+    if (n === 4) {
+      var s = 1 / Math.sqrt(3);
+      return {
+        vertices: [[s, s, s], [s, -s, -s], [-s, s, -s], [-s, -s, s]],
+        edges: [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]],
+        label: 'Tetrahedron · 4V'
+      };
+    }
+    if (n === 5) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      return {
+        vertices: vertices,
+        edges: [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [3, 4], [4, 2]],
+        label: 'Triangular Bipyramid · 5V'
+      };
+    }
+    if (n === 6) {
+      return {
+        vertices: [[0, 1, 0], [0, -1, 0], [1, 0, 0], [0, 0, 1], [-1, 0, 0], [0, 0, -1]],
+        edges: [[0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [1, 3], [1, 4], [1, 5], [2, 3], [3, 4], [4, 5], [5, 2]],
+        label: 'Octahedron · 6V'
+      };
+    }
+    if (n === 7) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        edges.push([0, 2 + k], [1, 2 + k], [2 + k, 2 + ((k + 1) % 5)]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Bipyramid · 7V' };
+    }
+    if (n === 8) {
+      // 正四棱反棱柱：16 条等长棱，上下顶点错位 45°，旋转时各关键词分布最舒展
+      var hr8 = Math.pow(2, -0.75);
+      var r8 = 1 / Math.sqrt(1 + hr8 * hr8);
+      var h8 = r8 * hr8;
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2;
+        vertices.push([r8 * Math.cos(a), h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2 + Math.PI / 4;
+        vertices.push([r8 * Math.cos(a), -h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        kn = (k + 1) % 4;
+        edges.push([k, kn], [4 + k, 4 + kn], [k, 4 + k], [kn, 4 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Square Antiprism · 8V' };
+    }
+    if (n === 10) {
+      var s1 = Math.sin(Math.PI / 5);
+      var s2 = Math.sin(Math.PI / 10);
+      var hr10 = Math.sqrt(s1 * s1 - s2 * s2);
+      var r10 = 1 / Math.sqrt(1 + hr10 * hr10);
+      var h10 = r10 * hr10;
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([r10 * Math.cos(a), h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5 + Math.PI / 5;
+        vertices.push([r10 * Math.cos(a), -h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        kn = (k + 1) % 5;
+        edges.push([k, kn], [5 + k, 5 + kn], [k, 5 + k], [kn, 5 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Antiprism · 10V' };
+    }
+    if (n === 12) {
+      var phi = (1 + Math.sqrt(5)) / 2;
+      var raw12 = [
+        [0, 1, phi], [0, -1, phi], [0, 1, -phi], [0, -1, -phi],
+        [1, phi, 0], [-1, phi, 0], [1, -phi, 0], [-1, -phi, 0],
+        [phi, 0, 1], [-phi, 0, 1], [phi, 0, -1], [-phi, 0, -1]
+      ];
+      vertices = raw12.map(norm);
+      for (i = 0; i < 12; i++) {
+        for (j = i + 1; j < 12; j++) {
+          var d12 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d12[0], d12[1], d12[2]) < 1.15) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Icosahedron · 12V' };
+    }
+    if (n === 20) {
+      var phi20 = (1 + Math.sqrt(5)) / 2;
+      var inv20 = 1 / phi20;
+      var raw20 = [];
+      [-1, 1].forEach(function (sx) {
+        [-1, 1].forEach(function (sy) {
+          [-1, 1].forEach(function (sz) { raw20.push([sx, sy, sz]); });
+        });
+      });
+      [-1, 1].forEach(function (sa) {
+        [-1, 1].forEach(function (sb) {
+          raw20.push([0, sa * inv20, sb * phi20]);
+          raw20.push([sa * inv20, sb * phi20, 0]);
+          raw20.push([sa * phi20, 0, sb * inv20]);
+        });
+      });
+      vertices = raw20.map(norm);
+      for (i = 0; i < 20; i++) {
+        for (j = i + 1; j < 20; j++) {
+          var d20 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d20[0], d20[1], d20[2]) < 0.85) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Dodecahedron · 20V' };
+    }
+
+    // 任意顶点数量 N：黄金螺旋球面分布 + Thomson 能量松弛 + 精确三维凸包
+    var ga = Math.PI * (3 - Math.sqrt(5));
+    var pts = [];
+    for (i = 0; i < n; i++) {
+      var y = 1 - (2 * (i + 0.5)) / n;
+      var rad = Math.sqrt(Math.max(0, 1 - y * y));
+      var th = ga * i;
+      pts.push([rad * Math.cos(th), y, rad * Math.sin(th)]);
+    }
+
+    for (var iter = 0; iter < 90; iter++) {
+      var step = 0.08 / (1 + iter * 0.06);
+      var forces = [];
+      for (i = 0; i < n; i++) forces.push([0, 0, 0]);
+      for (i = 0; i < n; i++) {
+        for (j = i + 1; j < n; j++) {
+          var dx = pts[i][0] - pts[j][0];
+          var dy = pts[i][1] - pts[j][1];
+          var dz = pts[i][2] - pts[j][2];
+          var d2 = dx * dx + dy * dy + dz * dz + 1e-6;
+          var inv = 1 / (d2 * Math.sqrt(d2));
+          forces[i][0] += dx * inv; forces[i][1] += dy * inv; forces[i][2] += dz * inv;
+          forces[j][0] -= dx * inv; forces[j][1] -= dy * inv; forces[j][2] -= dz * inv;
+        }
+      }
+      for (i = 0; i < n; i++) {
+        var f = forces[i], p = pts[i];
+        var radial = dot(f, p);
+        var tx = f[0] - radial * p[0];
+        var ty = f[1] - radial * p[1];
+        var tz = f[2] - radial * p[2];
+        var tlen = Math.hypot(tx, ty, tz) || 1;
+        var move = Math.min(step, step * tlen);
+        pts[i] = norm([p[0] + (tx / tlen) * move, p[1] + (ty / tlen) * move, p[2] + (tz / tlen) * move]);
+      }
+    }
+
+    var i0 = 0, i1 = 1, i2 = 2, i3 = 3, best = -1;
+    for (i = 1; i < n; i++) {
+      var dv = sub(pts[i], pts[i0]);
+      var lv = dot(dv, dv);
+      if (lv > best) { best = lv; i1 = i; }
+    }
+    best = -1;
+    var e01 = sub(pts[i1], pts[i0]);
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1) continue;
+      var cv = cross(e01, sub(pts[i], pts[i0]));
+      var lc = dot(cv, cv);
+      if (lc > best) { best = lc; i2 = i; }
+    }
+    best = -1;
+    var n012 = norm(cross(e01, sub(pts[i2], pts[i0])));
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1 || i === i2) continue;
+      var lp = Math.abs(dot(n012, sub(pts[i], pts[i0])));
+      if (lp > best) { best = lp; i3 = i; }
+    }
+
+    var tetCenter = [
+      (pts[i0][0] + pts[i1][0] + pts[i2][0] + pts[i3][0]) / 4,
+      (pts[i0][1] + pts[i1][1] + pts[i2][1] + pts[i3][1]) / 4,
+      (pts[i0][2] + pts[i1][2] + pts[i2][2] + pts[i3][2]) / 4
+    ];
+
+    function makeFace(va, vb, vc) {
+      var nm = norm(cross(sub(pts[vb], pts[va]), sub(pts[vc], pts[va])));
+      if (dot(nm, sub(pts[va], tetCenter)) < 0) {
+        var t = vb; vb = vc; vc = t;
+        nm = [-nm[0], -nm[1], -nm[2]];
+      }
+      return { v: [va, vb, vc], n: nm, d: dot(nm, pts[va]) };
+    }
+
+    var faces = [
+      makeFace(i0, i1, i2),
+      makeFace(i0, i1, i3),
+      makeFace(i0, i2, i3),
+      makeFace(i1, i2, i3)
+    ];
+
+    var used = {};
+    used[i0] = used[i1] = used[i2] = used[i3] = true;
+
+    for (var pIdx = 0; pIdx < n; pIdx++) {
+      if (used[pIdx]) continue;
+      var pt = pts[pIdx];
+      var visible = [];
+      var kept = [];
+      for (i = 0; i < faces.length; i++) {
+        if (dot(faces[i].n, pt) - faces[i].d > 1e-7) visible.push(faces[i]);
+        else kept.push(faces[i]);
+      }
+      if (!visible.length) continue;
+      var dirMap = new Map();
+      for (i = 0; i < visible.length; i++) {
+        var fv = visible[i].v;
+        var pairs = [[fv[0], fv[1]], [fv[1], fv[2]], [fv[2], fv[0]]];
+        for (j = 0; j < 3; j++) {
+          var u = pairs[j][0], v = pairs[j][1];
+          var revKey = v + ',' + u;
+          if (dirMap.has(revKey)) dirMap.delete(revKey);
+          else dirMap.set(u + ',' + v, [u, v]);
+        }
+      }
+      dirMap.forEach(function (pair) {
+        var nm = norm(cross(sub(pts[pair[1]], pts[pair[0]]), sub(pt, pts[pair[0]])));
+        kept.push({ v: [pair[0], pair[1], pIdx], n: nm, d: dot(nm, pt) });
+      });
+      faces = kept;
+    }
+
+    var edgeMap = new Map();
+    for (i = 0; i < faces.length; i++) {
+      var fvs = faces[i].v;
+      var ep = [[fvs[0], fvs[1]], [fvs[1], fvs[2]], [fvs[2], fvs[0]]];
+      for (j = 0; j < 3; j++) {
+        var ea = Math.min(ep[j][0], ep[j][1]);
+        var eb = Math.max(ep[j][0], ep[j][1]);
+        var key = ea + ',' + eb;
+        if (!edgeMap.has(key)) edgeMap.set(key, { pair: [ea, eb], normals: [faces[i].n] });
+        else edgeMap.get(key).normals.push(faces[i].n);
+      }
+    }
+    edgeMap.forEach(function (entry) {
+      if (entry.normals.length === 2 && dot(entry.normals[0], entry.normals[1]) > 0.999) return;
+      edges.push(entry.pair);
+    });
+
+    return { vertices: pts, edges: edges, label: 'Polyhedron · ' + n + 'V' };
+  }
+
+  // 3x3 旋转矩阵辅助（无万向节死锁，支持丝滑自由拖拽 + 极缓慢自转）
+  function matMul(A, B) {
+    var C = new Float64Array(9);
+    for (var r = 0; r < 3; r++) {
+      for (var c = 0; c < 3; c++) {
+        C[r * 3 + c] =
+          A[r * 3 + 0] * B[0 * 3 + c] +
+          A[r * 3 + 1] * B[1 * 3 + c] +
+          A[r * 3 + 2] * B[2 * 3 + c];
+      }
+    }
+    return C;
+  }
+
+  function rotAxis(ax, ay, az, angle) {
+    var l = Math.hypot(ax, ay, az) || 1;
+    var x = ax / l, y = ay / l, z = az / l;
+    var c = Math.cos(angle), s = Math.sin(angle), t = 1 - c;
+    return new Float64Array([
+      t * x * x + c,     t * x * y - s * z, t * x * z + s * y,
+      t * x * y + s * z, t * y * y + c,     t * y * z - s * x,
+      t * x * z - s * y, t * y * z + s * x, t * z * z + c
+    ]);
+  }
+
+  function orthoMat(M) {
+    var r0 = norm([M[0], M[1], M[2]]);
+    var r1raw = [M[3], M[4], M[5]];
+    var d01 = dot(r0, r1raw);
+    var r1 = norm([r1raw[0] - d01 * r0[0], r1raw[1] - d01 * r0[1], r1raw[2] - d01 * r0[2]]);
+    var r2 = cross(r0, r1);
+    return new Float64Array([r0[0], r0[1], r0[2], r1[0], r1[1], r1[2], r2[0], r2[1], r2[2]]);
+  }
+
+  function initWidget(root) {
+    if (root.dataset.polyInit) return;
+    root.dataset.polyInit = '1';
+
+    var keywords = Array.prototype.slice
+      .call(root.querySelectorAll('.fcl-kw-poly__keywords li'))
+      .map(function (li) { return (li.textContent || '').trim(); })
+      .filter(Boolean);
+
+    if (!keywords.length) return;
+
+    var stage = root.querySelector('.fcl-kw-poly__stage');
+    var canvas = root.querySelector('.fcl-kw-poly__canvas');
+    var labelsLayer = root.querySelector('.fcl-kw-poly__labels');
+    if (!stage || !canvas || !canvas.getContext || !labelsLayer) return;
+
+    var ctx = canvas.getContext('2d');
+    var poly = buildPolyhedron(keywords.length);
+
+    var adj = keywords.map(function () { return new Set(); });
+    poly.edges.forEach(function (e) {
+      adj[e[0]].add(e[1]);
+      adj[e[1]].add(e[0]);
+    });
+
+    // 生成每个顶点对应的关键词标签
+    var labelEls = keywords.map(function (kw, idx) {
+      var el = document.createElement('span');
+      el.className = 'fcl-kw-poly__label';
+      el.textContent = kw;
+      el.setAttribute('role', 'button');
+      el.setAttribute('tabindex', '0');
+      el.addEventListener('mouseenter', function () { setHovered(idx); });
+      el.addEventListener('mouseleave', function () { if (hoveredIdx === idx) setHovered(-1); });
+      el.addEventListener('focus', function () { setHovered(idx); });
+      el.addEventListener('blur', function () { if (hoveredIdx === idx) setHovered(-1); });
+      labelsLayer.appendChild(el);
+      return el;
+    });
+
+    var hoveredIdx = -1;
+    function setHovered(idx) {
+      hoveredIdx = idx;
+      for (var i = 0; i < labelEls.length; i++) {
+        labelEls[i].classList.toggle('is-active', i === idx);
+        labelEls[i].classList.toggle('is-neighbor', idx !== -1 && i !== idx && adj[idx].has(i));
+      }
+      if (reduceMotion) renderFrame();
+    }
+
+    var baseSpeed = parseFloat(root.getAttribute('data-speed'));
+    if (!(baseSpeed >= 0)) baseSpeed = 0.09; // 极缓慢转动（约 70 秒/圈）
+
+    // 初始倾角：让多面体从打开页面第一帧就呈现出清晰舒展的三维透视感
+    var rotM = matMul(rotAxis(1, 0, 0, 0.34), rotAxis(0, 1, 0, 0.42));
+    rotM = matMul(rotAxis(0, 0, 1, 0.08), rotM);
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var w = 0, h = 0, dpr = 1;
+    var inView = true;
+    var rafId = null;
+    var lastTime = 0;
+
+    // 拖拽交互状态（含松手后的平滑惯性衰减）
+    var isDragging = false;
+    var lastPtrX = 0, lastPtrY = 0;
+    var velY = 0, velX = 0;
+    var speedFactor = 1;
+
+    function resize() {
+      var rect = stage.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = rect.width;
+      h = rect.height;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      renderFrame();
+    }
+
+    var projected = poly.vertices.map(function () {
+      return { x: 0, y: 0, z: 0, scale: 1 };
+    });
+
+    function renderFrame() {
+      if (!w || !h) return;
+      ctx.clearRect(0, 0, w, h);
+
+      var cx = w * 0.5;
+      var cy = h * 0.49;
+      var isNarrow = w < 520;
+      var radius = Math.min(w * (isNarrow ? 0.265 : 0.27), h * 0.365);
+      var focal = 4.2;
+
+      var i;
+      for (i = 0; i < poly.vertices.length; i++) {
+        var v = poly.vertices[i];
+        var rx = rotM[0] * v[0] + rotM[1] * v[1] + rotM[2] * v[2];
+        var ry = rotM[3] * v[0] + rotM[4] * v[1] + rotM[5] * v[2];
+        var rz = rotM[6] * v[0] + rotM[7] * v[1] + rotM[8] * v[2];
+        var pScale = focal / (focal - rz);
+        projected[i].x = cx + rx * radius * pScale;
+        projected[i].y = cy - ry * radius * pScale;
+        projected[i].z = rz;
+        projected[i].scale = pScale;
+      }
+
+      // 1. 仅绘制镂空多面体的淡显棱边（由远及近排序，随深度平滑淡出）
+      var sortedEdges = poly.edges.map(function (e) {
+        return {
+          a: e[0],
+          b: e[1],
+          z: (projected[e[0]].z + projected[e[1]].z) * 0.5
+        };
+      });
+      sortedEdges.sort(function (u, v) { return u.z - v.z; });
+
+      ctx.lineCap = 'round';
+      for (i = 0; i < sortedEdges.length; i++) {
+        var ed = sortedEdges[i];
+        var pa = projected[ed.a];
+        var pb = projected[ed.b];
+        var depthT = Math.max(0, Math.min(1, (ed.z + 1) * 0.5));
+        var isIncident = hoveredIdx !== -1 && (ed.a === hoveredIdx || ed.b === hoveredIdx);
+
+        ctx.beginPath();
+        ctx.moveTo(pa.x, pa.y);
+        ctx.lineTo(pb.x, pb.y);
+
+        if (isIncident) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.30 + depthT * 0.38).toFixed(3) + ')';
+          ctx.lineWidth = 1.1 + depthT * 0.55;
+        } else {
+          var dim = hoveredIdx !== -1 ? 0.58 : 1;
+          var alpha = (0.085 + depthT * 0.215) * dim;
+          ctx.strokeStyle = 'rgba(30, 37, 44, ' + alpha.toFixed(3) + ')';
+          ctx.lineWidth = 0.82 + depthT * 0.45;
+        }
+        ctx.stroke();
+      }
+
+      // 2. 绘制顶点几何节点（由远及近排序）
+      var order = [];
+      for (i = 0; i < projected.length; i++) order.push(i);
+      order.sort(function (aIdx, bIdx) { return projected[aIdx].z - projected[bIdx].z; });
+
+      for (i = 0; i < order.length; i++) {
+        var idx = order[i];
+        var pt = projected[idx];
+        var t = Math.max(0, Math.min(1, (pt.z + 1) * 0.5));
+        var isAct = idx === hoveredIdx;
+        var isNbr = hoveredIdx !== -1 && !isAct && adj[hoveredIdx].has(idx);
+        var dimV = hoveredIdx !== -1 && !isAct && !isNbr ? 0.45 : 1;
+
+        var ringR = isAct ? 8.2 : (4.4 + t * 2.2);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, ringR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, 0.48)';
+          ctx.lineWidth = 1.25;
+        } else if (isNbr) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.18 + t * 0.24).toFixed(3) + ')';
+          ctx.lineWidth = 1.0;
+        } else {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + ((0.09 + t * 0.19) * dimV).toFixed(3) + ')';
+          ctx.lineWidth = 0.9;
+        }
+        ctx.stroke();
+
+        var dotR = isAct ? 3.8 : (1.9 + t * 1.45);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, dotR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.fillStyle = 'rgba(184, 74, 67, 0.96)';
+        } else if (isNbr) {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + (0.45 + t * 0.42).toFixed(3) + ')';
+        } else {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + ((0.28 + t * 0.54) * dimV).toFixed(3) + ')';
+        }
+        ctx.fill();
+
+        // 3. 更新对应关键词标签的位置、景深透明度与层级（平滑径向外移，完整露出镂空骨架与顶点）
+        var el = labelEls[idx];
+        var dx = pt.x - cx;
+        var dy = pt.y - cy;
+        var dist = Math.hypot(dx, dy, 52);
+        var ox = (dx / dist) * (isNarrow ? 18 : 28);
+        var oy = (dy / dist) * (isNarrow ? 16 : 22);
+
+        var padX = isNarrow ? 64 : 96;
+        var padY = 24;
+        var lx = Math.max(padX, Math.min(w - padX, pt.x + ox));
+        var ly = Math.max(padY, Math.min(h - padY - 14, pt.y + oy));
+
+        var lScale = isAct ? 1.04 : (0.87 + t * 0.15);
+        var lOpacity = isAct ? 1 : (isNbr ? (0.68 + t * 0.30) : ((0.40 + t * 0.60) * dimV));
+
+        el.style.transform =
+          'translate3d(' + lx.toFixed(1) + 'px,' + ly.toFixed(1) + 'px,0) translate(-50%,-50%) scale(' + lScale.toFixed(3) + ')';
+        el.style.opacity = lOpacity.toFixed(3);
+        el.style.zIndex = String(isAct ? 999 : Math.round((pt.z + 2) * 100));
+      }
+    }
+
+    function tick(now) {
+      rafId = null;
+      if (document.hidden || !inView) return;
+
+      var dt = lastTime ? Math.min(0.05, Math.max(0.001, (now - lastTime) * 0.001)) : 0.016;
+      lastTime = now;
+
+      if (!isDragging) {
+        // 悬停关键词时平滑减速，便于阅读
+        var targetFactor = hoveredIdx !== -1 ? 0.12 : 1;
+        speedFactor += (targetFactor - speedFactor) * Math.min(1, dt * 4.5);
+
+        // 惯性阻尼
+        if (Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+          var dragStep = matMul(rotAxis(0, 1, 0, velY * dt), rotAxis(1, 0, 0, velX * dt));
+          rotM = orthoMat(matMul(dragStep, rotM));
+          var damp = Math.exp(-dt * 4.2);
+          velY *= damp;
+          velX *= damp;
+        }
+
+        // 极缓慢的平滑三维自转（略带倾角轴线，自然展示全部顶点与镂空空间感）
+        if (!reduceMotion && baseSpeed > 0) {
+          var stepRot = rotAxis(0.24, 1.0, 0.08, baseSpeed * speedFactor * dt);
+          rotM = orthoMat(matMul(stepRot, rotM));
+        }
+      }
+
+      renderFrame();
+      if (!reduceMotion || isDragging || Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    function startLoop() {
+      if (!rafId && !document.hidden && inView) {
+        lastTime = 0;
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    // 指针拖拽旋转
+    stage.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isDragging = true;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      velX = 0;
+      velY = 0;
+      stage.classList.add('is-dragging');
+      if (stage.setPointerCapture) {
+        try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    });
+
+    stage.addEventListener('pointermove', function (e) {
+      if (!isDragging) return;
+      var dx = e.clientX - lastPtrX;
+      var dy = e.clientY - lastPtrY;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      var angY = dx * 0.0065;
+      var angX = dy * 0.0065;
+      rotM = orthoMat(matMul(matMul(rotAxis(0, 1, 0, angY), rotAxis(1, 0, 0, angX)), rotM));
+      velY = angY * 45;
+      velX = angX * 45;
+      renderFrame();
+    });
+
+    function endDrag(e) {
+      if (!isDragging) return;
+      isDragging = false;
+      stage.classList.remove('is-dragging');
+      if (e && stage.releasePointerCapture) {
+        try { stage.releasePointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    }
+
+    stage.addEventListener('pointerup', endDrag);
+    stage.addEventListener('pointercancel', endDrag);
+
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(resize).observe(stage);
+    }
+    window.addEventListener('resize', resize, { passive: true });
+
+    if (typeof IntersectionObserver !== 'undefined') {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0] && entries[0].isIntersecting;
+        if (inView) startLoop();
+        else if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      }, { threshold: 0.05 }).observe(stage);
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) {
+        if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      } else if (inView) {
+        startLoop();
+      }
+    });
+
+    resize();
+    if (!reduceMotion) startLoop();
+  }
+
+  document.querySelectorAll('.fcl-kw-poly').forEach(initWidget);
+})();
+</script></div>
+
+    <h2 id="publications">
+      Publications
     </h2>
 
   <p>
-    In civil and construction engineering, automated sorting and material characterisation bridge physical testing, digital twins, and circular construction workflows. The conveyor-coupled TM12S cell provides a repeatable testbed for data collection, perception benchmarking, and automated specimen handling.
+    <em>Publications coming soon.</em>
   </p>
-
-  <ul>
-    <li><strong>Construction and Demolition Waste (CDW) Sorting:</strong> Evaluates vision and AI classification algorithms for separating concrete rubble, masonry, timber, metals, and aggregates moving on a conveyor line to support material recovery and circular economy research.</li><li><strong>Aggregate and Specimen Grading:</strong> Automates sorting, orientation, and routing of raw aggregates, bricks, mortar blocks, or test coupons based on visual features, dimensions, or surface anomalies.</li><li><strong>Automated Quality Control and Defect Screening:</strong> Pairs visual inspection during conveyor transit with selective sorting to isolate cracked, warped, or off-tolerance prefabricated and modular building components.</li><li><strong>Perception Dataset Generation and Sim-to-Real Testing:</strong> Produces repeatable, high-throughput image and motion logs across controlled conveyor speeds and lighting conditions to train and validate computer vision models for downstream field or lab robotics.</li><li><strong>Human-Robot Workflows for Offsite Construction:</strong> Investigates safe cobot-assisted kitting, part sequencing, and sample preparation for industrialized building systems and smart construction laboratories.</li>
-  </ul>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Boston Dynamics Spot Autonomous Quadruped Platform</title>
+        <title>Yuehua Xu</title>
         <author>
             <name>Sang</name>
         </author>
-        <link href="https://rmit-future-construction-lab.github.io/facility-spot-quadruped-platform/"/>
-        <id>https://rmit-future-construction-lab.github.io/facility-spot-quadruped-platform/</id>
-        <media:content url="https://rmit-future-construction-lab.github.io/media/posts/21/Gemini_Generated_Image_8hmogc8hmogc8hmo.jpeg" medium="image" />
-            <category term="facilities"/>
-            <category term="1. Robotics Platforms"/>
+        <link href="https://rmit-future-construction-lab.github.io/yuehua-xu/"/>
+        <id>https://rmit-future-construction-lab.github.io/yuehua-xu/</id>
+            <category term="alumni"/>
 
-        <updated>2026-12-08T20:23:07+11:00</updated>
+        <updated>2026-12-11T13:24:07+11:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://rmit-future-construction-lab.github.io/media/posts/21/Gemini_Generated_Image_8hmogc8hmogc8hmo.jpeg" alt="" />
-                    Capabilities The Boston Dynamics Spot Autonomous Quadruped Platform, equipped with the integrated Spot Arm, combines agile legged locomotion with six-degree-of-freedom mobile manipulation. Engineered to traverse stairs, uneven terrain, and cluttered indoor-outdoor spaces, the platform pairs onboard perception, autonomous navigation, and edge computing with dexterous grasping&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://rmit-future-construction-lab.github.io/media/posts/21/Gemini_Generated_Image_8hmogc8hmogc8hmo.jpeg" class="type:primaryImage" alt="" /></p>
-                
-    <h2 id="capabilities">
-      Capabilities
-    </h2>
-
-  <p>
-    The Boston Dynamics Spot Autonomous Quadruped Platform, equipped with the integrated Spot Arm, combines agile legged locomotion with six-degree-of-freedom mobile manipulation. Engineered to traverse stairs, uneven terrain, and cluttered indoor-outdoor spaces, the platform pairs onboard perception, autonomous navigation, and edge computing with dexterous grasping and physical interaction.
-  </p>
-
-  <ul>
-    <li><strong>All-Terrain Legged Mobility:</strong> Navigates stairs, ramps, gravel, thresholds, and unstructured jobsite surfaces where wheeled platforms cannot operate, maintaining dynamic balance across confined and multi-level environments.</li><li><strong>Mobile Manipulation with the Spot Arm:</strong> Features a 6-DoF manipulator capable of lifting up to 11 kg (and dragging up to 25 kg) with a ~1 m reach, equipped with an integrated 4K RGB-D gripper camera for visual servoing, grasping, door opening, and valve or switch actuation.</li><li><strong>360° Perception and Autonomous Navigation:</strong> Uses five onboard stereo camera pairs for real-time obstacle avoidance, SLAM-based mapping, and repeatable autonomous waypoint missions (Autowalk) with automatic self-charging dock return.</li><li><strong>Modular Payload and Edge Computing Integration:</strong> Supports top-mounted sensor payloads, LiDAR units, and onboard edge compute modules (such as Spot CORE I/O) with regulated power, time synchronization, and high-bandwidth Ethernet connectivity.</li><li><strong>Full SDK and Custom Autonomy Control: </strong>Exposes low-level and high-level Python and C++ APIs, ROS 2 interfaces, and live multi-camera video streams for developing custom perception, localization, and manipulation pipelines.</li>
-  </ul>
-
-    <h2 id="research-applications">
-      Research Applications
-    </h2>
-
-  <p>
-    In civil and construction engineering, mobile legged manipulation enables autonomous inspection, physical interaction, and continuous digital twin synchronization across dynamic, GPS-denied construction and infrastructure sites.
-  </p>
-
-  <ul>
-    <li><strong>Autonomous Construction Site Inspection and Progress Monitoring:</strong> Executes repeatable patrol routes across active multi-story buildings to capture visual and 3D spatial records for automated progress tracking and BIM-vs-as-built comparison.</li><li><strong>Structural Health Monitoring and Contact-Based Sensing:</strong> Carries optical, thermal, or acoustic payloads—and uses the manipulator to position contact sensors or markers—for non-destructive evaluation of bridges, tunnels, and concrete structures.</li><li><strong>Mobile Manipulation for Site Logistics and Interaction:</strong> Investigates autonomous debris clearing, object retrieval, door traversal, and physical asset interaction in unstructured construction and post-hazard environments.</li><li><strong>GPS-Denied Localization and Multi-Sensor Fusion:</strong> Serves as a mobile testbed for visual-inertial odometry, LiDAR SLAM, geomagnetic or RF-based indoor positioning, and open-vocabulary RGB-D scene understanding.</li><li><strong>Human-Robot Teaming and Safety Compliance:</strong> Evaluates autonomous hazard detection, personal protective equipment (PPE) verification, and collaborative field workflows alongside human workers in industrial and civil infrastructure settings.</li>
-  </ul>
-
-  <p>
-    
-  </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Computer vision and LiDAR digital twins for real-time site monitoring</title>
-        <author>
-            <name>Sang</name>
-        </author>
-        <link href="https://rmit-future-construction-lab.github.io/vision-lidar-digital-twins-site-monitoring/"/>
-        <id>https://rmit-future-construction-lab.github.io/vision-lidar-digital-twins-site-monitoring/</id>
-            <category term="research"/>
-            <category term="2. AI &amp; Digital Twins"/>
-
-        <updated>2026-12-08T20:21:07+11:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Project Overview This project fuses 3D point clouds and computer vision streams into living digital twins that continuously track structural progress, dimensional tolerances, and material logistics. Real-time discrepancy detection helps project teams identify defects early, minimize rework, and support low-carbon infrastructure delivery.
+                    Biography Yuehua Xu is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University. Yuehua's research at RMIT explored the application of Augmented Reality (AR) and Mixed Reality technologies, specifically Microsoft HoloLens, within Architecture, Engineering, and Construction (AEC) and property&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                 
-    <h2 id="project-overview">
-      Project Overview
+    <h2 id="biography">
+      Biography
     </h2>
 
   <p>
-    This project fuses 3D point clouds and computer vision streams into living digital twins that continuously track structural progress, dimensional tolerances, and material logistics.
+    Yuehua Xu is an alumnus of the Centre for Future Construction at the School of Engineering, RMIT University.
   </p>
 
-    <h2 id="industry-relevance">
-      Industry Relevance
+  <p>
+    Yuehua's research at RMIT explored the application of Augmented Reality (AR) and Mixed Reality technologies, specifically Microsoft HoloLens, within Architecture, Engineering, and Construction (AEC) and property visualisation workflows, examining how immersive spatial displays enhance user experience and stakeholder communication.
+  </p>
+<div><!-- ========== 研究关键词配置：直接增删 <li> 即可，系统按数量自动生成对应三维多面体 ========== -->
+<div class="fcl-kw-poly" data-speed="0.09">
+  <ul class="fcl-kw-poly__keywords">
+    <li>Augmented Reality</li>
+    <li>Mixed Reality (HoloLens)</li>
+    <li>BIM Visualisation</li>
+    <li>AEC Digital Workflows</li>
+    <li>User Experience Evaluation</li>
+    <li>Immersive Design</li>
+  </ul>
+
+  <div class="fcl-kw-poly__stage" aria-label="Interactive 3D Research Keywords Polyhedron">
+    <canvas class="fcl-kw-poly__canvas"></canvas>
+    <div class="fcl-kw-poly__labels" aria-hidden="true"></div>
+    <div class="fcl-kw-poly__meta">
+      <span class="fcl-kw-poly__hint">Drag to rotate</span>
+    </div>
+  </div>
+</div>
+
+<style>
+  .fcl-kw-poly {
+    --poly-accent: var(--brand-primary, #B84A43);
+    --poly-accent-dark: var(--brand-primary-hover, #9E3B35);
+    --poly-ink: var(--brand-ink, #1E252C);
+    position: relative;
+    width: 100%;
+    margin: 1.25rem 0 1.75rem;
+    box-sizing: border-box;
+  }
+
+  .fcl-kw-poly *,
+  .fcl-kw-poly *::before,
+  .fcl-kw-poly *::after {
+    box-sizing: border-box;
+  }
+
+  /* 语义化关键词列表：对屏幕阅读器与 SEO 可见，视觉上由三维多面体承载 */
+  .fcl-kw-poly__keywords {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    list-style: none !important;
+  }
+
+  .fcl-kw-poly__stage {
+    position: relative;
+    width: 100%;
+    height: clamp(380px, 50vw, 480px);
+    overflow: hidden;
+    border-radius: 10px;
+    background: radial-gradient(
+      70% 74% at 50% 48%,
+      rgba(255, 255, 255, 0.86) 0%,
+      rgba(255, 255, 255, 0.62) 68%,
+      rgba(250, 248, 247, 0.46) 100%
+    );
+    border: 1px solid rgba(30, 37, 44, 0.11);
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .fcl-kw-poly__stage:hover {
+    border-color: rgba(184, 74, 67, 0.28);
+    box-shadow: 0 6px 24px -10px rgba(30, 37, 44, 0.08);
+  }
+
+  .fcl-kw-poly__stage.is-dragging {
+    cursor: grabbing;
+  }
+
+  .fcl-kw-poly__canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  .fcl-kw-poly__labels {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .fcl-kw-poly__label {
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 180px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.48);
+    border: 1px solid transparent;
+    color: var(--poly-ink);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.26;
+    letter-spacing: -0.005em;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.96), 0 0 3px rgba(255, 255, 255, 0.96);
+    white-space: normal;
+    word-break: break-word;
+    pointer-events: auto;
+    cursor: pointer;
+    will-change: transform, opacity;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .fcl-kw-poly__label.is-active {
+    color: var(--poly-accent-dark);
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.94);
+    border-color: rgba(184, 74, 67, 0.42);
+    box-shadow: 0 4px 14px -4px rgba(184, 74, 67, 0.20);
+  }
+
+  .fcl-kw-poly__label.is-neighbor {
+    color: var(--poly-ink);
+    background: rgba(255, 255, 255, 0.72);
+    border-color: rgba(184, 74, 67, 0.16);
+  }
+
+  .fcl-kw-poly__meta {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 10px;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: rgba(30, 37, 44, 0.42);
+  }
+
+  @media (max-width: 640px) {
+    .fcl-kw-poly__stage {
+      height: 360px;
+    }
+
+    .fcl-kw-poly__label {
+      max-width: 122px;
+      font-size: 0.71rem;
+      padding: 2px 7px;
+    }
+  }
+</style>
+
+<script>
+(function () {
+  function norm(v) {
+    var l = Math.hypot(v[0], v[1], v[2]) || 1;
+    return [v[0] / l, v[1] / l, v[2] / l];
+  }
+  function sub(a, b) {
+    return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+  }
+  function cross(a, b) {
+    return [
+      a[1] * b[2] - a[2] * b[1],
+      a[2] * b[0] - a[0] * b[2],
+      a[0] * b[1] - a[1] * b[0]
+    ];
+  }
+  function dot(a, b) {
+    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  }
+
+  // 根据关键词数量自动构建凸三维多面体（经典正多面体/反棱柱 + 通用球面排斥凸包）
+  function buildPolyhedron(n) {
+    var i, j, k, a, kn, edges = [], vertices = [];
+    if (n <= 0) return { vertices: [], edges: [], label: '' };
+    if (n === 1) return { vertices: [[0, 0, 0]], edges: [], label: '1 vertex' };
+    if (n === 2) return { vertices: [[-0.82, 0, 0], [0.82, 0, 0]], edges: [[0, 1]], label: '2 vertices' };
+    if (n === 3) {
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), Math.sin(a), 0]);
+      }
+      return { vertices: vertices, edges: [[0, 1], [1, 2], [2, 0]], label: 'Triangle · 3V' };
+    }
+    if (n === 4) {
+      var s = 1 / Math.sqrt(3);
+      return {
+        vertices: [[s, s, s], [s, -s, -s], [-s, s, -s], [-s, -s, s]],
+        edges: [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]],
+        label: 'Tetrahedron · 4V'
+      };
+    }
+    if (n === 5) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      return {
+        vertices: vertices,
+        edges: [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [3, 4], [4, 2]],
+        label: 'Triangular Bipyramid · 5V'
+      };
+    }
+    if (n === 6) {
+      return {
+        vertices: [[0, 1, 0], [0, -1, 0], [1, 0, 0], [0, 0, 1], [-1, 0, 0], [0, 0, -1]],
+        edges: [[0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [1, 3], [1, 4], [1, 5], [2, 3], [3, 4], [4, 5], [5, 2]],
+        label: 'Octahedron · 6V'
+      };
+    }
+    if (n === 7) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        edges.push([0, 2 + k], [1, 2 + k], [2 + k, 2 + ((k + 1) % 5)]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Bipyramid · 7V' };
+    }
+    if (n === 8) {
+      // 正四棱反棱柱：16 条等长棱，上下顶点错位 45°，旋转时各关键词分布最舒展
+      var hr8 = Math.pow(2, -0.75);
+      var r8 = 1 / Math.sqrt(1 + hr8 * hr8);
+      var h8 = r8 * hr8;
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2;
+        vertices.push([r8 * Math.cos(a), h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2 + Math.PI / 4;
+        vertices.push([r8 * Math.cos(a), -h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        kn = (k + 1) % 4;
+        edges.push([k, kn], [4 + k, 4 + kn], [k, 4 + k], [kn, 4 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Square Antiprism · 8V' };
+    }
+    if (n === 10) {
+      var s1 = Math.sin(Math.PI / 5);
+      var s2 = Math.sin(Math.PI / 10);
+      var hr10 = Math.sqrt(s1 * s1 - s2 * s2);
+      var r10 = 1 / Math.sqrt(1 + hr10 * hr10);
+      var h10 = r10 * hr10;
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([r10 * Math.cos(a), h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5 + Math.PI / 5;
+        vertices.push([r10 * Math.cos(a), -h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        kn = (k + 1) % 5;
+        edges.push([k, kn], [5 + k, 5 + kn], [k, 5 + k], [kn, 5 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Antiprism · 10V' };
+    }
+    if (n === 12) {
+      var phi = (1 + Math.sqrt(5)) / 2;
+      var raw12 = [
+        [0, 1, phi], [0, -1, phi], [0, 1, -phi], [0, -1, -phi],
+        [1, phi, 0], [-1, phi, 0], [1, -phi, 0], [-1, -phi, 0],
+        [phi, 0, 1], [-phi, 0, 1], [phi, 0, -1], [-phi, 0, -1]
+      ];
+      vertices = raw12.map(norm);
+      for (i = 0; i < 12; i++) {
+        for (j = i + 1; j < 12; j++) {
+          var d12 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d12[0], d12[1], d12[2]) < 1.15) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Icosahedron · 12V' };
+    }
+    if (n === 20) {
+      var phi20 = (1 + Math.sqrt(5)) / 2;
+      var inv20 = 1 / phi20;
+      var raw20 = [];
+      [-1, 1].forEach(function (sx) {
+        [-1, 1].forEach(function (sy) {
+          [-1, 1].forEach(function (sz) { raw20.push([sx, sy, sz]); });
+        });
+      });
+      [-1, 1].forEach(function (sa) {
+        [-1, 1].forEach(function (sb) {
+          raw20.push([0, sa * inv20, sb * phi20]);
+          raw20.push([sa * inv20, sb * phi20, 0]);
+          raw20.push([sa * phi20, 0, sb * inv20]);
+        });
+      });
+      vertices = raw20.map(norm);
+      for (i = 0; i < 20; i++) {
+        for (j = i + 1; j < 20; j++) {
+          var d20 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d20[0], d20[1], d20[2]) < 0.85) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Dodecahedron · 20V' };
+    }
+
+    // 任意顶点数量 N：黄金螺旋球面分布 + Thomson 能量松弛 + 精确三维凸包
+    var ga = Math.PI * (3 - Math.sqrt(5));
+    var pts = [];
+    for (i = 0; i < n; i++) {
+      var y = 1 - (2 * (i + 0.5)) / n;
+      var rad = Math.sqrt(Math.max(0, 1 - y * y));
+      var th = ga * i;
+      pts.push([rad * Math.cos(th), y, rad * Math.sin(th)]);
+    }
+
+    for (var iter = 0; iter < 90; iter++) {
+      var step = 0.08 / (1 + iter * 0.06);
+      var forces = [];
+      for (i = 0; i < n; i++) forces.push([0, 0, 0]);
+      for (i = 0; i < n; i++) {
+        for (j = i + 1; j < n; j++) {
+          var dx = pts[i][0] - pts[j][0];
+          var dy = pts[i][1] - pts[j][1];
+          var dz = pts[i][2] - pts[j][2];
+          var d2 = dx * dx + dy * dy + dz * dz + 1e-6;
+          var inv = 1 / (d2 * Math.sqrt(d2));
+          forces[i][0] += dx * inv; forces[i][1] += dy * inv; forces[i][2] += dz * inv;
+          forces[j][0] -= dx * inv; forces[j][1] -= dy * inv; forces[j][2] -= dz * inv;
+        }
+      }
+      for (i = 0; i < n; i++) {
+        var f = forces[i], p = pts[i];
+        var radial = dot(f, p);
+        var tx = f[0] - radial * p[0];
+        var ty = f[1] - radial * p[1];
+        var tz = f[2] - radial * p[2];
+        var tlen = Math.hypot(tx, ty, tz) || 1;
+        var move = Math.min(step, step * tlen);
+        pts[i] = norm([p[0] + (tx / tlen) * move, p[1] + (ty / tlen) * move, p[2] + (tz / tlen) * move]);
+      }
+    }
+
+    var i0 = 0, i1 = 1, i2 = 2, i3 = 3, best = -1;
+    for (i = 1; i < n; i++) {
+      var dv = sub(pts[i], pts[i0]);
+      var lv = dot(dv, dv);
+      if (lv > best) { best = lv; i1 = i; }
+    }
+    best = -1;
+    var e01 = sub(pts[i1], pts[i0]);
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1) continue;
+      var cv = cross(e01, sub(pts[i], pts[i0]));
+      var lc = dot(cv, cv);
+      if (lc > best) { best = lc; i2 = i; }
+    }
+    best = -1;
+    var n012 = norm(cross(e01, sub(pts[i2], pts[i0])));
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1 || i === i2) continue;
+      var lp = Math.abs(dot(n012, sub(pts[i], pts[i0])));
+      if (lp > best) { best = lp; i3 = i; }
+    }
+
+    var tetCenter = [
+      (pts[i0][0] + pts[i1][0] + pts[i2][0] + pts[i3][0]) / 4,
+      (pts[i0][1] + pts[i1][1] + pts[i2][1] + pts[i3][1]) / 4,
+      (pts[i0][2] + pts[i1][2] + pts[i2][2] + pts[i3][2]) / 4
+    ];
+
+    function makeFace(va, vb, vc) {
+      var nm = norm(cross(sub(pts[vb], pts[va]), sub(pts[vc], pts[va])));
+      if (dot(nm, sub(pts[va], tetCenter)) < 0) {
+        var t = vb; vb = vc; vc = t;
+        nm = [-nm[0], -nm[1], -nm[2]];
+      }
+      return { v: [va, vb, vc], n: nm, d: dot(nm, pts[va]) };
+    }
+
+    var faces = [
+      makeFace(i0, i1, i2),
+      makeFace(i0, i1, i3),
+      makeFace(i0, i2, i3),
+      makeFace(i1, i2, i3)
+    ];
+
+    var used = {};
+    used[i0] = used[i1] = used[i2] = used[i3] = true;
+
+    for (var pIdx = 0; pIdx < n; pIdx++) {
+      if (used[pIdx]) continue;
+      var pt = pts[pIdx];
+      var visible = [];
+      var kept = [];
+      for (i = 0; i < faces.length; i++) {
+        if (dot(faces[i].n, pt) - faces[i].d > 1e-7) visible.push(faces[i]);
+        else kept.push(faces[i]);
+      }
+      if (!visible.length) continue;
+      var dirMap = new Map();
+      for (i = 0; i < visible.length; i++) {
+        var fv = visible[i].v;
+        var pairs = [[fv[0], fv[1]], [fv[1], fv[2]], [fv[2], fv[0]]];
+        for (j = 0; j < 3; j++) {
+          var u = pairs[j][0], v = pairs[j][1];
+          var revKey = v + ',' + u;
+          if (dirMap.has(revKey)) dirMap.delete(revKey);
+          else dirMap.set(u + ',' + v, [u, v]);
+        }
+      }
+      dirMap.forEach(function (pair) {
+        var nm = norm(cross(sub(pts[pair[1]], pts[pair[0]]), sub(pt, pts[pair[0]])));
+        kept.push({ v: [pair[0], pair[1], pIdx], n: nm, d: dot(nm, pt) });
+      });
+      faces = kept;
+    }
+
+    var edgeMap = new Map();
+    for (i = 0; i < faces.length; i++) {
+      var fvs = faces[i].v;
+      var ep = [[fvs[0], fvs[1]], [fvs[1], fvs[2]], [fvs[2], fvs[0]]];
+      for (j = 0; j < 3; j++) {
+        var ea = Math.min(ep[j][0], ep[j][1]);
+        var eb = Math.max(ep[j][0], ep[j][1]);
+        var key = ea + ',' + eb;
+        if (!edgeMap.has(key)) edgeMap.set(key, { pair: [ea, eb], normals: [faces[i].n] });
+        else edgeMap.get(key).normals.push(faces[i].n);
+      }
+    }
+    edgeMap.forEach(function (entry) {
+      if (entry.normals.length === 2 && dot(entry.normals[0], entry.normals[1]) > 0.999) return;
+      edges.push(entry.pair);
+    });
+
+    return { vertices: pts, edges: edges, label: 'Polyhedron · ' + n + 'V' };
+  }
+
+  // 3x3 旋转矩阵辅助（无万向节死锁，支持丝滑自由拖拽 + 极缓慢自转）
+  function matMul(A, B) {
+    var C = new Float64Array(9);
+    for (var r = 0; r < 3; r++) {
+      for (var c = 0; c < 3; c++) {
+        C[r * 3 + c] =
+          A[r * 3 + 0] * B[0 * 3 + c] +
+          A[r * 3 + 1] * B[1 * 3 + c] +
+          A[r * 3 + 2] * B[2 * 3 + c];
+      }
+    }
+    return C;
+  }
+
+  function rotAxis(ax, ay, az, angle) {
+    var l = Math.hypot(ax, ay, az) || 1;
+    var x = ax / l, y = ay / l, z = az / l;
+    var c = Math.cos(angle), s = Math.sin(angle), t = 1 - c;
+    return new Float64Array([
+      t * x * x + c,     t * x * y - s * z, t * x * z + s * y,
+      t * x * y + s * z, t * y * y + c,     t * y * z - s * x,
+      t * x * z - s * y, t * y * z + s * x, t * z * z + c
+    ]);
+  }
+
+  function orthoMat(M) {
+    var r0 = norm([M[0], M[1], M[2]]);
+    var r1raw = [M[3], M[4], M[5]];
+    var d01 = dot(r0, r1raw);
+    var r1 = norm([r1raw[0] - d01 * r0[0], r1raw[1] - d01 * r0[1], r1raw[2] - d01 * r0[2]]);
+    var r2 = cross(r0, r1);
+    return new Float64Array([r0[0], r0[1], r0[2], r1[0], r1[1], r1[2], r2[0], r2[1], r2[2]]);
+  }
+
+  function initWidget(root) {
+    if (root.dataset.polyInit) return;
+    root.dataset.polyInit = '1';
+
+    var keywords = Array.prototype.slice
+      .call(root.querySelectorAll('.fcl-kw-poly__keywords li'))
+      .map(function (li) { return (li.textContent || '').trim(); })
+      .filter(Boolean);
+
+    if (!keywords.length) return;
+
+    var stage = root.querySelector('.fcl-kw-poly__stage');
+    var canvas = root.querySelector('.fcl-kw-poly__canvas');
+    var labelsLayer = root.querySelector('.fcl-kw-poly__labels');
+    if (!stage || !canvas || !canvas.getContext || !labelsLayer) return;
+
+    var ctx = canvas.getContext('2d');
+    var poly = buildPolyhedron(keywords.length);
+
+    var adj = keywords.map(function () { return new Set(); });
+    poly.edges.forEach(function (e) {
+      adj[e[0]].add(e[1]);
+      adj[e[1]].add(e[0]);
+    });
+
+    // 生成每个顶点对应的关键词标签
+    var labelEls = keywords.map(function (kw, idx) {
+      var el = document.createElement('span');
+      el.className = 'fcl-kw-poly__label';
+      el.textContent = kw;
+      el.setAttribute('role', 'button');
+      el.setAttribute('tabindex', '0');
+      el.addEventListener('mouseenter', function () { setHovered(idx); });
+      el.addEventListener('mouseleave', function () { if (hoveredIdx === idx) setHovered(-1); });
+      el.addEventListener('focus', function () { setHovered(idx); });
+      el.addEventListener('blur', function () { if (hoveredIdx === idx) setHovered(-1); });
+      labelsLayer.appendChild(el);
+      return el;
+    });
+
+    var hoveredIdx = -1;
+    function setHovered(idx) {
+      hoveredIdx = idx;
+      for (var i = 0; i < labelEls.length; i++) {
+        labelEls[i].classList.toggle('is-active', i === idx);
+        labelEls[i].classList.toggle('is-neighbor', idx !== -1 && i !== idx && adj[idx].has(i));
+      }
+      if (reduceMotion) renderFrame();
+    }
+
+    var baseSpeed = parseFloat(root.getAttribute('data-speed'));
+    if (!(baseSpeed >= 0)) baseSpeed = 0.09; // 极缓慢转动（约 70 秒/圈）
+
+    // 初始倾角：让多面体从打开页面第一帧就呈现出清晰舒展的三维透视感
+    var rotM = matMul(rotAxis(1, 0, 0, 0.34), rotAxis(0, 1, 0, 0.42));
+    rotM = matMul(rotAxis(0, 0, 1, 0.08), rotM);
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var w = 0, h = 0, dpr = 1;
+    var inView = true;
+    var rafId = null;
+    var lastTime = 0;
+
+    // 拖拽交互状态（含松手后的平滑惯性衰减）
+    var isDragging = false;
+    var lastPtrX = 0, lastPtrY = 0;
+    var velY = 0, velX = 0;
+    var speedFactor = 1;
+
+    function resize() {
+      var rect = stage.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = rect.width;
+      h = rect.height;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      renderFrame();
+    }
+
+    var projected = poly.vertices.map(function () {
+      return { x: 0, y: 0, z: 0, scale: 1 };
+    });
+
+    function renderFrame() {
+      if (!w || !h) return;
+      ctx.clearRect(0, 0, w, h);
+
+      var cx = w * 0.5;
+      var cy = h * 0.49;
+      var isNarrow = w < 520;
+      var radius = Math.min(w * (isNarrow ? 0.265 : 0.27), h * 0.365);
+      var focal = 4.2;
+
+      var i;
+      for (i = 0; i < poly.vertices.length; i++) {
+        var v = poly.vertices[i];
+        var rx = rotM[0] * v[0] + rotM[1] * v[1] + rotM[2] * v[2];
+        var ry = rotM[3] * v[0] + rotM[4] * v[1] + rotM[5] * v[2];
+        var rz = rotM[6] * v[0] + rotM[7] * v[1] + rotM[8] * v[2];
+        var pScale = focal / (focal - rz);
+        projected[i].x = cx + rx * radius * pScale;
+        projected[i].y = cy - ry * radius * pScale;
+        projected[i].z = rz;
+        projected[i].scale = pScale;
+      }
+
+      // 1. 仅绘制镂空多面体的淡显棱边（由远及近排序，随深度平滑淡出）
+      var sortedEdges = poly.edges.map(function (e) {
+        return {
+          a: e[0],
+          b: e[1],
+          z: (projected[e[0]].z + projected[e[1]].z) * 0.5
+        };
+      });
+      sortedEdges.sort(function (u, v) { return u.z - v.z; });
+
+      ctx.lineCap = 'round';
+      for (i = 0; i < sortedEdges.length; i++) {
+        var ed = sortedEdges[i];
+        var pa = projected[ed.a];
+        var pb = projected[ed.b];
+        var depthT = Math.max(0, Math.min(1, (ed.z + 1) * 0.5));
+        var isIncident = hoveredIdx !== -1 && (ed.a === hoveredIdx || ed.b === hoveredIdx);
+
+        ctx.beginPath();
+        ctx.moveTo(pa.x, pa.y);
+        ctx.lineTo(pb.x, pb.y);
+
+        if (isIncident) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.30 + depthT * 0.38).toFixed(3) + ')';
+          ctx.lineWidth = 1.1 + depthT * 0.55;
+        } else {
+          var dim = hoveredIdx !== -1 ? 0.58 : 1;
+          var alpha = (0.085 + depthT * 0.215) * dim;
+          ctx.strokeStyle = 'rgba(30, 37, 44, ' + alpha.toFixed(3) + ')';
+          ctx.lineWidth = 0.82 + depthT * 0.45;
+        }
+        ctx.stroke();
+      }
+
+      // 2. 绘制顶点几何节点（由远及近排序）
+      var order = [];
+      for (i = 0; i < projected.length; i++) order.push(i);
+      order.sort(function (aIdx, bIdx) { return projected[aIdx].z - projected[bIdx].z; });
+
+      for (i = 0; i < order.length; i++) {
+        var idx = order[i];
+        var pt = projected[idx];
+        var t = Math.max(0, Math.min(1, (pt.z + 1) * 0.5));
+        var isAct = idx === hoveredIdx;
+        var isNbr = hoveredIdx !== -1 && !isAct && adj[hoveredIdx].has(idx);
+        var dimV = hoveredIdx !== -1 && !isAct && !isNbr ? 0.45 : 1;
+
+        var ringR = isAct ? 8.2 : (4.4 + t * 2.2);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, ringR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, 0.48)';
+          ctx.lineWidth = 1.25;
+        } else if (isNbr) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.18 + t * 0.24).toFixed(3) + ')';
+          ctx.lineWidth = 1.0;
+        } else {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + ((0.09 + t * 0.19) * dimV).toFixed(3) + ')';
+          ctx.lineWidth = 0.9;
+        }
+        ctx.stroke();
+
+        var dotR = isAct ? 3.8 : (1.9 + t * 1.45);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, dotR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.fillStyle = 'rgba(184, 74, 67, 0.96)';
+        } else if (isNbr) {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + (0.45 + t * 0.42).toFixed(3) + ')';
+        } else {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + ((0.28 + t * 0.54) * dimV).toFixed(3) + ')';
+        }
+        ctx.fill();
+
+        // 3. 更新对应关键词标签的位置、景深透明度与层级（平滑径向外移，完整露出镂空骨架与顶点）
+        var el = labelEls[idx];
+        var dx = pt.x - cx;
+        var dy = pt.y - cy;
+        var dist = Math.hypot(dx, dy, 52);
+        var ox = (dx / dist) * (isNarrow ? 18 : 28);
+        var oy = (dy / dist) * (isNarrow ? 16 : 22);
+
+        var padX = isNarrow ? 64 : 96;
+        var padY = 24;
+        var lx = Math.max(padX, Math.min(w - padX, pt.x + ox));
+        var ly = Math.max(padY, Math.min(h - padY - 14, pt.y + oy));
+
+        var lScale = isAct ? 1.04 : (0.87 + t * 0.15);
+        var lOpacity = isAct ? 1 : (isNbr ? (0.68 + t * 0.30) : ((0.40 + t * 0.60) * dimV));
+
+        el.style.transform =
+          'translate3d(' + lx.toFixed(1) + 'px,' + ly.toFixed(1) + 'px,0) translate(-50%,-50%) scale(' + lScale.toFixed(3) + ')';
+        el.style.opacity = lOpacity.toFixed(3);
+        el.style.zIndex = String(isAct ? 999 : Math.round((pt.z + 2) * 100));
+      }
+    }
+
+    function tick(now) {
+      rafId = null;
+      if (document.hidden || !inView) return;
+
+      var dt = lastTime ? Math.min(0.05, Math.max(0.001, (now - lastTime) * 0.001)) : 0.016;
+      lastTime = now;
+
+      if (!isDragging) {
+        // 悬停关键词时平滑减速，便于阅读
+        var targetFactor = hoveredIdx !== -1 ? 0.12 : 1;
+        speedFactor += (targetFactor - speedFactor) * Math.min(1, dt * 4.5);
+
+        // 惯性阻尼
+        if (Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+          var dragStep = matMul(rotAxis(0, 1, 0, velY * dt), rotAxis(1, 0, 0, velX * dt));
+          rotM = orthoMat(matMul(dragStep, rotM));
+          var damp = Math.exp(-dt * 4.2);
+          velY *= damp;
+          velX *= damp;
+        }
+
+        // 极缓慢的平滑三维自转（略带倾角轴线，自然展示全部顶点与镂空空间感）
+        if (!reduceMotion && baseSpeed > 0) {
+          var stepRot = rotAxis(0.24, 1.0, 0.08, baseSpeed * speedFactor * dt);
+          rotM = orthoMat(matMul(stepRot, rotM));
+        }
+      }
+
+      renderFrame();
+      if (!reduceMotion || isDragging || Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    function startLoop() {
+      if (!rafId && !document.hidden && inView) {
+        lastTime = 0;
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    // 指针拖拽旋转
+    stage.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isDragging = true;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      velX = 0;
+      velY = 0;
+      stage.classList.add('is-dragging');
+      if (stage.setPointerCapture) {
+        try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    });
+
+    stage.addEventListener('pointermove', function (e) {
+      if (!isDragging) return;
+      var dx = e.clientX - lastPtrX;
+      var dy = e.clientY - lastPtrY;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      var angY = dx * 0.0065;
+      var angX = dy * 0.0065;
+      rotM = orthoMat(matMul(matMul(rotAxis(0, 1, 0, angY), rotAxis(1, 0, 0, angX)), rotM));
+      velY = angY * 45;
+      velX = angX * 45;
+      renderFrame();
+    });
+
+    function endDrag(e) {
+      if (!isDragging) return;
+      isDragging = false;
+      stage.classList.remove('is-dragging');
+      if (e && stage.releasePointerCapture) {
+        try { stage.releasePointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    }
+
+    stage.addEventListener('pointerup', endDrag);
+    stage.addEventListener('pointercancel', endDrag);
+
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(resize).observe(stage);
+    }
+    window.addEventListener('resize', resize, { passive: true });
+
+    if (typeof IntersectionObserver !== 'undefined') {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0] && entries[0].isIntersecting;
+        if (inView) startLoop();
+        else if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      }, { threshold: 0.05 }).observe(stage);
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) {
+        if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      } else if (inView) {
+        startLoop();
+      }
+    });
+
+    resize();
+    if (!reduceMotion) startLoop();
+  }
+
+  document.querySelectorAll('.fcl-kw-poly').forEach(initWidget);
+})();
+</script></div>
+
+    <h2 id="publications">
+      Publications
     </h2>
 
-  <p>
-    Real-time discrepancy detection helps project teams identify defects early, minimize rework, and support low-carbon infrastructure delivery.
+  <p class="pub-item">
+    <strong><a href="https://hdl.handle.net/10779/rmit.27404691.v1" target="_blank" rel="noopener noreferrer">Utilising AR HoloLens to enhance user experience in house selling: an experiment study</a></strong><br><strong>Yuehua Xu</strong>, Zhiqiu Fan, Lei Hou, Hong Guan, and Chao Mao (2018). <em>Proceedings of the 17th International Conference on Computing in Civil and Building Engineering (ICCCBE 2018)</em>, Tampere, Finland. · <a href="https://hdl.handle.net/10779/rmit.27404691.v1" target="_blank" rel="noopener noreferrer">RMIT Research Repository</a>
   </p>
             ]]>
         </content>

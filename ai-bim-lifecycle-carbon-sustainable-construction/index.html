@@ -1,0 +1,614 @@
+<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI and BIM for Lifecycle Carbon Assessment and Sustainable Construction - RMIT-Future-Construction-Lab</title><meta name="description" content="Project Overview This research integrates artificial intelligence, Building Information Modelling (BIM), and lifecycle assessment to evaluate and reduce embodied and operational carbon across building and civil infrastructure projects. Embedding automated carbon intelligence directly into BIM workflows empowers project teams to meet net-zero targets, optimize material&amp;hellip;"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="canonical" href="https://rmit-future-construction-lab.github.io/ai-bim-lifecycle-carbon-sustainable-construction/"><link rel="alternate" type="application/atom+xml" href="https://rmit-future-construction-lab.github.io/feed.xml" title="RMIT-Future-Construction-Lab - RSS"><link rel="alternate" type="application/json" href="https://rmit-future-construction-lab.github.io/feed.json" title="RMIT-Future-Construction-Lab - JSON"><meta property="og:title" content="AI and BIM for Lifecycle Carbon Assessment and Sustainable Construction"><meta property="og:image" content="https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v2.png"><meta property="og:image:width" content="1020"><meta property="og:image:height" content="481"><meta property="og:site_name" content="RMIT-Future-Construction-Lab"><meta property="og:description" content="Project Overview This research integrates artificial intelligence, Building Information Modelling (BIM), and lifecycle assessment to evaluate and reduce embodied and operational carbon across building and civil infrastructure projects. Embedding automated carbon intelligence directly into BIM workflows empowers project teams to meet net-zero targets, optimize material&amp;hellip;"><meta property="og:url" content="https://rmit-future-construction-lab.github.io/ai-bim-lifecycle-carbon-sustainable-construction/"><meta property="og:type" content="article"><link rel="shortcut icon" href="https://rmit-future-construction-lab.github.io/media/website/favicon.png" type="image/png"><link rel="stylesheet" href="https://rmit-future-construction-lab.github.io/assets/css/style.css?v&#x3D;b5673d4de86ed9b9b87e54eda3a2e927"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://rmit-future-construction-lab.github.io/ai-bim-lifecycle-carbon-sustainable-construction/"},"headline":"AI and BIM for Lifecycle Carbon Assessment and Sustainable Construction","datePublished":"2026-12-11T14:49+11:00","dateModified":"2026-12-11T14:49+11:00","image":{"@type":"ImageObject","url":"https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v2.png","height":481,"width":1020},"description":"Project Overview This research integrates artificial intelligence, Building Information Modelling (BIM), and lifecycle assessment to evaluate and reduce embodied and operational carbon across building and civil infrastructure projects. Embedding automated carbon intelligence directly into BIM workflows empowers project teams to meet net-zero targets, optimize material&hellip;","author":{"@type":"Person","name":"Sang","url":"https://rmit-future-construction-lab.github.io/authors/sang/"},"publisher":{"@type":"Organization","name":"Sang","logo":{"@type":"ImageObject","url":"https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v2.png","height":481,"width":1020}}}</script><noscript><style>img[loading] {
+                    opacity: 1;
+                }</style></noscript><script>(function () {
+  var isLocal = /^(localhost|127\.0\.0\.1|0\.0\.0\.0|)$/.test(location.hostname) || location.protocol === 'file:';
+  if (isLocal) window['ga-disable-G-QEGB0HVQDX'] = true;
+})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-QEGB0HVQDX"></script><script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QEGB0HVQDX');
+
+// Lab key interaction click tracking (DOI, ORCID, GitHub, Member/Project cards)
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var href = a.getAttribute('href') || '';
+  var label = (a.textContent || '').trim().slice(0, 120);
+  if (/^https?:\/\/(dx\.)?doi\.org\//i.test(href)) {
+    gtag('event', 'paper_doi_click', { link_url: href, link_text: label });
+  } else if (/^https?:\/\/orcid\.org\//i.test(href)) {
+    gtag('event', 'orcid_click', { link_url: href, link_text: label });
+  } else if (/^https?:\/\/github\.com\//i.test(href)) {
+    gtag('event', 'github_click', { link_url: href, link_text: label });
+  } else if (a.closest('.member-card, .director-card')) {
+    gtag('event', 'member_profile_click', { link_url: href, member_name: label || a.getAttribute('aria-label') || '' });
+  } else if (a.closest('.project-card')) {
+    gtag('event', 'project_card_click', { link_url: href, project_title: label || a.getAttribute('aria-label') || '' });
+  }
+}, { passive: true });</script></head><body class="post-template"><header class="top js-header"><a class="logo" href="https://rmit-future-construction-lab.github.io/"><img class="logo__img" src="https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v2.png" alt="Future Construction Lab" width="1020" height="481"> <span class="logo__text">Future Construction Lab</span></a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://rmit-future-construction-lab.github.io/#about-top" target="_self">About</a></li><li><a href="https://rmit-future-construction-lab.github.io/#team" target="_self">Team</a></li><li><a href="https://rmit-future-construction-lab.github.io/#research" target="_self">Research</a></li><li><a href="https://rmit-future-construction-lab.github.io/#facilities" target="_self">Facilities</a></li><li><a href="https://rmit-future-construction-lab.github.io/#news" target="_self">News</a></li><li><a href="https://rmit-future-construction-lab.github.io/#join-us" target="_self">Join Us</a></li></ul></nav></header><main class="post"><article class="content"><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper"><a class="member-profile__back" href="https://rmit-future-construction-lab.github.io/#research">&larr; Back to Research</a><h1>AI and BIM for Lifecycle Carbon Assessment and Sustainable Construction</h1></div></header></div><div class="entry-wrapper content__entry"><h2 id="project-overview">Project Overview</h2><p>This research integrates artificial intelligence, Building Information Modelling (BIM), and lifecycle assessment to evaluate and reduce embodied and operational carbon across building and civil infrastructure projects.</p><h2 id="key-objectives">Key Objectives</h2><ul><li><strong>BIM-Integrated Lifecycle Carbon Assessment:</strong> Automate quantity extraction and carbon accounting from digital building models to enable rapid sustainability evaluation during early design and retrofit stages.</li><li><strong>AI-Assisted Low-Carbon Design and Material Selection:</strong> Apply data-driven modelling and optimization to compare structural systems, low-carbon construction materials, and prefabricated alternatives.</li><li><strong>Sustainable Retrofit and Decarbonization Decision Support:</strong> Provide transparent environmental performance insights that help asset owners and engineers prioritize energy-efficient, low-carbon retrofit strategies.</li></ul><h2 id="industry-relevance">Industry Relevance</h2><p>Embedding automated carbon intelligence directly into BIM workflows empowers project teams to meet net-zero targets, optimize material efficiency, and deliver resilient, sustainable built assets.</p></div></article></main><footer class="footer"><div class="wrapper"><div class="footer__copyright"><p>Powered by Publii</p></div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="https://rmit-future-construction-lab.github.io/assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><canvas id="fcl-blueprint-bg" class="fcl-blueprint-bg" aria-hidden="true"></canvas><script>(function () {
+    var canvas = document.getElementById('fcl-blueprint-bg');
+    if (!canvas || !canvas.getContext) return;
+    var ctx = canvas.getContext('2d');
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var RED = '184, 74, 67';
+    var MINOR_STEP = 28;
+    var MAJOR_EVERY = 4; // 112px major architectural grid
+    var CURSOR_R = 230;
+    var MAX_RIPPLES = 16;
+
+    var w = 0, h = 0, dpr = 1;
+    var cols = 0, rows = 0, stride = 0;
+    var posX = null, posY = null, energyArr = null;
+
+    var active = false;
+    var targetX = -9999, targetY = -9999;
+    var curX = -9999, curY = -9999;
+    var spotAlpha = 0;
+    var lastWaveX = -9999, lastWaveY = -9999, lastWaveTime = 0;
+    var ripples = [];
+    var rafId = null;
+    var lastFrameTime = 0;
+    var elapsed = Math.random() * 120; // random initial phase so each visit starts uniquely
+
+    // Multi-directional slow organic background wave components (Gerstner-like orbital swells)
+    var baseAngle = Math.random() * Math.PI * 2;
+    var ambientWaves = [
+        {
+            angle: baseAngle,
+            driftAmp: 0.44,
+            driftSpeed: 0.041 + Math.random() * 0.014,
+            driftPhase: Math.random() * Math.PI * 2,
+            k: (Math.PI * 2) / (440 + Math.random() * 110),
+            speed: 0.32 + Math.random() * 0.08,
+            phase: Math.random() * Math.PI * 2,
+            amp: 3.1,
+            shear: 0.46,
+            breathSpeed: 0.085 + Math.random() * 0.035,
+            breathPhase: Math.random() * Math.PI * 2
+        },
+        {
+            angle: baseAngle + 1.7 + Math.random() * 0.45,
+            driftAmp: 0.50,
+            driftSpeed: 0.035 + Math.random() * 0.015,
+            driftPhase: Math.random() * Math.PI * 2,
+            k: (Math.PI * 2) / (330 + Math.random() * 90),
+            speed: 0.40 + Math.random() * 0.09,
+            phase: Math.random() * Math.PI * 2,
+            amp: 2.5,
+            shear: -0.44,
+            breathSpeed: 0.105 + Math.random() * 0.04,
+            breathPhase: Math.random() * Math.PI * 2
+        },
+        {
+            angle: baseAngle + 3.6 + Math.random() * 0.55,
+            driftAmp: 0.38,
+            driftSpeed: 0.028 + Math.random() * 0.014,
+            driftPhase: Math.random() * Math.PI * 2,
+            k: (Math.PI * 2) / (530 + Math.random() * 130),
+            speed: 0.25 + Math.random() * 0.07,
+            phase: Math.random() * Math.PI * 2,
+            amp: 2.7,
+            shear: 0.40,
+            breathSpeed: 0.072 + Math.random() * 0.035,
+            breathPhase: Math.random() * Math.PI * 2
+        },
+        {
+            angle: baseAngle + 4.85 + Math.random() * 0.65,
+            driftAmp: 0.56,
+            driftSpeed: 0.050 + Math.random() * 0.018,
+            driftPhase: Math.random() * Math.PI * 2,
+            k: (Math.PI * 2) / (255 + Math.random() * 65),
+            speed: 0.46 + Math.random() * 0.09,
+            phase: Math.random() * Math.PI * 2,
+            amp: 1.7,
+            shear: -0.48,
+            breathSpeed: 0.125 + Math.random() * 0.045,
+            breathPhase: Math.random() * Math.PI * 2
+        }
+    ];
+
+    function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = window.innerWidth;
+        h = window.innerHeight;
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+        canvas.style.width = w + 'px';
+        canvas.style.height = h + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        cols = Math.ceil(w / MINOR_STEP) + 2;
+        rows = Math.ceil(h / MINOR_STEP) + 2;
+        stride = cols + 1;
+        var total = stride * (rows + 1);
+        posX = new Float32Array(total);
+        posY = new Float32Array(total);
+        energyArr = new Float32Array(total);
+
+        if (reduceMotion) {
+            drawStaticGrid();
+        }
+    }
+
+    function spawnRipple(x, y, isClick) {
+        if (reduceMotion) return;
+        ripples.push({
+            x: x,
+            y: y,
+            age: 0,
+            duration: isClick ? 4.8 : (4.0 + Math.random() * 0.85),
+            r0: isClick ? 8 : 6,
+            r: isClick ? 8 : 6,
+            maxR: isClick ? 305 : (215 + Math.random() * 48),
+            strength: isClick ? 1.15 : 0.72,
+            band: isClick ? 62 : 52,
+            env: 0,
+            isClick: !!isClick
+        });
+        if (ripples.length > MAX_RIPPLES) {
+            ripples.shift();
+        }
+    }
+
+    function drawStaticGrid() {
+        ctx.clearRect(0, 0, w, h);
+
+        ctx.beginPath();
+        for (var ix = 0; ix <= cols; ix++) {
+            if ((ix - 1) % MAJOR_EVERY === 0) continue;
+            var gx = (ix - 1) * MINOR_STEP;
+            ctx.moveTo(gx, 0);
+            ctx.lineTo(gx, h);
+        }
+        for (var iy = 0; iy <= rows; iy++) {
+            if ((iy - 1) % MAJOR_EVERY === 0) continue;
+            var gy = (iy - 1) * MINOR_STEP;
+            ctx.moveTo(0, gy);
+            ctx.lineTo(w, gy);
+        }
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.048)';
+        ctx.lineWidth = 0.7;
+        ctx.stroke();
+
+        ctx.beginPath();
+        for (var jx = 0; jx <= cols; jx++) {
+            if ((jx - 1) % MAJOR_EVERY !== 0) continue;
+            var mjx = (jx - 1) * MINOR_STEP;
+            ctx.moveTo(mjx, 0);
+            ctx.lineTo(mjx, h);
+        }
+        for (var jy = 0; jy <= rows; jy++) {
+            if ((jy - 1) % MAJOR_EVERY !== 0) continue;
+            var mjy = (jy - 1) * MINOR_STEP;
+            ctx.moveTo(0, mjy);
+            ctx.lineTo(w, mjy);
+        }
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.095)';
+        ctx.lineWidth = 1.0;
+        ctx.stroke();
+    }
+
+    function traceGridLines(onlyMajor) {
+        var ix, iy, idx, nextIdx, mx, my;
+
+        // Vertical lines
+        for (ix = 0; ix <= cols; ix++) {
+            var isMajorX = ((ix - 1) % MAJOR_EVERY) === 0;
+            if (isMajorX !== onlyMajor) continue;
+
+            idx = ix;
+            nextIdx = stride + ix;
+            ctx.moveTo(posX[idx], posY[idx]);
+            ctx.lineTo((posX[idx] + posX[nextIdx]) * 0.5, (posY[idx] + posY[nextIdx]) * 0.5);
+            for (iy = 1; iy < rows; iy++) {
+                idx = iy * stride + ix;
+                nextIdx = idx + stride;
+                mx = (posX[idx] + posX[nextIdx]) * 0.5;
+                my = (posY[idx] + posY[nextIdx]) * 0.5;
+                ctx.quadraticCurveTo(posX[idx], posY[idx], mx, my);
+            }
+            idx = rows * stride + ix;
+            ctx.lineTo(posX[idx], posY[idx]);
+        }
+
+        // Horizontal lines
+        for (iy = 0; iy <= rows; iy++) {
+            var isMajorY = ((iy - 1) % MAJOR_EVERY) === 0;
+            if (isMajorY !== onlyMajor) continue;
+
+            var rowOffset = iy * stride;
+            ctx.moveTo(posX[rowOffset], posY[rowOffset]);
+            ctx.lineTo((posX[rowOffset] + posX[rowOffset + 1]) * 0.5, (posY[rowOffset] + posY[rowOffset + 1]) * 0.5);
+            for (ix = 1; ix < cols; ix++) {
+                idx = rowOffset + ix;
+                mx = (posX[idx] + posX[idx + 1]) * 0.5;
+                my = (posY[idx] + posY[idx + 1]) * 0.5;
+                ctx.quadraticCurveTo(posX[idx], posY[idx], mx, my);
+            }
+            ctx.lineTo(posX[rowOffset + cols], posY[rowOffset + cols]);
+        }
+    }
+
+    function traceHighlightBucket(minE, maxE) {
+        var ix, iy, idx, prevIdx, nextIdx, e;
+        var x0, y0, x1, y1, m0x, m0y, m1x, m1y;
+
+        // Vertical segments matching quadratic spline
+        for (ix = 0; ix <= cols; ix++) {
+            for (iy = 1; iy < rows; iy++) {
+                idx = iy * stride + ix;
+                e = energyArr[idx];
+                if (e < minE || e >= maxE) continue;
+                prevIdx = idx - stride;
+                nextIdx = idx + stride;
+                x0 = posX[idx];
+                y0 = posY[idx];
+                m0x = (posX[prevIdx] + x0) * 0.5;
+                m0y = (posY[prevIdx] + y0) * 0.5;
+                m1x = (x0 + posX[nextIdx]) * 0.5;
+                m1y = (y0 + posY[nextIdx]) * 0.5;
+                ctx.moveTo(m0x, m0y);
+                ctx.quadraticCurveTo(x0, y0, m1x, m1y);
+            }
+        }
+
+        // Horizontal segments matching quadratic spline
+        for (iy = 0; iy <= rows; iy++) {
+            var rowOffset = iy * stride;
+            for (ix = 1; ix < cols; ix++) {
+                idx = rowOffset + ix;
+                e = energyArr[idx];
+                if (e < minE || e >= maxE) continue;
+                x1 = posX[idx];
+                y1 = posY[idx];
+                m0x = (posX[idx - 1] + x1) * 0.5;
+                m0y = (posY[idx - 1] + y1) * 0.5;
+                m1x = (x1 + posX[idx + 1]) * 0.5;
+                m1y = (y1 + posY[idx + 1]) * 0.5;
+                ctx.moveTo(m0x, m0y);
+                ctx.quadraticCurveTo(x1, y1, m1x, m1y);
+            }
+        }
+    }
+
+    function draw(now) {
+        rafId = null;
+        if (document.hidden) return;
+
+        var dt = lastFrameTime ? Math.min(0.05, Math.max(0.001, (now - lastFrameTime) * 0.001)) : 0.016;
+        lastFrameTime = now;
+        elapsed += dt;
+
+        ctx.clearRect(0, 0, w, h);
+
+        // Smooth frame-rate-independent cursor tracking
+        var follow = 1 - Math.exp(-dt * 9.5);
+        if (active) {
+            if (curX < -5000) {
+                curX = targetX;
+                curY = targetY;
+            } else {
+                curX += (targetX - curX) * follow;
+                curY += (targetY - curY) * follow;
+            }
+            spotAlpha += (1 - spotAlpha) * (1 - Math.exp(-dt * 6));
+        } else {
+            spotAlpha *= Math.exp(-dt * 4.5);
+            if (spotAlpha < 0.004) spotAlpha = 0;
+        }
+
+        // Advance slow lingering water ripples
+        for (var ri = ripples.length - 1; ri >= 0; ri--) {
+            var rp = ripples[ri];
+            rp.age += dt;
+            if (rp.age >= rp.duration) {
+                ripples.splice(ri, 1);
+                continue;
+            }
+            var prog = rp.age / rp.duration;
+            var easeR = 1 - Math.pow(1 - prog, 1.55);
+            rp.r = rp.r0 + (rp.maxR - rp.r0) * easeR;
+            var fadeIn = Math.min(1, rp.age / 0.24);
+            var fadeOut = Math.pow(1 - prog, 1.85);
+            rp.env = fadeIn * fadeOut;
+        }
+
+        // Precompute per-frame ambient wave vectors
+        var awLen = ambientWaves.length;
+        var awKx = new Array(awLen);
+        var awKy = new Array(awLen);
+        var awUx = new Array(awLen);
+        var awUy = new Array(awLen);
+        var awTx = new Array(awLen);
+        var awTy = new Array(awLen);
+        var awPh = new Array(awLen);
+        var awAmp = new Array(awLen);
+        var awShear = new Array(awLen);
+
+        for (var ai = 0; ai < awLen; ai++) {
+            var aw = ambientWaves[ai];
+            var ang = aw.angle + Math.sin(elapsed * aw.driftSpeed + aw.driftPhase) * aw.driftAmp;
+            var ca = Math.cos(ang);
+            var sa = Math.sin(ang);
+            var breath = 0.58 + 0.42 * Math.sin(elapsed * aw.breathSpeed + aw.breathPhase);
+            awKx[ai] = ca * aw.k;
+            awKy[ai] = sa * aw.k;
+            awUx[ai] = ca;
+            awUy[ai] = sa;
+            awTx[ai] = -sa;
+            awTy[ai] = ca;
+            awPh[ai] = aw.phase - elapsed * aw.speed;
+            awAmp[ai] = aw.amp * breath;
+            awShear[ai] = aw.shear;
+        }
+
+        var hasSpot = spotAlpha > 0.008;
+        var rLen = ripples.length;
+
+        // Compute deformed lattice vertices & wave/ripple energy
+        for (var iy = 0; iy <= rows; iy++) {
+            var py = (iy - 1) * MINOR_STEP;
+            var rowOffset = iy * stride;
+            for (var ix = 0; ix <= cols; ix++) {
+                var px = (ix - 1) * MINOR_STEP;
+                var dx = 0;
+                var dy = 0;
+                var crestSum = 0;
+
+                // 1. Multi-directional ambient swells
+                for (var wi = 0; wi < awLen; wi++) {
+                    var arg = px * awKx[wi] + py * awKy[wi] + awPh[wi];
+                    var s = Math.sin(arg);
+                    var c = Math.cos(arg);
+                    var amp = awAmp[wi];
+                    var sh = awShear[wi];
+                    dx += (awUx[wi] * s + awTx[wi] * c * sh) * amp;
+                    dy += (awUy[wi] * s + awTy[wi] * c * sh) * amp;
+                    crestSum += s * amp;
+                }
+
+                // Normalize ambient crest elevation into subtle 0..0.52 shimmer range
+                var energy = Math.max(0, (crestSum - 1.0) / 8.5) * 0.52;
+
+                // 2. Soft cursor presence
+                if (hasSpot) {
+                    var cdx = px - curX;
+                    var cdy = py - curY;
+                    if (Math.abs(cdx) < CURSOR_R && Math.abs(cdy) < CURSOR_R) {
+                        var cdist = Math.hypot(cdx, cdy);
+                        if (cdist < CURSOR_R) {
+                            var ct = 1 - cdist / CURSOR_R;
+                            var cSoft = ct * ct * spotAlpha;
+                            energy = Math.max(energy, cSoft * 0.44);
+                            if (cdist > 1) {
+                                var cWave = Math.sin(cdist * 0.042 - elapsed * 2.1) * 1.15 * cSoft;
+                                dx += (cdx / cdist) * cWave;
+                                dy += (cdy / cdist) * cWave;
+                            }
+                        }
+                    }
+                }
+
+                // 3. Slow lingering mouse-trail water ripples
+                for (var rj = 0; rj < rLen; rj++) {
+                    var wr = ripples[rj];
+                    var outerR = wr.r + wr.band * 1.35;
+                    var vx = px - wr.x;
+                    var vy = py - wr.y;
+                    if (Math.abs(vx) > outerR || Math.abs(vy) > outerR) continue;
+                    var dist = Math.hypot(vx, vy);
+                    var delta = dist - wr.r;
+                    if (Math.abs(delta) < wr.band * 1.3 && dist > 0.5) {
+                        var norm = delta / wr.band;
+                        var gauss = Math.exp(-norm * norm * 2.2);
+                        var push = Math.sin(norm * Math.PI * 1.45) * gauss * 5.0 * wr.strength * wr.env;
+                        dx += (vx / dist) * push;
+                        dy += (vy / dist) * push;
+                        var rBoost = gauss * wr.env * 0.78 * wr.strength;
+                        if (rBoost > energy) energy = rBoost;
+                    }
+                }
+
+                var idx = rowOffset + ix;
+                posX[idx] = px + dx;
+                posY[idx] = py + dy;
+                energyArr[idx] = energy;
+            }
+        }
+
+        // Whisper-soft warm drafting glow at cursor
+        if (hasSpot) {
+            var glow = ctx.createRadialGradient(curX, curY, 0, curX, curY, CURSOR_R * 0.95);
+            glow.addColorStop(0, 'rgba(' + RED + ', ' + (0.032 * spotAlpha).toFixed(4) + ')');
+            glow.addColorStop(0.55, 'rgba(' + RED + ', ' + (0.012 * spotAlpha).toFixed(4) + ')');
+            glow.addColorStop(1, 'rgba(' + RED + ', 0)');
+            ctx.fillStyle = glow;
+            ctx.beginPath();
+            ctx.arc(curX, curY, CURSOR_R * 0.95, 0, Math.PI * 2);
+            ctx.fill();
+        }
+
+        // Layer 1: Full-screen subtle minor grid (1 batched stroke)
+        ctx.beginPath();
+        traceGridLines(false);
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.046)';
+        ctx.lineWidth = 0.7;
+        ctx.stroke();
+
+        // Layer 2: Full-screen subtle major architectural grid (1 batched stroke)
+        ctx.beginPath();
+        traceGridLines(true);
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.095)';
+        ctx.lineWidth = 1.0;
+        ctx.stroke();
+
+        // Layer 3: Multi-directional wave crests & water ripple sheen (3 batched buckets)
+        ctx.beginPath();
+        traceHighlightBucket(0.18, 0.44);
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.055)';
+        ctx.lineWidth = 0.85;
+        ctx.stroke();
+
+        ctx.beginPath();
+        traceHighlightBucket(0.44, 0.72);
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.098)';
+        ctx.lineWidth = 1.0;
+        ctx.stroke();
+
+        ctx.beginPath();
+        traceHighlightBucket(0.72, 9.0);
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.145)';
+        ctx.lineWidth = 1.15;
+        ctx.stroke();
+
+        // Layer 4: Architectural crosshair ticks (+) at major intersections (2 batched strokes)
+        var tick = 4.0;
+        ctx.beginPath();
+        for (var my = 0; my <= rows; my++) {
+            if ((my - 1) % MAJOR_EVERY !== 0) continue;
+            var mRow = my * stride;
+            for (var mx = 0; mx <= cols; mx++) {
+                if ((mx - 1) % MAJOR_EVERY !== 0) continue;
+                var mIdx = mRow + mx;
+                if (energyArr[mIdx] >= 0.34) continue;
+                var cxp = posX[mIdx];
+                var cyp = posY[mIdx];
+                ctx.moveTo(cxp - tick, cyp);
+                ctx.lineTo(cxp + tick, cyp);
+                ctx.moveTo(cxp, cyp - tick);
+                ctx.lineTo(cxp, cyp + tick);
+            }
+        }
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.125)';
+        ctx.lineWidth = 1.0;
+        ctx.stroke();
+
+        ctx.beginPath();
+        for (var hy = 0; hy <= rows; hy++) {
+            if ((hy - 1) % MAJOR_EVERY !== 0) continue;
+            var hRow = hy * stride;
+            for (var hx = 0; hx <= cols; hx++) {
+                if ((hx - 1) % MAJOR_EVERY !== 0) continue;
+                var hIdx = hRow + hx;
+                if (energyArr[hIdx] < 0.34) continue;
+                var hxp = posX[hIdx];
+                var hyp = posY[hIdx];
+                ctx.moveTo(hxp - tick, hyp);
+                ctx.lineTo(hxp + tick, hyp);
+                ctx.moveTo(hxp, hyp - tick);
+                ctx.lineTo(hxp, hyp + tick);
+            }
+        }
+        ctx.strokeStyle = 'rgba(' + RED + ', 0.23)';
+        ctx.lineWidth = 1.15;
+        ctx.stroke();
+
+        // Layer 5: Delicate concentric water ripple rings (slow, lingering, understated)
+        for (var rk = 0; rk < rLen; rk++) {
+            var rw = ripples[rk];
+            var ringAlpha = rw.env * (rw.isClick ? 0.18 : 0.115);
+            if (ringAlpha < 0.005) continue;
+
+            ctx.strokeStyle = 'rgba(' + RED + ', ' + ringAlpha.toFixed(3) + ')';
+            ctx.lineWidth = rw.isClick ? 1.15 : 0.85;
+            ctx.beginPath();
+            ctx.arc(rw.x, rw.y, rw.r, 0, Math.PI * 2);
+            ctx.stroke();
+
+            // Subtle trailing secondary water harmonic
+            var innerR = rw.r - rw.band * 0.52;
+            if (innerR > 8) {
+                var innerAlpha = ringAlpha * 0.45;
+                if (innerAlpha >= 0.004) {
+                    ctx.strokeStyle = 'rgba(' + RED + ', ' + innerAlpha.toFixed(3) + ')';
+                    ctx.lineWidth = 0.65;
+                    ctx.beginPath();
+                    ctx.arc(rw.x, rw.y, innerR, 0, Math.PI * 2);
+                    ctx.stroke();
+                }
+            }
+        }
+
+        startLoop();
+    }
+
+    function startLoop() {
+        if (!reduceMotion && !document.hidden && !rafId) {
+            rafId = window.requestAnimationFrame(draw);
+        }
+    }
+
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+
+    window.addEventListener('pointermove', function (e) {
+        if (e.pointerType === 'touch') return;
+        active = true;
+        targetX = e.clientX;
+        targetY = e.clientY;
+
+        // Update cursor-following sheen coordinates on hovered cards
+        var card = e.target && e.target.closest
+            ? e.target.closest('.director-card, .member-card, .project-card, .text-card')
+            : null;
+        if (card) {
+            var rect = card.getBoundingClientRect();
+            card.style.setProperty('--card-mx', (e.clientX - rect.left).toFixed(1) + 'px');
+            card.style.setProperty('--card-my', (e.clientY - rect.top).toFixed(1) + 'px');
+        }
+
+        var now = performance.now();
+        var dist = Math.hypot(targetX - lastWaveX, targetY - lastWaveY);
+        if (dist > 46 && now - lastWaveTime > 145) {
+            spawnRipple(targetX, targetY, false);
+            lastWaveX = targetX;
+            lastWaveY = targetY;
+            lastWaveTime = now;
+        }
+        startLoop();
+    }, { passive: true });
+
+    window.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'touch') return;
+        active = true;
+        targetX = e.clientX;
+        targetY = e.clientY;
+        spawnRipple(targetX, targetY, true);
+        startLoop();
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', function () {
+        active = false;
+    });
+
+    window.addEventListener('blur', function () {
+        active = false;
+    });
+
+    document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+            if (rafId) {
+                window.cancelAnimationFrame(rafId);
+                rafId = null;
+            }
+            lastFrameTime = 0;
+        } else {
+            lastFrameTime = 0;
+            startLoop();
+        }
+    });
+
+    if (!reduceMotion) {
+        startLoop();
+    }
+})();</script><script defer="defer" src="https://rmit-future-construction-lab.github.io/assets/js/scripts.min.js?v&#x3D;548663b90e1600fd2c2dd54433d04b71"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'sidebar',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
+        for (var i = 0; i < images.length; i++) {
+            if (images[i].complete) {
+                images[i].classList.add('is-loaded');
+            } else {
+                images[i].addEventListener('load', function () {
+                    this.classList.add('is-loaded');
+                }, false);
+            }
+        }</script></body></html>
