@@ -3,7 +3,7 @@
     <title>RMIT-Future-Construction-Lab</title>
     <link href="https://rmit-future-construction-lab.github.io/feed.xml" rel="self" />
     <link href="https://rmit-future-construction-lab.github.io" />
-    <updated>2026-12-11T12:27:39+11:00</updated>
+    <updated>2026-12-11T12:37:36+11:00</updated>
     <author>
         <name>Sang</name>
     </author>
@@ -58,7 +58,6 @@
     <div class="fcl-kw-poly__labels" aria-hidden="true"></div>
     <div class="fcl-kw-poly__meta">
       <span class="fcl-kw-poly__hint">Drag to rotate</span>
-      <span class="fcl-kw-poly__shape"></span>
     </div>
   </div>
 </div>
@@ -536,12 +535,10 @@
     var stage = root.querySelector('.fcl-kw-poly__stage');
     var canvas = root.querySelector('.fcl-kw-poly__canvas');
     var labelsLayer = root.querySelector('.fcl-kw-poly__labels');
-    var shapeEl = root.querySelector('.fcl-kw-poly__shape');
     if (!stage || !canvas || !canvas.getContext || !labelsLayer) return;
 
     var ctx = canvas.getContext('2d');
     var poly = buildPolyhedron(keywords.length);
-    if (shapeEl) shapeEl.textContent = poly.label;
 
     var adj = keywords.map(function () { return new Set(); });
     poly.edges.forEach(function (e) {
