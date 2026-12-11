@@ -1,6 +1,776 @@
-<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sajith Wettewa - RMIT-Future-Construction-Lab</title><meta name="description" content="Biography Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University. His doctoral research focuses on Graph Neural Networks (GNNs), explainable deep graph learning, and Building Information Modelling (BIM) interoperability&amp;hellip;"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="canonical" href="https://rmit-future-construction-lab.github.io/sajith-wettewa/"><link rel="alternate" type="application/atom+xml" href="https://rmit-future-construction-lab.github.io/feed.xml" title="RMIT-Future-Construction-Lab - RSS"><link rel="alternate" type="application/json" href="https://rmit-future-construction-lab.github.io/feed.json" title="RMIT-Future-Construction-Lab - JSON"><meta property="og:title" content="Sajith Wettewa"><meta property="og:image" content="https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600"><meta property="og:site_name" content="RMIT-Future-Construction-Lab"><meta property="og:description" content="Biography Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University. His doctoral research focuses on Graph Neural Networks (GNNs), explainable deep graph learning, and Building Information Modelling (BIM) interoperability&amp;hellip;"><meta property="og:url" content="https://rmit-future-construction-lab.github.io/sajith-wettewa/"><meta property="og:type" content="article"><link rel="stylesheet" href="https://rmit-future-construction-lab.github.io/assets/css/style.css?v&#x3D;be5dc9a1985c86ca7833485b2f42da92"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://rmit-future-construction-lab.github.io/sajith-wettewa/"},"headline":"Sajith Wettewa","datePublished":"2026-12-08T19:54+11:00","dateModified":"2026-12-09T11:23+11:00","image":{"@type":"ImageObject","url":"https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png","height":600,"width":1200},"description":"Biography Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University. His doctoral research focuses on Graph Neural Networks (GNNs), explainable deep graph learning, and Building Information Modelling (BIM) interoperability&hellip;","author":{"@type":"Person","name":"Sang","url":"https://rmit-future-construction-lab.github.io/authors/sang/"},"publisher":{"@type":"Organization","name":"Sang","logo":{"@type":"ImageObject","url":"https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png","height":600,"width":1200}}}</script><noscript><style>img[loading] {
+<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sajith Wettewa - RMIT-Future-Construction-Lab</title><meta name="description" content="Biography Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University. His doctoral research investigates explainable graph deep learning and digital building data interoperability to support smarter building and civil&amp;hellip;"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="canonical" href="https://rmit-future-construction-lab.github.io/sajith-wettewa/"><link rel="alternate" type="application/atom+xml" href="https://rmit-future-construction-lab.github.io/feed.xml" title="RMIT-Future-Construction-Lab - RSS"><link rel="alternate" type="application/json" href="https://rmit-future-construction-lab.github.io/feed.json" title="RMIT-Future-Construction-Lab - JSON"><meta property="og:title" content="Sajith Wettewa"><meta property="og:image" content="https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600"><meta property="og:site_name" content="RMIT-Future-Construction-Lab"><meta property="og:description" content="Biography Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University. His doctoral research investigates explainable graph deep learning and digital building data interoperability to support smarter building and civil&amp;hellip;"><meta property="og:url" content="https://rmit-future-construction-lab.github.io/sajith-wettewa/"><meta property="og:type" content="article"><link rel="stylesheet" href="https://rmit-future-construction-lab.github.io/assets/css/style.css?v&#x3D;b5673d4de86ed9b9b87e54eda3a2e927"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://rmit-future-construction-lab.github.io/sajith-wettewa/"},"headline":"Sajith Wettewa","datePublished":"2026-12-08T19:54+11:00","dateModified":"2026-12-11T12:27+11:00","image":{"@type":"ImageObject","url":"https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png","height":600,"width":1200},"description":"Biography Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University. His doctoral research investigates explainable graph deep learning and digital building data interoperability to support smarter building and civil&hellip;","author":{"@type":"Person","name":"Sang","url":"https://rmit-future-construction-lab.github.io/authors/sang/"},"publisher":{"@type":"Organization","name":"Sang","logo":{"@type":"ImageObject","url":"https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png","height":600,"width":1200}}}</script><noscript><style>img[loading] {
                     opacity: 1;
-                }</style></noscript></head><body class="post-template"><header class="top js-header"><a class="logo" href="https://rmit-future-construction-lab.github.io/"><img class="logo__img" src="https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png" alt="Future Construction Lab" width="1200" height="600"> <span class="logo__text">Future Construction Lab</span></a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://rmit-future-construction-lab.github.io/#about" target="_self">About</a></li><li><a href="https://rmit-future-construction-lab.github.io/#team" target="_self">Team</a></li><li><a href="https://rmit-future-construction-lab.github.io/#research" target="_self">Research</a></li><li><a href="https://rmit-future-construction-lab.github.io/#facilities" target="_self">Facilities</a></li><li><a href="https://rmit-future-construction-lab.github.io/#news" target="_self">News</a></li><li><a href="https://rmit-future-construction-lab.github.io/#join-us" target="_self">Join Us</a></li></ul></nav></header><main class="post"><article class="content"><div class="entry-wrapper member-profile-wrapper"><a class="member-profile__back" href="https://rmit-future-construction-lab.github.io/#team">&larr; Back to Team</a><header class="member-profile__header"><div class="member-profile__photo"><img src="https://rmit-future-construction-lab.github.io/media/files/avatar-placeholder.svg" alt="Sajith Wettewa"></div><div class="member-profile__meta"><h1 class="member-profile__name">Sajith Wettewa</h1><p class="member-profile__role">PhD Candidate</p><div class="member-profile__topic"><p class="member-card__topic-label">Research Topic</p><p class="member-card__topic">Graph Neural Networks, Explainable AI, and BIM–Point Cloud Integration for Building and Infrastructure O&amp;M</p></div></div></header></div><div class="entry-wrapper content__entry member-profile__content"><h2 id="biography">Biography</h2><p>Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University.</p><p>His doctoral research focuses on Graph Neural Networks (GNNs), explainable deep graph learning, and Building Information Modelling (BIM) interoperability for building and civil infrastructure operation and maintenance (O&M). His work spans explainable GNN Mixture-of-Experts (GNN-MoE) architectures and text-enriched graph embeddings for HVAC maintenance planning and triage, GraphML-based BIM graph conversion, unified 3D point cloud and BIM condition prediction, and 4D BIM construction safety visualisation.</p><p><strong>ORCID:</strong> <a href="https://orcid.org/0000-0001-8918-2004" target="_blank" rel="noopener noreferrer">0000-0001-8918-2004</a></p><h2 id="research-focus">Research Focus</h2><p>Graph Neural Networks (GNNs) and explainable Mixture-of-Experts models for building and infrastructure operation and maintenance; deep and text-enriched graph embeddings for HVAC maintenance planning and triage; BIM-to-GraphML data interoperability and unified 3D point cloud–BIM condition assessment.</p><h2 id="publications">Publications</h2><h3 id="journal-articles">Journal Articles</h3><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.buildenv.2026.114943" target="_blank" rel="noopener noreferrer">HVAC subsystem-aligned explainable graph neural network mixture of experts (GNN-MoE) for multi-horizon work order prediction</a></strong><br><strong>Sajith Wettewa</strong>, Lei Hou, Shanuka Kamesh Dodampegama, Kevin Zhang, and Sujeeva Setunge (2026). <em>Building and Environment</em>, 303, 114943. DOI: <a href="https://doi.org/10.1016/j.buildenv.2026.114943" target="_blank" rel="noopener noreferrer">10.1016/j.buildenv.2026.114943</a></p><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.jobe.2026.117008" target="_blank" rel="noopener noreferrer">Deep graph embeddings for HVAC-related maintenance planning</a></strong><br><strong>Sajith Wettewa</strong>, Lei Hou, Guomin (Kevin) Zhang, and Jun Wang (2026). <em>Journal of Building Engineering</em>, 130, 117008. DOI: <a href="https://doi.org/10.1016/j.jobe.2026.117008" target="_blank" rel="noopener noreferrer">10.1016/j.jobe.2026.117008</a></p><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.iintel.2025.100180" target="_blank" rel="noopener noreferrer">Iterative building condition assessment and prediction using unified 3D point clouds and a BIM model: A case study</a></strong><br><strong>Sajith Wettewa</strong>, Ping Chai, Nilmini Weerasinghe, Lei Hou, Ruwini Edirisinghe, Guomin (Kevin) Zhang, and Sujeeva Setunge (2025). <em>Journal of Infrastructure Intelligence and Resilience</em>, 4(4), 100180. DOI: <a href="https://doi.org/10.1016/j.iintel.2025.100180" target="_blank" rel="noopener noreferrer">10.1016/j.iintel.2025.100180</a></p><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.aei.2024.102868" target="_blank" rel="noopener noreferrer">Graph Neural Networks for building and civil infrastructure operation and maintenance enhancement</a></strong><br><strong>Sajith Wettewa</strong>, Lei Hou, and Guomin Zhang (2024). <em>Advanced Engineering Informatics</em>, 62, 102868. DOI: <a href="https://doi.org/10.1016/j.aei.2024.102868" target="_blank" rel="noopener noreferrer">10.1016/j.aei.2024.102868</a></p></div><script>(function () {
+                }</style></noscript></head><body class="post-template"><header class="top js-header"><a class="logo" href="https://rmit-future-construction-lab.github.io/"><img class="logo__img" src="https://rmit-future-construction-lab.github.io/media/website/fcl_logo_v1.png" alt="Future Construction Lab" width="1200" height="600"> <span class="logo__text">Future Construction Lab</span></a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://rmit-future-construction-lab.github.io/#about-top" target="_self">About</a></li><li><a href="https://rmit-future-construction-lab.github.io/#team" target="_self">Team</a></li><li><a href="https://rmit-future-construction-lab.github.io/#research" target="_self">Research</a></li><li><a href="https://rmit-future-construction-lab.github.io/#facilities" target="_self">Facilities</a></li><li><a href="https://rmit-future-construction-lab.github.io/#news" target="_self">News</a></li><li><a href="https://rmit-future-construction-lab.github.io/#join-us" target="_self">Join Us</a></li></ul></nav></header><main class="post"><article class="content"><div class="entry-wrapper member-profile-wrapper"><a class="member-profile__back" href="https://rmit-future-construction-lab.github.io/#team">&larr; Back to Team</a><header class="member-profile__header"><div class="member-profile__photo"><img src="https://rmit-future-construction-lab.github.io/media/files/avatar-placeholder.svg" alt="Sajith Wettewa"></div><div class="member-profile__meta"><h1 class="member-profile__name">Sajith Wettewa</h1><p class="member-profile__role">PhD Candidate</p><div class="member-profile__topic"><p class="member-card__topic-label">Research Topic</p><p class="member-card__topic">Graph Neural Networks · Explainable AI (GNN-MoE) · Graph Embeddings · BIM Interoperability · HVAC Maintenance Planning · 3D Point Cloud–BIM · Infrastructure O&amp;M</p></div></div></header></div><div class="entry-wrapper content__entry member-profile__content"><h2 id="biography">Biography</h2><p>Sajith Wettewa is a PhD Candidate in the Future Construction Lab within the Centre for Future Construction (CFC) at the School of Engineering, RMIT University.</p><p>His doctoral research investigates explainable graph deep learning and digital building data interoperability to support smarter building and civil infrastructure operation and maintenance. By converting building models into structured graphs and developing interpretable mixture-of-experts architectures alongside unified point cloud assessment, his work improves maintenance triage, work-order forecasting, and asset condition monitoring.</p><p><strong>ORCID:</strong> <a href="https://orcid.org/0000-0001-8918-2004" target="_blank" rel="noopener noreferrer">0000-0001-8918-2004</a></p><div><div class="fcl-kw-poly" data-speed="0.09"><ul class="fcl-kw-poly__keywords"><li>Graph Neural Networks</li><li>Explainable AI (GNN-MoE)</li><li>Graph Embeddings</li><li>BIM Interoperability</li><li>HVAC Maintenance Planning</li><li>3D Point Cloud–BIM</li><li>Infrastructure O&M</li></ul><div class="fcl-kw-poly__stage" aria-label="Interactive 3D Research Keywords Polyhedron"><canvas class="fcl-kw-poly__canvas"></canvas><div class="fcl-kw-poly__labels" aria-hidden="true"></div><div class="fcl-kw-poly__meta"><span class="fcl-kw-poly__hint">Drag to rotate</span> <span class="fcl-kw-poly__shape"></span></div></div></div><style>.fcl-kw-poly {
+    --poly-accent: var(--brand-primary, #B84A43);
+    --poly-accent-dark: var(--brand-primary-hover, #9E3B35);
+    --poly-ink: var(--brand-ink, #1E252C);
+    position: relative;
+    width: 100%;
+    margin: 1.25rem 0 1.75rem;
+    box-sizing: border-box;
+  }
+
+  .fcl-kw-poly *,
+  .fcl-kw-poly *::before,
+  .fcl-kw-poly *::after {
+    box-sizing: border-box;
+  }
+
+  /* 语义化关键词列表：对屏幕阅读器与 SEO 可见，视觉上由三维多面体承载 */
+  .fcl-kw-poly__keywords {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    list-style: none !important;
+  }
+
+  .fcl-kw-poly__stage {
+    position: relative;
+    width: 100%;
+    height: clamp(380px, 50vw, 480px);
+    overflow: hidden;
+    border-radius: 10px;
+    background: radial-gradient(
+      70% 74% at 50% 48%,
+      rgba(255, 255, 255, 0.86) 0%,
+      rgba(255, 255, 255, 0.62) 68%,
+      rgba(250, 248, 247, 0.46) 100%
+    );
+    border: 1px solid rgba(30, 37, 44, 0.11);
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .fcl-kw-poly__stage:hover {
+    border-color: rgba(184, 74, 67, 0.28);
+    box-shadow: 0 6px 24px -10px rgba(30, 37, 44, 0.08);
+  }
+
+  .fcl-kw-poly__stage.is-dragging {
+    cursor: grabbing;
+  }
+
+  .fcl-kw-poly__canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  .fcl-kw-poly__labels {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .fcl-kw-poly__label {
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 180px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.48);
+    border: 1px solid transparent;
+    color: var(--poly-ink);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.26;
+    letter-spacing: -0.005em;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.96), 0 0 3px rgba(255, 255, 255, 0.96);
+    white-space: normal;
+    word-break: break-word;
+    pointer-events: auto;
+    cursor: pointer;
+    will-change: transform, opacity;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .fcl-kw-poly__label.is-active {
+    color: var(--poly-accent-dark);
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.94);
+    border-color: rgba(184, 74, 67, 0.42);
+    box-shadow: 0 4px 14px -4px rgba(184, 74, 67, 0.20);
+  }
+
+  .fcl-kw-poly__label.is-neighbor {
+    color: var(--poly-ink);
+    background: rgba(255, 255, 255, 0.72);
+    border-color: rgba(184, 74, 67, 0.16);
+  }
+
+  .fcl-kw-poly__meta {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 10px;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: rgba(30, 37, 44, 0.42);
+  }
+
+  @media (max-width: 640px) {
+    .fcl-kw-poly__stage {
+      height: 360px;
+    }
+
+    .fcl-kw-poly__label {
+      max-width: 122px;
+      font-size: 0.71rem;
+      padding: 2px 7px;
+    }
+  }</style><script>(function () {
+  function norm(v) {
+    var l = Math.hypot(v[0], v[1], v[2]) || 1;
+    return [v[0] / l, v[1] / l, v[2] / l];
+  }
+  function sub(a, b) {
+    return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+  }
+  function cross(a, b) {
+    return [
+      a[1] * b[2] - a[2] * b[1],
+      a[2] * b[0] - a[0] * b[2],
+      a[0] * b[1] - a[1] * b[0]
+    ];
+  }
+  function dot(a, b) {
+    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  }
+
+  // 根据关键词数量自动构建凸三维多面体（经典正多面体/反棱柱 + 通用球面排斥凸包）
+  function buildPolyhedron(n) {
+    var i, j, k, a, kn, edges = [], vertices = [];
+    if (n <= 0) return { vertices: [], edges: [], label: '' };
+    if (n === 1) return { vertices: [[0, 0, 0]], edges: [], label: '1 vertex' };
+    if (n === 2) return { vertices: [[-0.82, 0, 0], [0.82, 0, 0]], edges: [[0, 1]], label: '2 vertices' };
+    if (n === 3) {
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), Math.sin(a), 0]);
+      }
+      return { vertices: vertices, edges: [[0, 1], [1, 2], [2, 0]], label: 'Triangle · 3V' };
+    }
+    if (n === 4) {
+      var s = 1 / Math.sqrt(3);
+      return {
+        vertices: [[s, s, s], [s, -s, -s], [-s, s, -s], [-s, -s, s]],
+        edges: [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]],
+        label: 'Tetrahedron · 4V'
+      };
+    }
+    if (n === 5) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 3; k++) {
+        a = (k * 2 * Math.PI) / 3;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      return {
+        vertices: vertices,
+        edges: [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [2, 3], [3, 4], [4, 2]],
+        label: 'Triangular Bipyramid · 5V'
+      };
+    }
+    if (n === 6) {
+      return {
+        vertices: [[0, 1, 0], [0, -1, 0], [1, 0, 0], [0, 0, 1], [-1, 0, 0], [0, 0, -1]],
+        edges: [[0, 2], [0, 3], [0, 4], [0, 5], [1, 2], [1, 3], [1, 4], [1, 5], [2, 3], [3, 4], [4, 5], [5, 2]],
+        label: 'Octahedron · 6V'
+      };
+    }
+    if (n === 7) {
+      vertices = [[0, 1, 0], [0, -1, 0]];
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([Math.cos(a), 0, Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        edges.push([0, 2 + k], [1, 2 + k], [2 + k, 2 + ((k + 1) % 5)]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Bipyramid · 7V' };
+    }
+    if (n === 8) {
+      // 正四棱反棱柱：16 条等长棱，上下顶点错位 45°，旋转时各关键词分布最舒展
+      var hr8 = Math.pow(2, -0.75);
+      var r8 = 1 / Math.sqrt(1 + hr8 * hr8);
+      var h8 = r8 * hr8;
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2;
+        vertices.push([r8 * Math.cos(a), h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        a = (k * Math.PI) / 2 + Math.PI / 4;
+        vertices.push([r8 * Math.cos(a), -h8, r8 * Math.sin(a)]);
+      }
+      for (k = 0; k < 4; k++) {
+        kn = (k + 1) % 4;
+        edges.push([k, kn], [4 + k, 4 + kn], [k, 4 + k], [kn, 4 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Square Antiprism · 8V' };
+    }
+    if (n === 10) {
+      var s1 = Math.sin(Math.PI / 5);
+      var s2 = Math.sin(Math.PI / 10);
+      var hr10 = Math.sqrt(s1 * s1 - s2 * s2);
+      var r10 = 1 / Math.sqrt(1 + hr10 * hr10);
+      var h10 = r10 * hr10;
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5;
+        vertices.push([r10 * Math.cos(a), h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        a = (k * 2 * Math.PI) / 5 + Math.PI / 5;
+        vertices.push([r10 * Math.cos(a), -h10, r10 * Math.sin(a)]);
+      }
+      for (k = 0; k < 5; k++) {
+        kn = (k + 1) % 5;
+        edges.push([k, kn], [5 + k, 5 + kn], [k, 5 + k], [kn, 5 + k]);
+      }
+      return { vertices: vertices, edges: edges, label: 'Pentagonal Antiprism · 10V' };
+    }
+    if (n === 12) {
+      var phi = (1 + Math.sqrt(5)) / 2;
+      var raw12 = [
+        [0, 1, phi], [0, -1, phi], [0, 1, -phi], [0, -1, -phi],
+        [1, phi, 0], [-1, phi, 0], [1, -phi, 0], [-1, -phi, 0],
+        [phi, 0, 1], [-phi, 0, 1], [phi, 0, -1], [-phi, 0, -1]
+      ];
+      vertices = raw12.map(norm);
+      for (i = 0; i < 12; i++) {
+        for (j = i + 1; j < 12; j++) {
+          var d12 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d12[0], d12[1], d12[2]) < 1.15) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Icosahedron · 12V' };
+    }
+    if (n === 20) {
+      var phi20 = (1 + Math.sqrt(5)) / 2;
+      var inv20 = 1 / phi20;
+      var raw20 = [];
+      [-1, 1].forEach(function (sx) {
+        [-1, 1].forEach(function (sy) {
+          [-1, 1].forEach(function (sz) { raw20.push([sx, sy, sz]); });
+        });
+      });
+      [-1, 1].forEach(function (sa) {
+        [-1, 1].forEach(function (sb) {
+          raw20.push([0, sa * inv20, sb * phi20]);
+          raw20.push([sa * inv20, sb * phi20, 0]);
+          raw20.push([sa * phi20, 0, sb * inv20]);
+        });
+      });
+      vertices = raw20.map(norm);
+      for (i = 0; i < 20; i++) {
+        for (j = i + 1; j < 20; j++) {
+          var d20 = sub(vertices[i], vertices[j]);
+          if (Math.hypot(d20[0], d20[1], d20[2]) < 0.85) edges.push([i, j]);
+        }
+      }
+      return { vertices: vertices, edges: edges, label: 'Dodecahedron · 20V' };
+    }
+
+    // 任意顶点数量 N：黄金螺旋球面分布 + Thomson 能量松弛 + 精确三维凸包
+    var ga = Math.PI * (3 - Math.sqrt(5));
+    var pts = [];
+    for (i = 0; i < n; i++) {
+      var y = 1 - (2 * (i + 0.5)) / n;
+      var rad = Math.sqrt(Math.max(0, 1 - y * y));
+      var th = ga * i;
+      pts.push([rad * Math.cos(th), y, rad * Math.sin(th)]);
+    }
+
+    for (var iter = 0; iter < 90; iter++) {
+      var step = 0.08 / (1 + iter * 0.06);
+      var forces = [];
+      for (i = 0; i < n; i++) forces.push([0, 0, 0]);
+      for (i = 0; i < n; i++) {
+        for (j = i + 1; j < n; j++) {
+          var dx = pts[i][0] - pts[j][0];
+          var dy = pts[i][1] - pts[j][1];
+          var dz = pts[i][2] - pts[j][2];
+          var d2 = dx * dx + dy * dy + dz * dz + 1e-6;
+          var inv = 1 / (d2 * Math.sqrt(d2));
+          forces[i][0] += dx * inv; forces[i][1] += dy * inv; forces[i][2] += dz * inv;
+          forces[j][0] -= dx * inv; forces[j][1] -= dy * inv; forces[j][2] -= dz * inv;
+        }
+      }
+      for (i = 0; i < n; i++) {
+        var f = forces[i], p = pts[i];
+        var radial = dot(f, p);
+        var tx = f[0] - radial * p[0];
+        var ty = f[1] - radial * p[1];
+        var tz = f[2] - radial * p[2];
+        var tlen = Math.hypot(tx, ty, tz) || 1;
+        var move = Math.min(step, step * tlen);
+        pts[i] = norm([p[0] + (tx / tlen) * move, p[1] + (ty / tlen) * move, p[2] + (tz / tlen) * move]);
+      }
+    }
+
+    var i0 = 0, i1 = 1, i2 = 2, i3 = 3, best = -1;
+    for (i = 1; i < n; i++) {
+      var dv = sub(pts[i], pts[i0]);
+      var lv = dot(dv, dv);
+      if (lv > best) { best = lv; i1 = i; }
+    }
+    best = -1;
+    var e01 = sub(pts[i1], pts[i0]);
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1) continue;
+      var cv = cross(e01, sub(pts[i], pts[i0]));
+      var lc = dot(cv, cv);
+      if (lc > best) { best = lc; i2 = i; }
+    }
+    best = -1;
+    var n012 = norm(cross(e01, sub(pts[i2], pts[i0])));
+    for (i = 0; i < n; i++) {
+      if (i === i0 || i === i1 || i === i2) continue;
+      var lp = Math.abs(dot(n012, sub(pts[i], pts[i0])));
+      if (lp > best) { best = lp; i3 = i; }
+    }
+
+    var tetCenter = [
+      (pts[i0][0] + pts[i1][0] + pts[i2][0] + pts[i3][0]) / 4,
+      (pts[i0][1] + pts[i1][1] + pts[i2][1] + pts[i3][1]) / 4,
+      (pts[i0][2] + pts[i1][2] + pts[i2][2] + pts[i3][2]) / 4
+    ];
+
+    function makeFace(va, vb, vc) {
+      var nm = norm(cross(sub(pts[vb], pts[va]), sub(pts[vc], pts[va])));
+      if (dot(nm, sub(pts[va], tetCenter)) < 0) {
+        var t = vb; vb = vc; vc = t;
+        nm = [-nm[0], -nm[1], -nm[2]];
+      }
+      return { v: [va, vb, vc], n: nm, d: dot(nm, pts[va]) };
+    }
+
+    var faces = [
+      makeFace(i0, i1, i2),
+      makeFace(i0, i1, i3),
+      makeFace(i0, i2, i3),
+      makeFace(i1, i2, i3)
+    ];
+
+    var used = {};
+    used[i0] = used[i1] = used[i2] = used[i3] = true;
+
+    for (var pIdx = 0; pIdx < n; pIdx++) {
+      if (used[pIdx]) continue;
+      var pt = pts[pIdx];
+      var visible = [];
+      var kept = [];
+      for (i = 0; i < faces.length; i++) {
+        if (dot(faces[i].n, pt) - faces[i].d > 1e-7) visible.push(faces[i]);
+        else kept.push(faces[i]);
+      }
+      if (!visible.length) continue;
+      var dirMap = new Map();
+      for (i = 0; i < visible.length; i++) {
+        var fv = visible[i].v;
+        var pairs = [[fv[0], fv[1]], [fv[1], fv[2]], [fv[2], fv[0]]];
+        for (j = 0; j < 3; j++) {
+          var u = pairs[j][0], v = pairs[j][1];
+          var revKey = v + ',' + u;
+          if (dirMap.has(revKey)) dirMap.delete(revKey);
+          else dirMap.set(u + ',' + v, [u, v]);
+        }
+      }
+      dirMap.forEach(function (pair) {
+        var nm = norm(cross(sub(pts[pair[1]], pts[pair[0]]), sub(pt, pts[pair[0]])));
+        kept.push({ v: [pair[0], pair[1], pIdx], n: nm, d: dot(nm, pt) });
+      });
+      faces = kept;
+    }
+
+    var edgeMap = new Map();
+    for (i = 0; i < faces.length; i++) {
+      var fvs = faces[i].v;
+      var ep = [[fvs[0], fvs[1]], [fvs[1], fvs[2]], [fvs[2], fvs[0]]];
+      for (j = 0; j < 3; j++) {
+        var ea = Math.min(ep[j][0], ep[j][1]);
+        var eb = Math.max(ep[j][0], ep[j][1]);
+        var key = ea + ',' + eb;
+        if (!edgeMap.has(key)) edgeMap.set(key, { pair: [ea, eb], normals: [faces[i].n] });
+        else edgeMap.get(key).normals.push(faces[i].n);
+      }
+    }
+    edgeMap.forEach(function (entry) {
+      if (entry.normals.length === 2 && dot(entry.normals[0], entry.normals[1]) > 0.999) return;
+      edges.push(entry.pair);
+    });
+
+    return { vertices: pts, edges: edges, label: 'Polyhedron · ' + n + 'V' };
+  }
+
+  // 3x3 旋转矩阵辅助（无万向节死锁，支持丝滑自由拖拽 + 极缓慢自转）
+  function matMul(A, B) {
+    var C = new Float64Array(9);
+    for (var r = 0; r < 3; r++) {
+      for (var c = 0; c < 3; c++) {
+        C[r * 3 + c] =
+          A[r * 3 + 0] * B[0 * 3 + c] +
+          A[r * 3 + 1] * B[1 * 3 + c] +
+          A[r * 3 + 2] * B[2 * 3 + c];
+      }
+    }
+    return C;
+  }
+
+  function rotAxis(ax, ay, az, angle) {
+    var l = Math.hypot(ax, ay, az) || 1;
+    var x = ax / l, y = ay / l, z = az / l;
+    var c = Math.cos(angle), s = Math.sin(angle), t = 1 - c;
+    return new Float64Array([
+      t * x * x + c,     t * x * y - s * z, t * x * z + s * y,
+      t * x * y + s * z, t * y * y + c,     t * y * z - s * x,
+      t * x * z - s * y, t * y * z + s * x, t * z * z + c
+    ]);
+  }
+
+  function orthoMat(M) {
+    var r0 = norm([M[0], M[1], M[2]]);
+    var r1raw = [M[3], M[4], M[5]];
+    var d01 = dot(r0, r1raw);
+    var r1 = norm([r1raw[0] - d01 * r0[0], r1raw[1] - d01 * r0[1], r1raw[2] - d01 * r0[2]]);
+    var r2 = cross(r0, r1);
+    return new Float64Array([r0[0], r0[1], r0[2], r1[0], r1[1], r1[2], r2[0], r2[1], r2[2]]);
+  }
+
+  function initWidget(root) {
+    if (root.dataset.polyInit) return;
+    root.dataset.polyInit = '1';
+
+    var keywords = Array.prototype.slice
+      .call(root.querySelectorAll('.fcl-kw-poly__keywords li'))
+      .map(function (li) { return (li.textContent || '').trim(); })
+      .filter(Boolean);
+
+    if (!keywords.length) return;
+
+    var stage = root.querySelector('.fcl-kw-poly__stage');
+    var canvas = root.querySelector('.fcl-kw-poly__canvas');
+    var labelsLayer = root.querySelector('.fcl-kw-poly__labels');
+    var shapeEl = root.querySelector('.fcl-kw-poly__shape');
+    if (!stage || !canvas || !canvas.getContext || !labelsLayer) return;
+
+    var ctx = canvas.getContext('2d');
+    var poly = buildPolyhedron(keywords.length);
+    if (shapeEl) shapeEl.textContent = poly.label;
+
+    var adj = keywords.map(function () { return new Set(); });
+    poly.edges.forEach(function (e) {
+      adj[e[0]].add(e[1]);
+      adj[e[1]].add(e[0]);
+    });
+
+    // 生成每个顶点对应的关键词标签
+    var labelEls = keywords.map(function (kw, idx) {
+      var el = document.createElement('span');
+      el.className = 'fcl-kw-poly__label';
+      el.textContent = kw;
+      el.setAttribute('role', 'button');
+      el.setAttribute('tabindex', '0');
+      el.addEventListener('mouseenter', function () { setHovered(idx); });
+      el.addEventListener('mouseleave', function () { if (hoveredIdx === idx) setHovered(-1); });
+      el.addEventListener('focus', function () { setHovered(idx); });
+      el.addEventListener('blur', function () { if (hoveredIdx === idx) setHovered(-1); });
+      labelsLayer.appendChild(el);
+      return el;
+    });
+
+    var hoveredIdx = -1;
+    function setHovered(idx) {
+      hoveredIdx = idx;
+      for (var i = 0; i < labelEls.length; i++) {
+        labelEls[i].classList.toggle('is-active', i === idx);
+        labelEls[i].classList.toggle('is-neighbor', idx !== -1 && i !== idx && adj[idx].has(i));
+      }
+      if (reduceMotion) renderFrame();
+    }
+
+    var baseSpeed = parseFloat(root.getAttribute('data-speed'));
+    if (!(baseSpeed >= 0)) baseSpeed = 0.09; // 极缓慢转动（约 70 秒/圈）
+
+    // 初始倾角：让多面体从打开页面第一帧就呈现出清晰舒展的三维透视感
+    var rotM = matMul(rotAxis(1, 0, 0, 0.34), rotAxis(0, 1, 0, 0.42));
+    rotM = matMul(rotAxis(0, 0, 1, 0.08), rotM);
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var w = 0, h = 0, dpr = 1;
+    var inView = true;
+    var rafId = null;
+    var lastTime = 0;
+
+    // 拖拽交互状态（含松手后的平滑惯性衰减）
+    var isDragging = false;
+    var lastPtrX = 0, lastPtrY = 0;
+    var velY = 0, velX = 0;
+    var speedFactor = 1;
+
+    function resize() {
+      var rect = stage.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = rect.width;
+      h = rect.height;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      renderFrame();
+    }
+
+    var projected = poly.vertices.map(function () {
+      return { x: 0, y: 0, z: 0, scale: 1 };
+    });
+
+    function renderFrame() {
+      if (!w || !h) return;
+      ctx.clearRect(0, 0, w, h);
+
+      var cx = w * 0.5;
+      var cy = h * 0.49;
+      var isNarrow = w < 520;
+      var radius = Math.min(w * (isNarrow ? 0.265 : 0.27), h * 0.365);
+      var focal = 4.2;
+
+      var i;
+      for (i = 0; i < poly.vertices.length; i++) {
+        var v = poly.vertices[i];
+        var rx = rotM[0] * v[0] + rotM[1] * v[1] + rotM[2] * v[2];
+        var ry = rotM[3] * v[0] + rotM[4] * v[1] + rotM[5] * v[2];
+        var rz = rotM[6] * v[0] + rotM[7] * v[1] + rotM[8] * v[2];
+        var pScale = focal / (focal - rz);
+        projected[i].x = cx + rx * radius * pScale;
+        projected[i].y = cy - ry * radius * pScale;
+        projected[i].z = rz;
+        projected[i].scale = pScale;
+      }
+
+      // 1. 仅绘制镂空多面体的淡显棱边（由远及近排序，随深度平滑淡出）
+      var sortedEdges = poly.edges.map(function (e) {
+        return {
+          a: e[0],
+          b: e[1],
+          z: (projected[e[0]].z + projected[e[1]].z) * 0.5
+        };
+      });
+      sortedEdges.sort(function (u, v) { return u.z - v.z; });
+
+      ctx.lineCap = 'round';
+      for (i = 0; i < sortedEdges.length; i++) {
+        var ed = sortedEdges[i];
+        var pa = projected[ed.a];
+        var pb = projected[ed.b];
+        var depthT = Math.max(0, Math.min(1, (ed.z + 1) * 0.5));
+        var isIncident = hoveredIdx !== -1 && (ed.a === hoveredIdx || ed.b === hoveredIdx);
+
+        ctx.beginPath();
+        ctx.moveTo(pa.x, pa.y);
+        ctx.lineTo(pb.x, pb.y);
+
+        if (isIncident) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.30 + depthT * 0.38).toFixed(3) + ')';
+          ctx.lineWidth = 1.1 + depthT * 0.55;
+        } else {
+          var dim = hoveredIdx !== -1 ? 0.58 : 1;
+          var alpha = (0.085 + depthT * 0.215) * dim;
+          ctx.strokeStyle = 'rgba(30, 37, 44, ' + alpha.toFixed(3) + ')';
+          ctx.lineWidth = 0.82 + depthT * 0.45;
+        }
+        ctx.stroke();
+      }
+
+      // 2. 绘制顶点几何节点（由远及近排序）
+      var order = [];
+      for (i = 0; i < projected.length; i++) order.push(i);
+      order.sort(function (aIdx, bIdx) { return projected[aIdx].z - projected[bIdx].z; });
+
+      for (i = 0; i < order.length; i++) {
+        var idx = order[i];
+        var pt = projected[idx];
+        var t = Math.max(0, Math.min(1, (pt.z + 1) * 0.5));
+        var isAct = idx === hoveredIdx;
+        var isNbr = hoveredIdx !== -1 && !isAct && adj[hoveredIdx].has(idx);
+        var dimV = hoveredIdx !== -1 && !isAct && !isNbr ? 0.45 : 1;
+
+        var ringR = isAct ? 8.2 : (4.4 + t * 2.2);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, ringR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, 0.48)';
+          ctx.lineWidth = 1.25;
+        } else if (isNbr) {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + (0.18 + t * 0.24).toFixed(3) + ')';
+          ctx.lineWidth = 1.0;
+        } else {
+          ctx.strokeStyle = 'rgba(184, 74, 67, ' + ((0.09 + t * 0.19) * dimV).toFixed(3) + ')';
+          ctx.lineWidth = 0.9;
+        }
+        ctx.stroke();
+
+        var dotR = isAct ? 3.8 : (1.9 + t * 1.45);
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, dotR, 0, Math.PI * 2);
+        if (isAct) {
+          ctx.fillStyle = 'rgba(184, 74, 67, 0.96)';
+        } else if (isNbr) {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + (0.45 + t * 0.42).toFixed(3) + ')';
+        } else {
+          ctx.fillStyle = 'rgba(184, 74, 67, ' + ((0.28 + t * 0.54) * dimV).toFixed(3) + ')';
+        }
+        ctx.fill();
+
+        // 3. 更新对应关键词标签的位置、景深透明度与层级（平滑径向外移，完整露出镂空骨架与顶点）
+        var el = labelEls[idx];
+        var dx = pt.x - cx;
+        var dy = pt.y - cy;
+        var dist = Math.hypot(dx, dy, 52);
+        var ox = (dx / dist) * (isNarrow ? 18 : 28);
+        var oy = (dy / dist) * (isNarrow ? 16 : 22);
+
+        var padX = isNarrow ? 64 : 96;
+        var padY = 24;
+        var lx = Math.max(padX, Math.min(w - padX, pt.x + ox));
+        var ly = Math.max(padY, Math.min(h - padY - 14, pt.y + oy));
+
+        var lScale = isAct ? 1.04 : (0.87 + t * 0.15);
+        var lOpacity = isAct ? 1 : (isNbr ? (0.68 + t * 0.30) : ((0.40 + t * 0.60) * dimV));
+
+        el.style.transform =
+          'translate3d(' + lx.toFixed(1) + 'px,' + ly.toFixed(1) + 'px,0) translate(-50%,-50%) scale(' + lScale.toFixed(3) + ')';
+        el.style.opacity = lOpacity.toFixed(3);
+        el.style.zIndex = String(isAct ? 999 : Math.round((pt.z + 2) * 100));
+      }
+    }
+
+    function tick(now) {
+      rafId = null;
+      if (document.hidden || !inView) return;
+
+      var dt = lastTime ? Math.min(0.05, Math.max(0.001, (now - lastTime) * 0.001)) : 0.016;
+      lastTime = now;
+
+      if (!isDragging) {
+        // 悬停关键词时平滑减速，便于阅读
+        var targetFactor = hoveredIdx !== -1 ? 0.12 : 1;
+        speedFactor += (targetFactor - speedFactor) * Math.min(1, dt * 4.5);
+
+        // 惯性阻尼
+        if (Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+          var dragStep = matMul(rotAxis(0, 1, 0, velY * dt), rotAxis(1, 0, 0, velX * dt));
+          rotM = orthoMat(matMul(dragStep, rotM));
+          var damp = Math.exp(-dt * 4.2);
+          velY *= damp;
+          velX *= damp;
+        }
+
+        // 极缓慢的平滑三维自转（略带倾角轴线，自然展示全部顶点与镂空空间感）
+        if (!reduceMotion && baseSpeed > 0) {
+          var stepRot = rotAxis(0.24, 1.0, 0.08, baseSpeed * speedFactor * dt);
+          rotM = orthoMat(matMul(stepRot, rotM));
+        }
+      }
+
+      renderFrame();
+      if (!reduceMotion || isDragging || Math.abs(velY) > 1e-4 || Math.abs(velX) > 1e-4) {
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    function startLoop() {
+      if (!rafId && !document.hidden && inView) {
+        lastTime = 0;
+        rafId = window.requestAnimationFrame(tick);
+      }
+    }
+
+    // 指针拖拽旋转
+    stage.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isDragging = true;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      velX = 0;
+      velY = 0;
+      stage.classList.add('is-dragging');
+      if (stage.setPointerCapture) {
+        try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    });
+
+    stage.addEventListener('pointermove', function (e) {
+      if (!isDragging) return;
+      var dx = e.clientX - lastPtrX;
+      var dy = e.clientY - lastPtrY;
+      lastPtrX = e.clientX;
+      lastPtrY = e.clientY;
+      var angY = dx * 0.0065;
+      var angX = dy * 0.0065;
+      rotM = orthoMat(matMul(matMul(rotAxis(0, 1, 0, angY), rotAxis(1, 0, 0, angX)), rotM));
+      velY = angY * 45;
+      velX = angX * 45;
+      renderFrame();
+    });
+
+    function endDrag(e) {
+      if (!isDragging) return;
+      isDragging = false;
+      stage.classList.remove('is-dragging');
+      if (e && stage.releasePointerCapture) {
+        try { stage.releasePointerCapture(e.pointerId); } catch (err) {}
+      }
+      startLoop();
+    }
+
+    stage.addEventListener('pointerup', endDrag);
+    stage.addEventListener('pointercancel', endDrag);
+
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(resize).observe(stage);
+    }
+    window.addEventListener('resize', resize, { passive: true });
+
+    if (typeof IntersectionObserver !== 'undefined') {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0] && entries[0].isIntersecting;
+        if (inView) startLoop();
+        else if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      }, { threshold: 0.05 }).observe(stage);
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) {
+        if (rafId) { window.cancelAnimationFrame(rafId); rafId = null; }
+      } else if (inView) {
+        startLoop();
+      }
+    });
+
+    resize();
+    if (!reduceMotion) startLoop();
+  }
+
+  document.querySelectorAll('.fcl-kw-poly').forEach(initWidget);
+})();</script></div><h2 id="publications">Publications</h2><h3 id="journal-articles">Journal Articles</h3><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.buildenv.2026.114943" target="_blank" rel="noopener noreferrer">HVAC subsystem-aligned explainable graph neural network mixture of experts (GNN-MoE) for multi-horizon work order prediction</a></strong><br><strong>Sajith Wettewa</strong>, Lei Hou, Shanuka Kamesh Dodampegama, Kevin Zhang, and Sujeeva Setunge (2026). <em>Building and Environment</em>, 303, 114943. DOI: <a href="https://doi.org/10.1016/j.buildenv.2026.114943" target="_blank" rel="noopener noreferrer">10.1016/j.buildenv.2026.114943</a></p><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.jobe.2026.117008" target="_blank" rel="noopener noreferrer">Deep graph embeddings for HVAC-related maintenance planning</a></strong><br><strong>Sajith Wettewa</strong>, Lei Hou, Guomin (Kevin) Zhang, and Jun Wang (2026). <em>Journal of Building Engineering</em>, 130, 117008. DOI: <a href="https://doi.org/10.1016/j.jobe.2026.117008" target="_blank" rel="noopener noreferrer">10.1016/j.jobe.2026.117008</a></p><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.iintel.2025.100180" target="_blank" rel="noopener noreferrer">Iterative building condition assessment and prediction using unified 3D point clouds and a BIM model: A case study</a></strong><br><strong>Sajith Wettewa</strong>, Ping Chai, Nilmini Weerasinghe, Lei Hou, Ruwini Edirisinghe, Guomin (Kevin) Zhang, and Sujeeva Setunge (2025). <em>Journal of Infrastructure Intelligence and Resilience</em>, 4(4), 100180. DOI: <a href="https://doi.org/10.1016/j.iintel.2025.100180" target="_blank" rel="noopener noreferrer">10.1016/j.iintel.2025.100180</a></p><p class="pub-item"><strong><a href="https://doi.org/10.1016/j.aei.2024.102868" target="_blank" rel="noopener noreferrer">Graph Neural Networks for building and civil infrastructure operation and maintenance enhancement</a></strong><br><strong>Sajith Wettewa</strong>, Lei Hou, and Guomin Zhang (2024). <em>Advanced Engineering Informatics</em>, 62, 102868. DOI: <a href="https://doi.org/10.1016/j.aei.2024.102868" target="_blank" rel="noopener noreferrer">10.1016/j.aei.2024.102868</a></p></div><script>(function () {
                   var container = document.querySelector('.member-profile__content');
                   if (!container) return;
                   var items = Array.prototype.slice.call(container.querySelectorAll('.pub-item'));
